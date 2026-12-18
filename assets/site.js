@@ -145,12 +145,12 @@
     'offer.title': 'Get {host} fixed, not just checked',
     'offer.titleReady': 'Now see what AI says about {host}',
     'offer.p': 'The free check sees your website. The deep audit sees what AI actually says: 20 buyer questions, asked 3 times in 5 AI assistants, and who they name instead of you. Then we fix the 3 most critical issues ourselves, starting with:',
-    'offer.pReady': 'Your website is in good shape. What decides recommendations now is reputation. The deep audit shows how ChatGPT, Gemini and Google AI describe you and who they name instead, then we fix the 3 most critical issues.',
+    'offer.pReady': 'Your website is in good shape. What decides recommendations now is reputation. The deep audit shows what ChatGPT, Gemini, Claude, Perplexity and Grok say about you and who they name instead, then we fix the 3 most critical issues.',
     'offer.titleUnr': 'Let us open {host} up to AI',
-    'offer.pUnr': 'If AI crawlers can’t read your site, nothing else matters. The deep audit finds what blocks them, shows how ChatGPT, Gemini and Google AI describe you today, and we fix the 3 most critical issues.',
+    'offer.pUnr': 'If AI crawlers can’t read your site, nothing else matters. The deep audit finds what blocks them, shows what ChatGPT, Gemini, Claude, Perplexity and Grok say about you today, and we fix the 3 most critical issues.',
     'offer.plus': 'Plus what this check can’t see: your reviews, listings and mentions elsewhere',
     'offer.priceNote': 'one-time. Credited in full if you start a monthly plan within 30 days.',
-    'offer.btn': 'Fix these for me',
+    'offer.btn': 'Fix my top 3 issues',
     'offer.btnAudit': 'Get my deep audit',
     'mb.audit': 'Deep audit · $249',
     'offer.plans': 'Compare monthly plans',
@@ -160,7 +160,7 @@
     'offer.sample': 'See a sample report',
     'offer.call': 'Talk first: {phone}',
     'offer.callback': 'Request a call back',
-    'mb.fix': 'Fix my issues · $249',
+    'mb.fix': 'Fix my top 3 · $249',
     'ck.for': 'For {host}',
     'cta.title': 'Want us to fix it for you?',
     'cta.p': 'We fix these issues and the reputation signals behind AI answers, then show you what ChatGPT and Gemini say about you in every report.',
@@ -638,7 +638,7 @@
     return [el('p', {}, [el('strong', { text: t('v.title') })]), el('p', { text: t('v.p') }), list];
   }
 
-  var AUDIT = { plan: 'AI Visibility Boost: deep audit + 3 critical fixes', price: '$249', link: 'https://buy.stripe.com/cNi6oGdyf5vhcgx39Ibo402' };
+  var AUDIT = { plan: 'Deep audit + 3 critical fixes', price: '$249', link: 'https://buy.stripe.com/cNi6oGdyf5vhcgx39Ibo402' };
 
   function auditButton(cls, label) {
     return el('button', { type: 'button', class: cls, 'data-plan': AUDIT.plan, 'data-price': AUDIT.price, 'data-once': '1', 'data-link': AUDIT.link }, [label, icon('arrow')]);
@@ -1130,11 +1130,12 @@
     var out = document.getElementById('locOut');
     var sync = function () {
       var n = parseInt(range.value, 10);
-      out.textContent = n + (n >= 300 ? '+' : '');
+      var max = parseInt(range.max, 10);
+      out.textContent = n + (n >= max ? '+' : '');
       document.querySelectorAll('#tiers .plan').forEach(function (p) {
         var rate = parseFloat(p.dataset.rate);
         var total = p.querySelector('[data-total]');
-        total.textContent = p.dataset.unit === 'yr' ? money(rate * n) + ' / year' : money(rate * n) + ' / month';
+        total.textContent = n >= max ? 'Custom pricing' : p.dataset.unit === 'yr' ? money(rate * n) + ' / year' : money(rate * n) + ' / month';
       });
     };
     range.addEventListener('input', sync);

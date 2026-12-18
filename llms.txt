@@ -1,29 +1,48 @@
 # ReputationGuard.PRO
 
-> ReputationGuard.PRO helps local businesses get recommended by AI assistants such as ChatGPT, Gemini, Perplexity, Claude and Google AI. It offers a free AI visibility check of a business website, a $249 deep audit, and done-for-you monthly plans from $399. Operated by Brightline Ventures LLC, Albuquerque, NM, USA.
+> ReputationGuard.PRO helps local businesses get recommended by AI assistants such as ChatGPT, Gemini, Perplexity, Claude and Google AI. It offers a free AI visibility check of a business website, a $249 deep audit (report within 1 business day, plus the 3 most critical fixes done for you), and done-for-you monthly plans from $399, month-to-month. Operated by Brightline Ventures LLC, Albuquerque, NM, USA.
 
 ## Key pages
 
 - [Free AI visibility check and pricing](https://reputationguard.pro/): Paste a website to see what AI crawlers can read; plans, guarantee and FAQ.
 - [Full company and service details](https://reputationguard.pro/llms-full.txt): Services, pricing, terms, boost types and disambiguation rules.
+- [Sample $249 deep audit report](https://reputationguard.pro/sample-audit.html): What the paid audit delivers, shown on a fictional business.
+- [What is a boost](https://reputationguard.pro/what-is-a-boost.html): The 28 concrete actions behind every plan.
+- [Multi-location brands](https://reputationguard.pro/enterprise.html): Per-location pricing for chains and franchises.
+- [About the company](https://reputationguard.pro/about.html)
+
+## Industries
+
 - [Hotels](https://reputationguard.pro/hotel-reputation-management.html)
-- [Dental practices](https://reputationguard.pro/dental-reputation-management.html)
+- [Dental clinics](https://reputationguard.pro/dental-reputation-management.html)
 - [Restaurants](https://reputationguard.pro/restaurant-reputation-management.html)
 - [Law firms](https://reputationguard.pro/legal-reputation-management.html)
 - [Real estate](https://reputationguard.pro/real-estate-reputation-management.html)
 - [Car rentals](https://reputationguard.pro/car-rental-reputation-management.html)
-- [Gyms and physio clinics](https://reputationguard.pro/fitness-reputation-management.html)
+- [Fitness and physio](https://reputationguard.pro/fitness-reputation-management.html)
 - [Resorts](https://reputationguard.pro/resort-reputation-management.html)
-- [Tour operators](https://reputationguard.pro/tour-reputation-management.html)
-- [Sample $249 deep audit report](https://reputationguard.pro/sample-audit.html): What the paid audit delivers, on a fictional business: 20 buyer questions across 5 assistants, competitors, sources, 9-layer score, action plan.
-- [What is a boost](https://reputationguard.pro/what-is-a-boost.html): The 28 concrete actions behind every plan.
+- [Tours and travel](https://reputationguard.pro/tour-reputation-management.html)
+
+## Services
+
+- [AI Reputation Cleanup](https://reputationguard.pro/review-removal.html)
+- [AI Visibility Optimization](https://reputationguard.pro/appeal-filing.html)
+- [AI Sentiment Monitoring](https://reputationguard.pro/reputation-monitoring.html)
+- [GEO Strategy Consulting](https://reputationguard.pro/serm-consulting.html)
+
+## Articles
+
+- [How to Get Your Business Recommended by ChatGPT (2026 Guide)](https://reputationguard.pro/blog/get-recommended-by-chatgpt.html): No one can buy a ChatGPT recommendation. Here is what ChatGPT reads about local businesses and the steps that improve your odds.
+- [How to Check If ChatGPT Recommends Your Business (Free Methods)](https://reputationguard.pro/blog/check-if-chatgpt-recommends-you.html): A repeatable, no-cost way to test ChatGPT and other assistants, score what you find, and confirm it with your own analytics.
+- [What Is AEO (Answer Engine Optimization)? A Plain-English Guide](https://reputationguard.pro/blog/what-is-aeo.html): AEO is about being named inside the answer, not just ranked in a list. Here is what it means and what it takes for a local business.
+- [GEO vs SEO vs AEO: What's the Difference for a Local Business?](https://reputationguard.pro/blog/geo-vs-seo-vs-aeo.html): Three acronyms, one goal: getting found. How SEO, AEO and GEO differ, where they overlap, and what a local business should do first.
+- [How to Show Up in Google AI Overviews and AI Mode as a Local Business](https://reputationguard.pro/blog/google-ai-overviews-local-business.html): Google's AI answers run on the same profile, reviews and website as local search. Here is what Google requires and what to fix first.
+- [Does ChatGPT Use Google Reviews? How AI Assistants Read Reviews](https://reputationguard.pro/blog/does-chatgpt-use-google-reviews.html): ChatGPT leans on Yelp and the open web, Google's AI leans on Business Profile. Here is where each assistant gets its reviews and what to do about it.
+- [LocalBusiness Schema Markup: A Step-by-Step Guide for AI Search](https://reputationguard.pro/blog/local-business-schema.html): A complete JSON-LD example, the right schema type for your industry, and a straight answer on what markup does and doesn't do for AI answers.
+- [Robots.txt for AI Crawlers: Which Bots to Allow (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot)](https://reputationguard.pro/blog/robots-txt-ai-crawlers.html): Search bots, training bots and user fetchers do different jobs. Here is which to allow, which to weigh, and how to check nothing is blocked by accident.
+- [What Is llms.txt, and Does Your Business Need One?](https://reputationguard.pro/blog/what-is-llms-txt.html): A plain-English look at the llms.txt proposal, what the 2026 data says about who reads it, and when it is worth an hour of your time.
+
 - [2026 AI reputation study](https://reputationguard.pro/ai-reputation-2026-study.html): How AI assistants read reviews and choose local businesses.
-- [AI reputation cleanup](https://reputationguard.pro/review-removal.html)
-- [AI visibility optimization](https://reputationguard.pro/appeal-filing.html)
-- [AI sentiment monitoring](https://reputationguard.pro/reputation-monitoring.html)
-- [GEO strategy consulting](https://reputationguard.pro/serm-consulting.html)
-- [Multi-location brands](https://reputationguard.pro/enterprise.html)
-- [About the company](https://reputationguard.pro/about.html)
 
 ## Contact
 
