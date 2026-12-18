@@ -151,6 +151,8 @@
     'offer.plus': 'Plus your reputation signals: reviews, listings and mentions elsewhere',
     'offer.priceNote': 'one-time. Credited in full if you start a monthly plan within 30 days.',
     'offer.btn': 'Fix these for me',
+    'offer.btnAudit': 'Start the deep audit',
+    'mb.audit': 'Deep audit · $249',
     'offer.plans': 'Compare monthly plans',
     'offer.call': 'Talk first: {phone}',
     'offer.callback': 'Request a call back',
@@ -251,6 +253,7 @@
   var sendBtn = document.getElementById('sendBtn');
   var running = false;
   var lastResult = null;
+  var knownEmail = '';
   var checksRun = 0;
 
   function scrollToEl(node) {
@@ -562,6 +565,7 @@
       sendLead({ email: email.value.trim(), phone: phone.value.trim(), website: r.url, check_id: r.checkId, source: 'Free check: fix plan', score: r.score, hp_website: hp.value })
         .then(function () {
           track('generate_lead', { source: 'fix_plan' });
+          knownEmail = email.value.trim();
           var all = el('div', { class: 'fixes' });
           list.forEach(function (s, i) { all.appendChild(fixCard(s, r, i + 1)); });
           var copyBtn = el('button', { type: 'button', class: 'mini', onclick: function () {
@@ -651,7 +655,7 @@
         ready ? null : list,
         el('div', { class: 'offer-row' }, [
           el('div', { class: 'offer-price' }, [el('b', { text: '$249' }), el('span', { text: t('offer.priceNote') })]),
-          auditButton('btn btn-primary btn-lg', t('offer.btn'))
+          auditButton('btn btn-primary btn-lg', t(ready ? 'offer.btnAudit' : 'offer.btn'))
         ]),
         el('p', { class: 'offer-alt' }, [
           el('a', { href: '#pricing', text: t('offer.plans'), onclick: function () { track('view_plans', { from: 'chat' }); } }),
@@ -673,7 +677,7 @@
     if (!bar) return;
     var primary = bar.querySelector('.btn-primary');
     if (!primary) return;
-    var b = auditButton('btn btn-primary', t('mb.fix'));
+    var b = auditButton('btn btn-primary', t(r.unreadable || !(r.fixes || []).length ? 'mb.audit' : 'mb.fix'));
     bar.replaceChild(b, primary);
   }
 
@@ -717,17 +721,17 @@
         .catch(function () { btn.disabled = false; status.className = 'form-status err'; status.textContent = t('cb.fail', { phone: PHONE }); });
     });
     var parts = [
-      el('div', { class: 'card' }, [
+      el('div', { class: 'card plain' }, [
         el('span', { class: 'band band-hard', text: t('band.hard') }),
-        el('h3', { style: 'color:var(--text);font-size:1.2rem', text: t('unr.title', { host: r.host }) }),
+        el('h3', { text: t('unr.title', { host: r.host }) }),
         el('p', { style: 'margin-top:8px', text: t(r.reason === 'challenged' ? 'unr.challenged' : 'unr.other') }),
         r.crawlers ? el('p', { class: 'signal-detail', style: 'margin-top:10px', text: signalDetail({ id: 'crawlers', status: r.crawlersStatus, evidence: r.crawlers }) }) : null
       ]),
       form
     ];
     var body = botMsg(parts);
-    botMsg(verifyBlock({ host: r.host, facts: { name: r.host } }, industry));
     botMsg(ctaBlock({ url: r.host, host: r.host, checkId: r.checkId, fixes: [], signals: [], unreadable: true }));
+    botMsg(verifyBlock({ host: r.host, facts: { name: r.host } }, industry));
     armMobileOffer(r);
     scrollToEl(body);
   }
@@ -823,10 +827,29 @@
     });
   }
 
+  var PLAN_VALUE = { boost: 249, visibility: 399, authority: 899, dominate: 1799 };
+
+  // A purchase event for Google Ads / GA4, only when the buyer arrives from Stripe, once per session.
+  function trackPurchase(p) {
+    var fromStripe = /stripe\.com/.test(document.referrer) || p.get('session_id');
+    if (!fromStripe) return;
+    try {
+      var key = 'rg_purchase_' + (p.get('session_id') || p.get('plan') || 'x');
+      if (sessionStorage.getItem(key)) return;
+      sessionStorage.setItem(key, '1');
+    } catch (e) { /* ignore */ }
+    var plan = (p.get('plan') || '').replace(/[^a-z]/g, '');
+    var saved = {};
+    try { saved = JSON.parse(sessionStorage.getItem('rg_checkout') || '{}'); } catch (e) { /* ignore */ }
+    var value = PLAN_VALUE[plan] || saved.value || undefined;
+    track('purchase', { transaction_id: p.get('session_id') || undefined, value: value, currency: 'USD', items: [{ item_name: plan || saved.plan || 'plan', price: value }] });
+  }
+
   function initOnboarding() {
     var form = document.getElementById('onboardForm');
     if (!form) return;
     var p = new URLSearchParams(location.search);
+    trackPurchase(p);
     ['email', 'company'].forEach(function (k) { if (p.get(k) && form[k]) form[k].value = p.get(k); });
     if (p.get('website') && form.website_url) form.website_url.value = p.get('website');
     if (p.get('plan') && form.plan.querySelector('option[value="' + p.get('plan').replace(/[^a-z]/g, '') + '"]')) form.plan.value = p.get('plan');
@@ -893,8 +916,15 @@
     });
     document.getElementById('ckGo').addEventListener('click', function () {
       if (pending) {
-        track('begin_checkout', { plan: document.getElementById('ckPlan').textContent, page: PAGE });
-        window.open(pending, '_blank', 'noopener');
+        var plan = document.getElementById('ckPlan').textContent;
+        var price = parseFloat(String(document.getElementById('ckPrice').textContent).replace(/[^0-9.]/g, '')) || undefined;
+        var u = new URL(pending);
+        if (knownEmail) u.searchParams.set('prefilled_email', knownEmail);
+        if (lastResult && lastResult.checkId) u.searchParams.set('client_reference_id', String(lastResult.checkId).replace(/[^A-Za-z0-9_-]/g, '').slice(0, 200));
+        try { sessionStorage.setItem('rg_checkout', JSON.stringify({ plan: plan, value: price, t: Date.now() })); } catch (er) { /* ignore */ }
+        track('begin_checkout', { plan: plan, page: PAGE, value: price, currency: 'USD' });
+        setTimeout(function () { location.href = u.toString(); }, 400); // let analytics send first, same tab: in-app browsers block new windows
+        return;
       }
       closeModal(ck);
     });
