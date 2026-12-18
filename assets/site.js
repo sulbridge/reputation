@@ -154,6 +154,7 @@
     'offer.btnAudit': 'Start the deep audit',
     'mb.audit': 'Deep audit · $249',
     'offer.plans': 'Compare monthly plans',
+    'offer.sample': 'See a sample report',
     'offer.call': 'Talk first: {phone}',
     'offer.callback': 'Request a call back',
     'mb.fix': 'Fix my issues · $249',
@@ -297,6 +298,8 @@
       botText(t('ans.again'));
       input.value = '';
       input.focus();
+    } else if (k === 'audit') {
+      botMsg([el('p', { text: t('ans.audit') }), el('p', {}, [el('a', { href: '/sample-audit.html', target: '_blank', rel: 'noopener', text: t('offer.sample') })])]);
     } else {
       botText(t('ans.' + k));
     }
@@ -658,6 +661,7 @@
           auditButton('btn btn-primary btn-lg', t(ready ? 'offer.btnAudit' : 'offer.btn'))
         ]),
         el('p', { class: 'offer-alt' }, [
+          el('a', { href: '/sample-audit.html', target: '_blank', rel: 'noopener', text: t('offer.sample'), onclick: function () { track('view_sample', { from: 'chat' }); } }),
           el('a', { href: '#pricing', text: t('offer.plans'), onclick: function () { track('view_plans', { from: 'chat' }); } }),
           el('a', { href: 'tel:+15055523317', text: t('offer.call', { phone: PHONE }), onclick: function () { track('phone_click', { location: 'chat_offer' }); } }),
           el('a', { href: '#', text: t('offer.callback'), onclick: function (e) {
