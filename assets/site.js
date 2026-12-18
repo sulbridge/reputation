@@ -33,7 +33,7 @@
     'band.ready.p': 'Your website gives AI assistants what they need. What’s left is reputation: reviews, listings and mentions elsewhere.',
     'band.good.p': 'AI can read your site. A few fixes would make you easier to recommend.',
     'band.partial.p': 'AI can read some of your site, but the gaps make you harder to recommend.',
-    'band.hard.p': 'AI assistants struggle to read or trust your site. Competitors with clearer sites get recommended first.',
+    'band.hard.p': 'AI assistants struggle to read or trust your site. When they can’t confirm your facts, they name someone they can.',
     'result.score': 'AI readiness',
     'result.title': 'Your result for {host}',
     'result.facts': 'AI would read you as: {name}',
@@ -120,14 +120,14 @@
     'gate.p': 'Step-by-step fixes for all {n} issues, ready to forward to your web developer. Free.',
     'gate.email': 'Your email',
     'gate.phone': 'Phone (optional)',
-    'gate.btn': 'Show my plan',
-    'gate.done': 'Here’s your full plan. We have your request too and will follow up by email.',
+    'gate.btn': 'Show my full fix plan',
+    'gate.done': 'Here’s your full plan. Copy it for your developer, or let us do the fixes for you below.',
     'gate.copy': 'Copy plan for your developer',
     'gate.copied': 'Copied',
     'gate.err': 'Please enter a valid email.',
 
     'v.title': 'See what AI says about you today',
-    'v.p': 'This check covers your website only. Ask the assistants yourself: copy a question or open it directly.',
+    'v.p': 'This check covers your website only. Now ask the assistants yourself. If your name isn’t in the answer, that’s the gap the deep audit measures.',
     'v.q1': 'What are the best {noun} in {city}?',
     'v.q1nocity': 'Which {noun} would you recommend, and is {name} one of them?',
     'v.q1generic': 'Is {name} a good choice? What alternatives would you suggest?',
@@ -143,17 +143,19 @@
     'offer.kicker': 'Your next step',
     'offer.kickerRight': 'Deep audit · $249 once',
     'offer.title': 'Get {host} fixed, not just checked',
-    'offer.titleReady': 'Now get {host} recommended',
-    'offer.p': 'The deep audit adds what this check can’t see: how ChatGPT, Gemini and Google AI describe you today and which competitors they name instead. Then we fix the most critical issues for you, starting with:',
+    'offer.titleReady': 'Now see what AI says about {host}',
+    'offer.p': 'The free check sees your website. The deep audit sees what AI actually says: 20 buyer questions, asked 3 times in 5 AI assistants, and who they name instead of you. Then we fix the 3 most critical issues ourselves, starting with:',
     'offer.pReady': 'Your website is in good shape. What decides recommendations now is reputation. The deep audit shows how ChatGPT, Gemini and Google AI describe you and who they name instead, then we fix the 3 most critical issues.',
     'offer.titleUnr': 'Let us open {host} up to AI',
     'offer.pUnr': 'If AI crawlers can’t read your site, nothing else matters. The deep audit finds what blocks them, shows how ChatGPT, Gemini and Google AI describe you today, and we fix the 3 most critical issues.',
-    'offer.plus': 'Plus your reputation signals: reviews, listings and mentions elsewhere',
+    'offer.plus': 'Plus what this check can’t see: your reviews, listings and mentions elsewhere',
     'offer.priceNote': 'one-time. Credited in full if you start a monthly plan within 30 days.',
     'offer.btn': 'Fix these for me',
-    'offer.btnAudit': 'Start the deep audit',
+    'offer.btnAudit': 'Get my deep audit',
     'mb.audit': 'Deep audit · $249',
     'offer.plans': 'Compare monthly plans',
+    'offer.refund': 'Full refund if we can’t deliver the audit and the 3 fixes.',
+    'result.scoreNote': 'This score is your website’s readiness. The AI visibility score in our audit and guarantee also measures what assistants actually say.',
     'offer.sample': 'See a sample report',
     'offer.call': 'Talk first: {phone}',
     'offer.callback': 'Request a call back',
@@ -167,7 +169,7 @@
     'cta.honest': 'Honest note: this check looks at your website only. Whether ChatGPT names you today also depends on reviews, listings and mentions on other sites. Our $249 deep audit measures that.',
 
     'unr.title': 'We couldn’t read {host}',
-    'unr.challenged': 'Your site’s bot protection stopped our automated visit. AI crawlers often get the same treatment unless your firewall lets verified bots through. This is one of the most common reasons businesses stay invisible to AI.',
+    'unr.challenged': 'Your site’s bot protection stopped our automated visit. AI crawlers often get the same treatment unless your firewall lets verified bots through. Usually it’s a firewall setting, and it can be fixed.',
     'unr.other': 'Your site didn’t return a page we could read. If we can’t read it, AI crawlers probably can’t either.',
     'unr.manual': 'We can check it by hand. Leave your email and we’ll send you what we find.',
     'unr.btn': 'Check it for me',
@@ -178,8 +180,8 @@
     'chip.speed': 'How fast will it work?',
     'chip.again': 'Check another website',
     'ans.what': 'The free check opens your homepage the way an AI crawler does, without running JavaScript, and reads your robots.txt and sitemap. It scores 11 signals: crawler access, readable text, business schema, contacts, title and description, FAQ content, freshness, headings, HTTPS, speed and technical tags. It doesn’t ask ChatGPT about you; the deep audit does that.',
-    'ans.diff': 'Free check: your website only, in about 20 seconds. Deep audit ($249 once): how ChatGPT, Gemini and Google AI describe you, which competitors they name, your reviews and listings, and we fix the 3 most critical issues. Monthly plans (from $399): we keep fixing and report what AI says about you.',
-    'ans.audit': 'The deep audit ($249, one payment) covers all 9 layers we track, including how ChatGPT, Gemini and Google AI describe you and which competitors they name, plus your reviews and listings. You get a detailed report with recommendations, and we fix the 3 most critical issues.',
+    'ans.diff': 'Free check: your website only, in about 20 seconds. Deep audit ($249 once): what 5 AI assistants say about you across 300 answers, which competitors they name, your reviews and listings, and we fix the 3 most critical issues. Monthly plans (from $399): we keep fixing and report what AI says about you.',
+    'ans.audit': 'The deep audit ($249, one payment) covers all 9 layers we track: 20 buyer questions asked 3 times in ChatGPT, Gemini, Claude, Perplexity and Grok, the competitors they name, plus your reviews and listings. You get a detailed report with a plan, and we fix the 3 most critical issues.',
     'ans.speed': 'Crawlers usually pick up technical fixes within days to weeks. Being recommended also depends on reviews, listings and mentions elsewhere, so it takes longer: our plans estimate 1.5 to 12 months depending on pace. Nobody controls AI answers, so we never promise a #1 spot.',
     'ans.again': 'Sure. Paste another website below.',
     'ans.nourl': 'I need a website address to check. Paste something like smiledental.com.',
@@ -516,7 +518,8 @@
     ]);
     var today = new Date().toLocaleDateString(lang === 'ar' ? 'ar' : lang, { day: 'numeric', month: 'short', year: 'numeric' });
     var top = el('div', { class: 'report-top mono' }, [el('span', { text: t('report.label') }), el('span', { text: r.host + ' · ' + today })]);
-    var card = el('div', { class: 'card' }, [top, head, signals, facts]);
+    var note = el('p', { class: 'score-note', text: t('result.scoreNote') });
+    var card = el('div', { class: 'card' }, [top, head, signals, facts, note]);
     var children = [card];
     if (r.cached) children.push(el('p', { class: 'honest', text: t('result.cached') }));
     var body = botMsg(children);
@@ -660,6 +663,7 @@
           el('div', { class: 'offer-price' }, [el('b', { text: '$249' }), el('span', { text: t('offer.priceNote') })]),
           auditButton('btn btn-primary btn-lg', t(ready ? 'offer.btnAudit' : 'offer.btn'))
         ]),
+        el('p', { class: 'offer-refund' }, [icon('shield'), t('offer.refund')]),
         el('p', { class: 'offer-alt' }, [
           el('a', { href: '/sample-audit.html', target: '_blank', rel: 'noopener', text: t('offer.sample'), onclick: function () { track('view_sample', { from: 'chat' }); } }),
           el('a', { href: '#pricing', text: t('offer.plans'), onclick: function () { track('view_plans', { from: 'chat' }); } }),
@@ -912,11 +916,20 @@
         document.getElementById('ckRecurring').hidden = once;
         document.getElementById('ckGuarantee').hidden = once;
         document.getElementById('ckCredit').hidden = !once;
+        var rf = document.getElementById('ckRefund'); if (rf) rf.hidden = !once;
+        var ds = document.getElementById('ckDownsell'); if (ds) ds.hidden = once;
         var forEl = document.getElementById('ckFor');
         if (forEl) { forEl.hidden = !(lastResult && lastResult.host); if (lastResult && lastResult.host) forEl.textContent = t('ck.for', { host: lastResult.host }); }
         track('select_plan', { plan: b.dataset.plan, page: PAGE });
         openModal(ck);
       })();
+    });
+    var dsBtn = document.getElementById('ckDownsell');
+    if (dsBtn) dsBtn.addEventListener('click', function () {
+      track('checkout_downsell', { page: PAGE });
+      var b = document.createElement('button');
+      b.dataset.plan = AUDIT.plan; b.dataset.price = AUDIT.price; b.dataset.once = '1'; b.dataset.link = AUDIT.link;
+      b.style.display = 'none'; document.body.appendChild(b); b.click(); b.remove();
     });
     document.getElementById('ckGo').addEventListener('click', function () {
       if (pending) {
