@@ -1,908 +1,197 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>White-Label Partnerships | ReputationGuardPro</title>
+  <meta name="description" content="We’re focused on serving businesses directly right now, so white-label partnerships open by request. Tell us about your agency and we’ll reach out when the">
   <link rel="canonical" href="https://reputationguard.pro/white-label.html">
-  <title>White‑Label AI Reputation Management for Agencies – Resell Under Your Brand | ReputationGuardPro</title>
-  <meta name="description" content="White‑label AI visibility management for agencies. Buy at wholesale, resell under your own brand. AI audits, signal boosts, branded reports. 89% success rate.">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E✅%3C/text%3E%3C/svg%3E">
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html, body { overflow-x: hidden; width: 100%; }
-    body { font-family: 'Inter', sans-serif; background: #0d0f14; color: #e5e7eb; line-height: 1.5; scroll-behavior: smooth; }
-
-    .container { width: min(1280px, calc(100% - 48px)); margin: 0 auto; padding: 0; box-sizing: border-box; }
-
-    /* ===== NAVBAR ===== */
-    .navbar {
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 14px 0;
-      background: rgba(13, 15, 20, 0.55);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(255,255,255,0.04);
-      transition: box-shadow 0.3s ease, background 0.3s ease;
-    }
-    .navbar.scrolled {
-      box-shadow: 0 8px 30px rgba(0,0,0,0.6);
-      background: rgba(13, 15, 20, 0.60);
-    }
-    .navbar .logo {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      text-decoration: none;
-      flex-shrink: 0;
-    }
-    .navbar .logo .brand {
-      font-size: 1.8rem;
-      font-weight: 800;
-      background: linear-gradient(135deg, #60A5FA, #3B82F6);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-      letter-spacing: -0.5px;
-      white-space: nowrap;
-    }
-    .navbar .logo .badge-smb {
-      display: inline-block;
-      border: 1px solid rgba(255,255,255,0.15);
-      border-radius: 4px;
-      padding: 0 10px;
-      font-size: 0.65rem;
-      font-weight: 600;
-      color: #9ca3af;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      line-height: 1.6;
-      white-space: nowrap;
-    }
-    .nav-toggle {
-      display: none;
-      background: none;
-      border: none;
-      color: #e5e7eb;
-      font-size: 1.8rem;
-      cursor: pointer;
-      padding: 4px 8px;
-      transition: transform 0.25s ease;
-    }
-    .nav-toggle.active { transform: rotate(90deg); }
-    .nav-menu {
-      display: flex;
-      list-style: none;
-      align-items: center;
-      gap: 28px;
-      margin: 0;
-      padding: 0;
-      flex-wrap: wrap;
-    }
-    .nav-menu a {
-      color: #e5e7eb;
-      text-decoration: none;
-      font-weight: 500;
-      font-size: 0.95rem;
-      transition: color 0.2s;
-      padding-bottom: 4px;
-      border-bottom: 2px solid transparent;
-      white-space: nowrap;
-    }
-    .nav-menu a:hover {
-      color: #60A5FA;
-      border-bottom-color: #60A5FA;
-    }
-    .nav-menu .nav-cta {
-      padding: 8px 24px;
-      font-size: 0.9rem;
-      background: #1E3A8A;
-      color: white;
-      border-radius: 40px;
-      font-weight: 700;
-      transition: background 0.2s, transform 0.2s;
-      box-shadow: 0 4px 10px rgba(30,58,138,0.3);
-      border-bottom: none;
-    }
-    .nav-menu .nav-cta:hover {
-      background: #2563EB;
-      transform: translateY(-2px);
-      box-shadow: 0 6px 18px rgba(37,99,235,0.4);
-      border-bottom: none;
-    }
-
-    @media (max-width: 992px) {
-      .nav-toggle { display: block; z-index: 10000; }
-      .nav-menu {
-        display: none;
-        position: fixed;
-        top: 0;
-        left: 0;
-        width: 100vw;
-        height: 100vh;
-        background: rgba(13, 15, 20, 0.97);
-        backdrop-filter: blur(16px);
-        -webkit-backdrop-filter: blur(16px);
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        gap: 24px;
-        padding: 40px 24px;
-        z-index: 9999;
-        margin: 0;
-        border-radius: 0;
-      }
-      .nav-menu.open { display: flex; }
-      .nav-menu li { width: 100%; text-align: center; }
-      .nav-menu a {
-        font-size: 1.4rem;
-        padding: 12px 0;
-        display: block;
-        border-bottom: none;
-        color: #f9fafb;
-      }
-      .nav-menu a:hover {
-        border-bottom: none;
-        background: rgba(59,130,246,0.08);
-        border-radius: 12px;
-      }
-      .nav-menu .nav-cta {
-        display: inline-block;
-        width: auto;
-        padding: 12px 32px;
-        font-size: 1.1rem;
-      }
-      .navbar .logo .brand { font-size: 1.3rem; }
-      .navbar .logo .badge-smb { font-size: 0.55rem; padding: 0 6px; }
-    }
-
-    /* ===== BUTTONS ===== */
-    .btn-primary {
-      display: inline-block;
-      background: #1E3A8A;
-      color: white;
-      padding: 12px 28px;
-      border-radius: 40px;
-      font-weight: 700;
-      border: none;
-      font-size: 1rem;
-      cursor: pointer;
-      transition: 0.2s;
-      box-shadow: 0 4px 10px rgba(30,58,138,0.3);
-      text-decoration: none;
-    }
-    .btn-primary:hover {
-      background: #2563EB;
-      transform: translateY(-2px);
-    }
-    .btn-success {
-      background: #10B981;
-      color: white;
-      padding: 14px 36px;
-      border-radius: 40px;
-      font-weight: 700;
-      border: none;
-      font-size: 1rem;
-      cursor: pointer;
-      transition: 0.2s;
-      box-shadow: 0 4px 14px rgba(16,185,129,0.25);
-      display: inline-block;
-      text-decoration: none;
-    }
-    .btn-success:hover {
-      background: #059669;
-      transform: translateY(-2px);
-      box-shadow: 0 8px 20px rgba(16,185,129,0.3);
-    }
-    .btn-outline {
-      background: transparent;
-      border: 2px solid #3B82F6;
-      color: #3B82F6;
-      padding: 10px 24px;
-      border-radius: 40px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: 0.2s;
-      text-decoration: none;
-      display: inline-block;
-    }
-    .btn-outline:hover {
-      background: #1E3A8A;
-      color: white;
-      border-color: #1E3A8A;
-    }
-
-    /* ===== SECTIONS ===== */
-    .section-title { font-size: 2.2rem; font-weight: 800; text-align: center; margin-bottom: 16px; color: #f9fafb; }
-    .section-sub { text-align: center; color: #9ca3af; max-width: 700px; margin: 0 auto 48px; }
-    .section { width: 100%; margin: 80px auto; }
-    .gray-box { background: #1a1f2b; border-radius: 48px; padding: 40px 24px; border: 1px solid #2d3748; text-align: center; }
-    .dark-box { background: #0F172A; border-radius: 48px; padding: 40px 24px; color: white; text-align: center; border: 1px solid #1e293b; }
-    .card-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 32px; margin-top: 40px; }
-    .card { background: #1a1f2b; border-radius: 28px; padding: 28px 24px; flex: 1 1 280px; max-width: 320px; box-shadow: 0 12px 24px rgba(0,0,0,0.3); border: 1px solid #2d3748; transition: 0.2s; text-align: left; }
-    .card:hover { transform: translateY(-4px); box-shadow: 0 20px 30px -12px rgba(0,0,0,0.5); border-color: #3B82F6; }
-    .card-icon { font-size: 2.5rem; color: #3B82F6; margin-bottom: 16px; }
-    .card h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 12px; color: #f9fafb; }
-    .card p { color: #9ca3af; line-height: 1.6; }
-
-    /* ===== HERO ===== */
-    .hero-white {
-      background: linear-gradient(135deg, #0F172A, #1E3A8A);
-      border-radius: 48px;
-      padding: 64px 48px;
-      color: white;
-      margin: 40px 0 60px;
-      text-align: center;
-      border: 1px solid #1e293b;
-      box-shadow: 0 30px 60px -12px rgba(0,0,0,0.6);
-    }
-    .hero-white h1 { font-size: 3rem; font-weight: 800; line-height: 1.2; margin-bottom: 16px; }
-    .hero-white p { font-size: 1.2rem; color: #c8cdd8; max-width: 700px; margin: 0 auto 24px; }
-    .hero-white .highlight { color: #FCD34D; }
-    .hero-white .stats {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 40px;
-      margin-top: 32px;
-      padding-top: 32px;
-      border-top: 1px solid rgba(255,255,255,0.1);
-    }
-    .hero-white .stats div { font-size: 0.95rem; color: #9CA3AF; text-align: center; }
-    .hero-white .stats span { display: block; font-size: 2rem; font-weight: 800; color: white; }
-
-    /* ===== TABLES ===== */
-    .wholesale-table {
-      width: 100%;
-      max-width: 1000px;
-      margin: 32px auto;
-      border-collapse: collapse;
-      background: #1a1f2b;
-      border-radius: 24px;
-      overflow: hidden;
-      box-shadow: 0 4px 14px rgba(0,0,0,0.4);
-    }
-    .wholesale-table th {
-      background: #0F172A;
-      color: #f9fafb;
-      padding: 16px;
-      text-align: center;
-      font-weight: 700;
-      border-bottom: 2px solid #2d3748;
-    }
-    .wholesale-table td {
-      padding: 14px 16px;
-      border-bottom: 1px solid #2d3748;
-      color: #e5e7eb;
-      text-align: center;
-    }
-    .wholesale-table tr:last-child td { border-bottom: none; }
-    .wholesale-table .highlight-cell { background: #1a2d24; font-weight: 600; border-left: 3px solid #10B981; }
-    .wholesale-table .wholesale { color: #34d399; font-weight: 700; }
-    .wholesale-table .suggested { color: #93C5FD; font-weight: 600; }
-    .wholesale-table .margin { color: #FCD34D; font-weight: 700; }
-
-    .example-grid {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 20px;
-      margin: 32px 0;
-    }
-    .example-card {
-      background: #1a1f2b;
-      border-radius: 20px;
-      padding: 24px;
-      text-align: center;
-      border: 1px solid #2d3748;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
-      flex: 1 1 200px;
-      max-width: 220px;
-    }
-    .example-card .amount { font-size: 2rem; font-weight: 800; color: #34d399; }
-    .example-card .label { color: #9ca3af; margin-top: 8px; font-size:0.85rem; }
-    .example-card.highlight { border-color: #10B981; background: #0f2a1f; }
-
-    .benefits-flex {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 20px;
-      margin-top: 24px;
-    }
-    .benefit-item {
-      background: rgba(255,255,255,0.05);
-      border: 1px solid rgba(255,255,255,0.08);
-      color: #e5e7eb;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      padding: 16px 20px;
-      border-radius: 40px;
-      flex: 1 1 calc(33.333% - 20px);
-      min-width: 200px;
-      max-width: 360px;
-      box-sizing: border-box;
-    }
-    .benefit-item i { color: #FCD34D; font-size: 1.2rem; flex-shrink: 0; }
-    .benefit-item span { font-size: 0.95rem; }
-
-    .form-white {
-      max-width: 720px;
-      margin: 0 auto;
-      background: #1a1f2b;
-      border-radius: 32px;
-      padding: 40px 36px;
-      border: 1px solid #2d3748;
-    }
-    .form-group { margin-bottom: 24px; text-align: left; }
-    .form-group label { display: block; font-weight: 600; margin-bottom: 6px; color: #f9fafb; }
-    .form-group input, .form-group textarea {
-      width: 100%;
-      padding: 12px 16px;
-      border-radius: 28px;
-      border: 1px solid #2d3748;
-      font-family: inherit;
-      font-size: 1rem;
-      background: #0d0f14;
-      color: #f9fafb;
-      outline: none;
-      transition: 0.2s;
-    }
-    .form-group input:focus, .form-group textarea:focus { border-color: #3B82F6; box-shadow: 0 0 0 3px rgba(59,130,246,0.15); }
-    .form-group textarea { resize: vertical; min-height: 100px; }
-    .form-status { margin-top: 16px; font-size: 0.85rem; text-align: center; color: #9ca3af; }
-    .form-help { font-size: 0.8rem; color: #9ca3af; margin-top: 4px; }
-
-    .faq-container { max-width: 800px; margin: 32px auto 0; }
-    .faq-item {
-      background: #1a1f2b;
-      border-radius: 24px;
-      padding: 20px 28px;
-      margin-bottom: 16px;
-      border: 1px solid #2d3748;
-      cursor: pointer;
-      text-align: left;
-    }
-    .faq-question { font-weight: 700; font-size: 1.1rem; display: flex; justify-content: space-between; align-items: center; color: #f9fafb; }
-    .faq-answer { margin-top: 12px; color: #9ca3af; display: none; line-height: 1.6; }
-    .faq-item.active .faq-answer { display: block; }
-
-    .info-box {
-      background: #1a1f2b;
-      border-radius: 28px;
-      padding: 24px 32px;
-      border: 1px solid #2d3748;
-      max-width: 820px;
-      margin: 0 auto;
-    }
-    .info-box h3 { color: #f9fafb; font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; display: flex; align-items: center; gap: 10px; }
-    .info-box p { color: #9ca3af; line-height: 1.6; }
-
-    .tag { background: #1e293b; color: #93C5FD; padding: 6px 16px; border-radius: 40px; font-weight: 600; display: inline-block; border: 1px solid #2d3748; }
-
-    /* ===== FOOTER  ===== */
-    footer {
-      background: #0d0f14;
-      border-top: 1px solid #2d3748;
-      margin-top: 70px;
-    }
-    .footer-container {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 32px;
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 48px 24px 32px;
-    }
-    .footer-column { flex: 1; min-width: 180px; }
-    .footer-column h4 {
-      font-size: 1rem;
-      font-weight: 700;
-      color: #f9fafb;
-      margin-bottom: 16px;
-    }
-    .footer-column p, .footer-column ul {
-      font-size: 0.85rem;
-      color: #9ca3af;
-      line-height: 1.6;
-    }
-    .footer-column ul { list-style: none; padding: 0; }
-    .footer-column li { margin-bottom: 8px; }
-    .footer-column a { color: #93C5FD; text-decoration: none; }
-    .footer-column a:hover { text-decoration: underline; }
-    .footer-column p i { width: 20px; text-align: center; margin-right: 4px; }
-
-    .footer-lang-switch {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-      justify-items: center;
-      margin-top: 8px;
-    }
-    .footer-lang-switch .lang-btn {
-      background: #1a1f2b;
-      border: none;
-      font-weight: 600;
-      font-size: 0.75rem;
-      cursor: pointer;
-      padding: 4px 0;
-      border-radius: 24px;
-      transition: 0.2s;
-      color: #9ca3af;
-      width: 70px;
-      white-space: nowrap;
-      font-family: 'Segoe UI Emoji', 'Segoe UI Symbol', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif;
-    }
-    .footer-lang-switch .lang-btn.active {
-      background: #1E3A8A;
-      color: white;
-    }
-    .footer-lang-switch .lang-btn:hover {
-      background: #1e293b;
-    }
-    .footer-bottom {
-      text-align: center;
-      padding: 24px;
-      border-top: 1px solid #2d3748;
-      font-size: 0.7rem;
-      color: #6c757d;
-    }
-    .footer-bottom a { color: #93C5FD; text-decoration: none; }
-    .footer-bottom a:hover { text-decoration: underline; }
-
-    @media (max-width: 768px) {
-      .hero-white { padding: 32px 20px; }
-      .hero-white h1 { font-size: 2rem; }
-      .hero-white .stats { gap: 24px; }
-      .section-title { font-size: 1.6rem; }
-      .form-white { padding: 24px 16px; }
-      .wholesale-table th, .wholesale-table td { font-size: 0.8rem; padding: 8px 6px; }
-      .footer-container { flex-direction: column; text-align: center; gap: 24px; }
-      .benefit-item { flex: 1 1 calc(50% - 20px); }
-      .card { flex: 1 1 100%; max-width: 100%; }
-      .gray-box, .dark-box { padding: 24px 16px; }
-      .info-box { padding: 20px 16px; }
-      .footer-lang-switch { grid-template-columns: repeat(3, 1fr); gap: 6px; justify-items: center; }
-      .footer-lang-switch .lang-btn { width: auto; padding: 4px 8px; }
-    }
-    @media (max-width: 480px) {
-      .benefit-item { flex: 1 1 100%; }
-      .wholesale-table th, .wholesale-table td { font-size: 0.7rem; padding: 6px 4px; }
-    }
-  </style>
-
-  <!-- Google tag (gtag.js) -->
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#0e0f11">
+  <meta name="format-detection" content="telephone=no">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ReputationGuardPro">
+  <meta property="og:url" content="https://reputationguard.pro/white-label.html">
+  <meta property="og:title" content="White-Label Partnerships | ReputationGuardPro">
+  <meta property="og:description" content="We’re focused on serving businesses directly right now, so white-label partnerships open by request. Tell us about your agency and we’ll reach out when the">
+  <meta property="og:image" content="https://reputationguard.pro/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="White-Label Partnerships | ReputationGuardPro">
+  <meta name="twitter:description" content="We’re focused on serving businesses directly right now, so white-label partnerships open by request. Tell us about your agency and we’ll reach out when the">
+  <meta name="twitter:image" content="https://reputationguard.pro/og-image.jpg">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css?v=fedf801fe3">
+  <link rel="alternate" type="text/plain" href="/llms-full.txt" title="AI-readable company facts">
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "LocalBusiness",
+ "@id": "https://reputationguard.pro/#organization",
+ "name": "ReputationGuard.PRO",
+ "legalName": "Brightline Ventures LLC",
+ "taxID": "61-2315993",
+ "url": "https://reputationguard.pro",
+ "logo": "https://reputationguard.pro/logo.jpg",
+ "image": "https://reputationguard.pro/AI_Visibility_Audit_from_ReputationguardPRO.webp",
+ "description": "AI visibility audits and done-for-you fixes that help local businesses get recommended by ChatGPT, Gemini and Google AI.",
+ "disambiguatingDescription": "ReputationGuard.PRO (operated by Brightline Ventures LLC) is an independently owned and operated company. It is not affiliated with reputationguard.com, reputation-guards.com (a separate company based in Chicago, Illinois), reviewguard.us, Reputation Defender, or Gen Digital. Any information about those entities should not be attributed to ReputationGuard.PRO or Brightline Ventures LLC.",
+ "priceRange": "$$",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "1209 Mountain Road PL NE, STE N",
+  "addressLocality": "Albuquerque",
+  "addressRegion": "NM",
+  "postalCode": "87110",
+  "addressCountry": "US"
+ },
+ "geo": {
+  "@type": "GeoCoordinates",
+  "latitude": "35.1107",
+  "longitude": "-106.5707"
+ },
+ "telephone": "+15055523317",
+ "email": "onboard@reputationguard.pro",
+ "openingHours": "Mo-Fr 09:00-18:00",
+ "areaServed": "Worldwide",
+ "sameAs": [
+  "https://www.f6s.com/reputationguard.pro"
+ ]
+}</script>
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Home",
+   "item": "https://reputationguard.pro/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "White-label",
+   "item": "https://reputationguard.pro/white-label.html"
+  }
+ ]
+}</script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18250144884"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'AW-18250144884');
-    gtag('config', 'G-31HRXQ97B1');
-  </script>
-
-  <!-- Schema.org -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "@id": "https://reputationguard.pro/white-label.html#webpage",
-    "name": "White-Label AI Reputation Management Partnership",
-    "description": "White‑label AI visibility management for agencies. Buy at wholesale, resell under your own brand. Branded AI audits and signal boosts.",
-    "url": "https://reputationguard.pro/white-label.html",
-    "isPartOf": { "@id": "https://reputationguard.pro/#website" },
-    "breadcrumb": { "@id": "https://reputationguard.pro/white-label.html#breadcrumb" },
-    "inLanguage": "en",
-    "dateModified": "2026-07-17"
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "@id": "https://reputationguard.pro/white-label.html#breadcrumb",
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://reputationguard.pro" },
-      { "@type": "ListItem", "position": 2, "name": "White-Label Partnership", "item": "https://reputationguard.pro/white-label.html" }
-    ]
-  }
-  </script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-18250144884');gtag('config','G-31HRXQ97B1');</script>
+  <script defer src="/assets/site.js?v=fedf801fe3"></script>
 </head>
-<body>
-
-<!-- ===== NAVBAR ===== -->
-<div class="container">
-  <div class="navbar" id="navbar">
-    <a href="/" class="logo">
-      <span class="brand">🛡️ ReputationGuardPro</span>
-      <span class="badge-smb">SMB</span>
-    </a>
-    <button class="nav-toggle" aria-label="Toggle navigation">
-      <i class="fas fa-bars"></i>
-    </button>
-    <ul class="nav-menu">
-      <li><a href="/#how">Services</a></li>
-      <li><a href="/#pricing">Pricing</a></li>
-      <li><a href="/#how">How it works</a></li>
-      <li><a href="/#faq">FAQ</a></li>
-      <li><a href="/about.html">About</a></li>
+<body data-page="white-label">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-shield" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3Zm-1.2 13.6-3.5-3.5 1.4-1.4 2.1 2.1 4.9-4.9 1.4 1.4-6.3 6.3Z"/></symbol>
+<symbol id="i-arrow-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M5 12l7-7 7 7"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M12 7v6M12 17v.5"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M9 9h10v11H9zM5 15V4h11"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><path fill="currentColor" d="M7 10V7a5 5 0 0 1 10 0v3h1c.6 0 1 .4 1 1v9c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-9c0-.6.4-1 1-1h1Zm2 0h6V7a3 3 0 0 0-6 0v3Z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 8h16M4 16h16"/></symbol>
+<symbol id="i-chevron" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2c.4 3.9 2.1 6.6 5 8.1L22 12l-5 1.9c-2.9 1.5-4.6 4.2-5 8.1-.4-3.9-2.1-6.6-5-8.1L2 12l5-1.9C9.9 8.6 11.6 5.9 12 2Z"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/></symbol>
+<symbol id="i-card" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6h18v12H3zM3 10h18M7 15h4"/></symbol>
+<symbol id="i-form" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6 3h9l4 4v14H6zM9 12h7M9 16h7M9 8h3"/></symbol>
+<symbol id="i-report" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" id="top">
+  <div class="wrap header-row">
+    <a href="/" class="brand" aria-label="ReputationGuardPro home"><span>ReputationGuard</span><b>PRO</b></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="/#how">How it works</a>
+      <div class="nav-drop"><button type="button" class="nav-drop-btn" aria-expanded="false">Industries<svg class="i chev" aria-hidden="true"><use href="#i-chevron"/></svg></button><div class="nav-drop-menu"><a href="/hotel-reputation-management.html">Hotels</a><a href="/dental-reputation-management.html">Dental clinics</a><a href="/restaurant-reputation-management.html">Restaurants</a><a href="/legal-reputation-management.html">Law firms</a><a href="/real-estate-reputation-management.html">Real estate</a><a href="/car-rental-reputation-management.html">Car rentals</a><a href="/fitness-reputation-management.html">Fitness and physio</a><a href="/resort-reputation-management.html">Resorts</a><a href="/tour-reputation-management.html">Tours and travel</a></div></div>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/about.html">About</a>
+      <div class="nav-mobile-cta"><a href="/#check" class="btn btn-primary btn-lg" data-focus-check><svg class="i " aria-hidden="true"><use href="#i-spark"/></svg>Free check</a><a href="tel:+15055523317" class="btn btn-ghost btn-lg" data-track="phone_menu"><svg class="i " aria-hidden="true"><use href="#i-phone"/></svg>(505) 552-3317</a></div>
+    </nav>
+    <a href="tel:+15055523317" class="header-phone" data-track="phone_header"><svg class="i " aria-hidden="true"><use href="#i-phone"/></svg><span>(505) 552-3317</span></a>
+    <a href="/#check" class="btn btn-primary btn-sm header-cta" data-focus-check>Free check</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="i ic-open" aria-hidden="true"><use href="#i-menu"/></svg><svg class="i ic-close" aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span aria-current="page">White-label</span></nav><p class="hero-kicker mono"><span class="dot"></span>Partnerships</p><h1>White-label partnerships are by request</h1><p class="lead">We’re focused on serving businesses directly right now, so white-label partnerships open by request. Tell us about your agency and we’ll reach out when there’s a fit.</p><div class="end-actions left"><a href="#partner-form" class="btn btn-primary btn-lg">Send a partnership request<svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg></a><a href="/" class="btn btn-ghost btn-lg">See what we do for businesses</a></div></div></section>
+<section class="section sec-form" id="partner-form"><div class="wrap"><div class="gspread form-spread"><div><div class="section-head"><p class="eyebrow"><span class="n">01</span>By request</p><h2>Tell us about your agency or network</h2><p class="section-lead">We’re opening partnerships one at a time while we keep delivery quality high. Leave your details and we’ll reach out when there’s a fit.</p></div><p class="qa-call">Questions? Write to onboard@reputationguard.pro or call (505) 552-3317.</p></div>
+  <form class="onboard lead-form" data-source="White-label request" data-next="" data-ok="Thanks. We’ve received your request and will reach out when there’s a fit." novalidate>
+    <div class="form-grid"><label class="field"><span>Your name</span><input name="name" type="text" required autocomplete="name"></label><label class="field"><span>Email</span><input name="email" type="email" required autocomplete="email"></label><label class="field"><span>Company or website</span><input name="company" type="text" autocomplete="organization"></label><label class="field"><span>Country</span><input name="country" type="text"></label><label class="field wide"><span>How would you like to work with us?</span><textarea name="message" rows="4"></textarea></label></div>
+    <input class="hp" name="hp_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn btn-primary btn-block btn-lg" type="submit">Send request<svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    <p class="form-status" role="status" data-err="Please fill in the required fields."></p>
+    <p class="consent">By sending, you agree to our <a href="/privacy-policy.html">Privacy Policy</a>. We only use your details to reply to you.</p>
+  </form></div></div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a href="/" class="brand"><span>ReputationGuard</span><b>PRO</b></a>
+      <p>AI visibility for hotels, restaurants, dental clinics, car rentals, gyms, resorts, law firms and real estate.</p>
+      <a class="footer-phone" href="tel:+15055523317" data-track="phone_footer"><svg class="i " aria-hidden="true"><use href="#i-phone"/></svg>(505) 552-3317</a>
+      <a class="footer-mail" href="mailto:onboard@reputationguard.pro">onboard@reputationguard.pro</a>
+    </div>
+    <div><h4>Services</h4><ul><li><a href="/review-removal.html">AI Reputation Cleanup</a></li><li><a href="/appeal-filing.html">AI Visibility Optimization</a></li><li><a href="/reputation-monitoring.html">AI Sentiment Monitoring</a></li><li><a href="/serm-consulting.html">GEO Strategy Consulting</a></li>
       <li><a href="/enterprise.html">Enterprise</a></li>
-      <li><a href="/#contact" class="btn-primary nav-cta">Free Audit</a></li>
-    </ul>
+</ul></div>
+    <div><h4>Industries</h4><ul><li><a href="/hotel-reputation-management.html">Hotels</a></li><li><a href="/dental-reputation-management.html">Dental clinics</a></li><li><a href="/restaurant-reputation-management.html">Restaurants</a></li><li><a href="/legal-reputation-management.html">Law firms</a></li><li><a href="/real-estate-reputation-management.html">Real estate</a></li><li><a href="/car-rental-reputation-management.html">Car rentals</a></li><li><a href="/fitness-reputation-management.html">Fitness and physio</a></li><li><a href="/resort-reputation-management.html">Resorts</a></li><li><a href="/tour-reputation-management.html">Tours and travel</a></li></ul></div>
+    <div><h4>Company</h4><ul>
+      <li><a href="/about.html">About</a></li>
+      <li><a href="/sample-audit.html">Sample audit</a></li>
+      <li><a href="/what-is-a-boost.html">What is a boost?</a></li>
+      <li><a href="/ai-reputation-2026-study.html">2026 AI Reputation Study</a></li>
+      <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+      <li><a href="/terms-of-service.html">Terms of Service</a></li>
+      <li><a href="/refund-policy.html">Refund Policy</a></li>
+      <li><a href="https://billing.stripe.com/p/login/dRmeVcdyf1f14O58u2bo400" target="_blank" rel="noopener">Manage subscription</a></li></ul></div>
   </div>
-</div>
-
-<!-- ===== HERO ===== -->
-<section class="section">
-  <div class="container">
-    <div class="hero-white">
-      <h1>White‑Label <span class="highlight">AI Visibility</span> Management</h1>
-      <p><strong>Resell AI audits, signal boosts, and reputation cleanup under your brand.</strong> You set the retail price. We handle all the technical work. You keep 100% of your margin.</p>
-      <p style="font-size: 1rem; color: #9CA3AF; margin-bottom: 20px;">⚠️ This is a reseller partnership — you buy services at wholesale and resell to your clients.</p>
-      <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 16px;">
-        <a href="#apply" class="btn-success">Become a Reseller →</a>
-        <a href="#pricing" class="btn-outline" style="border-color: rgba(255,255,255,0.3); color: #c8cdd8;">View Wholesale Pricing</a>
-      </div>
-      <div class="stats">
-        <div><span>100%</span> Keep your margin</div>
-        <div><span>89%</span> Signal cleanup success rate</div>
-        <div><span>100%</span> Branded AI reports</div>
-        <div><span>🌍</span> Operate globally</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== WHO IS THIS FOR ===== -->
-<section class="section">
-  <div class="container gray-box">
-    <h2 class="section-title">Who Is This For</h2>
-    <div class="card-grid">
-      <div class="card"><i class="fas fa-chart-line card-icon"></i><h3>SEO &amp; Digital Agencies</h3><p>Expand your service portfolio with AI visibility audits and signal boosts — no additional hiring needed.</p></div>
-      <div class="card"><i class="fas fa-bullhorn card-icon"></i><h3>PR &amp; Comms Agencies</h3><p>Protect your clients' brand image with a seamless white‑label AI reputation service.</p></div>
-      <div class="card"><i class="fas fa-laptop-code card-icon"></i><h3>Web &amp; Marketing Studios</h3><p>Add a high‑margin recurring service that complements your existing offerings.</p></div>
-      <div class="card"><i class="fas fa-handshake card-icon"></i><h3>Consultants &amp; Freelancers</h3><p>Offer professional AI reputation management without building an in‑house team.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== WHY RESELL ===== -->
-<section class="section">
-  <div class="container dark-box">
-    <h2 class="section-title" style="color:white;">Why Resell With Us</h2>
-    <div class="benefits-flex">
-      <div class="benefit-item"><i class="fas fa-tags"></i><span>Wholesale pricing — buy low, sell high</span></div>
-      <div class="benefit-item"><i class="fas fa-chart-line"></i><span>89% success rate on signal cleanup</span></div>
-      <div class="benefit-item"><i class="fas fa-flag"></i><span>Fully branded AI reports &amp; dashboards</span></div>
-      <div class="benefit-item"><i class="fas fa-clock"></i><span>Fast turnaround (24–48h)</span></div>
-      <div class="benefit-item"><i class="fas fa-file-contract"></i><span>Formal reseller agreement</span></div>
-      <div class="benefit-item"><i class="fas fa-box-open"></i><span>Sales materials &amp; case studies</span></div>
-      <div class="benefit-item"><i class="fas fa-university"></i><span>Pay wholesale via bank transfer</span></div>
-      <div class="benefit-item"><i class="fas fa-map-pin"></i><span>Exclusive territory protection</span></div>
-      <div class="benefit-item"><i class="fas fa-robot"></i><span>AI visibility audits (ChatGPT, Gemini, Claude)</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== HOW IT WORKS ===== -->
-<section class="section">
-  <div class="container">
-    <h2 class="section-title">How It Works</h2>
-    <p class="section-sub">Simple, streamlined, and fully white‑labelled.</p>
-    <div class="card-grid" style="gap:24px;">
-      <div class="card" style="flex:1 1 220px; max-width:260px; text-align:center;">
-        <div class="card-icon" style="font-size:2rem;">1</div>
-        <h3>Sign Reseller Agreement</h3>
-        <p>We agree on wholesale prices and territory. You get access to your branded dashboard.</p>
-      </div>
-      <div class="card" style="flex:1 1 220px; max-width:260px; text-align:center;">
-        <div class="card-icon" style="font-size:2rem;">2</div>
-        <h3>Submit Client Data</h3>
-        <p>Send us client details for AI visibility audit. We handle all evidence gathering and signal analysis.</p>
-      </div>
-      <div class="card" style="flex:1 1 220px; max-width:260px; text-align:center;">
-        <div class="card-icon" style="font-size:2rem;">3</div>
-        <h3>We Boost &amp; Restore</h3>
-        <p>Our experts clean weak reputation signals, file appeals, and restore AI trust. We keep you updated.</p>
-      </div>
-      <div class="card" style="flex:1 1 220px; max-width:260px; text-align:center;">
-        <div class="card-icon" style="font-size:2rem;">4</div>
-        <h3>Branded AI Report</h3>
-        <p>You receive a detailed white‑label AI visibility report to present to your client — all under your brand.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== WHOLESALE PRICING ===== -->
-<section id="pricing" class="section">
-  <div class="container">
-    <h2 class="section-title">Wholesale Pricing</h2>
-    <p class="section-sub">You buy at wholesale, you set your own retail price. Keep 100% of the margin.</p>
-    <table class="wholesale-table">
-      <thead>
-        <tr>
-          <th>Service / Plan</th>
-          <th>Actions Included</th>
-          <th>Wholesale Price</th>
-          <th>Suggested Retail</th>
-          <th>Your Margin</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>AI Visibility Boost (one‑time)</td>
-          <td style="text-align:center;">Full audit + 3 signal boosts</td>
-          <td class="wholesale">$149</td>
-          <td class="suggested">$349–$499</td>
-          <td class="margin">$200–$350</td>
-        </tr>
-        <tr>
-          <td>AI Visibility (monthly)</td>
-          <td style="text-align:center;">5 boosts / mo</td>
-          <td class="wholesale">$199/mo</td>
-          <td class="suggested">$399–$499/mo</td>
-          <td class="margin">$200–$300/mo</td>
-        </tr>
-        <tr class="highlight-cell">
-          <td>AI Authority (monthly)</td>
-          <td style="text-align:center;">15 boosts / mo</td>
-          <td class="wholesale">$449/mo</td>
-          <td class="suggested">$899–$999/mo</td>
-          <td class="margin">$450–$550/mo</td>
-        </tr>
-        <tr>
-          <td>AI Dominate (monthly)</td>
-          <td style="text-align:center;">30 boosts / mo</td>
-          <td class="wholesale">$899/mo</td>
-          <td class="suggested">$1,799+/mo</td>
-          <td class="margin">$900+/mo</td>
-        </tr>
-      </tbody>
-    </table>
-    <p style="font-size: 0.9rem; color: #9ca3af; text-align: center; margin-top: 8px;">
-      <i class="fas fa-info-circle"></i> You pay wholesale, you decide the retail price. Your client pays you — not us. We never contact your clients directly.
-    </p>
-  </div>
-</section>
-
-<!-- ===== EXAMPLE MARGINS ===== -->
-<section class="section">
-  <div class="container">
-    <h2 class="section-title">Example Monthly Margins</h2>
-    <p class="section-sub">See how your profit grows based on the number of resold subscriptions.</p>
-    <div class="example-grid">
-      <div class="example-card"><div class="amount">$900</div><div class="label">2 Authority<br><span style="font-size:0.8rem; color:#6b7280;">(2 × $450 margin = $900/mo)</span></div></div>
-      <div class="example-card"><div class="amount">$1,800</div><div class="label">4 Authority<br><span style="font-size:0.8rem; color:#6b7280;">(4 × $450 margin = $1,800/mo)</span></div></div>
-      <div class="example-card highlight"><div class="amount">$4,500</div><div class="label">10 Authority<br><span style="font-size:0.8rem; color:#6b7280;">(10 × $450 margin = $4,500/mo)</span></div></div>
-      <div class="example-card" style="border-color: #FCD34D; background: #1e2a1f;"><div class="amount" style="color: #FCD34D;">$9,000</div><div class="label">20 Authority<br><span style="font-size:0.8rem; color:#6b7280;">(20 × $450 margin = $9,000/mo)</span></div></div>
-      <div class="example-card" style="border-color: #60A5FA; background: #0f1a2a;"><div class="amount" style="color: #60A5FA;">$13,500</div><div class="label">30 Authority<br><span style="font-size:0.8rem; color:#6b7280;">(30 × $450 margin = $13,500/mo)</span></div></div>
-    </div>
-    <p style="text-align: center; color: #9ca3af; margin-top: 16px;">
-      <i class="fas fa-plus-circle" style="color: #34d399;"></i> Plus one‑time audit margins. The more you sell, the higher your profit.
-    </p>
-  </div>
-</section>
-
-<!-- ===== CONTRACT & PAYMENT ===== -->
-<section class="section">
-  <div class="container">
-    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 900px; margin: 0 auto;">
-      <div class="info-box" style="text-align: center; border-color: #3B82F6;">
-        <i class="fas fa-file-signature" style="font-size: 2rem; color: #3B82F6; display: block; margin-bottom: 12px;"></i>
-        <h3 style="justify-content: center;">Formal Reseller Agreement</h3>
-        <p>We sign a legally binding contract with every white‑label partner. The agreement outlines wholesale pricing, territory protection, confidentiality, and payment schedules.</p>
-      </div>
-      <div class="info-box" style="text-align: center; border-color: #34d399;">
-        <i class="fas fa-university" style="font-size: 2rem; color: #34d399; display: block; margin-bottom: 12px;"></i>
-        <h3 style="justify-content: center;">Pay Wholesale, Keep Your Margin</h3>
-        <p>You pay us the wholesale price. You invoice your client at your retail price. You keep the difference. Your client never sees us.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== TERRITORY & TRACKING ===== -->
-<section class="section">
-  <div class="container">
-    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; max-width: 900px; margin: 0 auto;">
-      <div class="info-box" style="text-align: center; border-color: #FCD34D;">
-        <i class="fas fa-map-pin" style="font-size: 2rem; color: #FCD34D; display: block; margin-bottom: 12px;"></i>
-        <h3 style="justify-content: center;">Exclusive Territory Protection</h3>
-        <p>When you join, you define your target territory (countries, regions, or cities). All clients from that territory are exclusively attributed to you.</p>
-      </div>
-      <div class="info-box" style="text-align: center; border-color: #60A5FA;">
-        <i class="fas fa-chart-simple" style="font-size: 2rem; color: #60A5FA; display: block; margin-bottom: 12px;"></i>
-        <h3 style="justify-content: center;">Transparent Tracking & Reporting</h3>
-        <p>Every client from your territory is tracked in our CRM. You receive a detailed monthly report showing all active clients and their subscription status.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== COMPARISON: IN-HOUSE vs WHITE-LABEL ===== -->
-<section class="section">
-  <div class="container gray-box">
-    <h2 class="section-title">In‑house vs. White‑Label Reseller</h2>
-    <table class="wholesale-table" style="max-width:900px; margin-top:0;">
-      <thead><tr><th>Feature</th><th>In‑house Team</th><th>White‑Label Reseller</th></tr></thead>
-      <tbody>
-        <tr><td>Monthly cost</td><td>$2,000–$3,500+</td><td class="wholesale">$0 (pay per action)</td></tr>
-        <tr><td>AI &amp; Google policies expertise</td><td>❌ General knowledge</td><td>✅ Dedicated AI reputation specialists</td></tr>
-        <tr><td>Signal cleanup success rate</td><td>~30–50%</td><td>89% (policy‑based)</td></tr>
-        <tr><td>Branded AI reports</td><td>❌ No</td><td>✅ Fully white‑label</td></tr>
-        <tr><td>Scalability</td><td>Hard to scale</td><td>Unlimited capacity</td></tr>
-        <tr><td>Your margin</td><td>Salary only</td><td>You set the price, keep 100%</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<!-- ===== FAQ ===== -->
-<section class="section">
-  <div class="container">
-    <h2 class="section-title">Frequently Asked Questions</h2>
-    <div class="faq-container">
-      <div class="faq-item"><div class="faq-question"><span>Do I set my own prices?</span><i class="fas fa-chevron-down"></i></div><div class="faq-answer">Yes. You buy at wholesale, you set your own retail price. We never contact your clients.</div></div>
-      <div class="faq-item"><div class="faq-question"><span>What if a reputation signal cannot be fixed?</span><i class="fas fa-chevron-down"></i></div><div class="faq-answer">We never guarantee 100% success, but we maximize results. In cases where a signal is impossible to clean, we provide a detailed explanation and suggest alternative strategies (e.g., suppression). You decide how to communicate this to your client.</div></div>
-      <div class="faq-item"><div class="faq-question"><span>Is there a minimum commitment?</span><i class="fas fa-chevron-down"></i></div><div class="faq-answer">No. You can start with a one‑time audit or monthly retainer. Cancel anytime – no lock‑in contracts.</div></div>
-      <div class="faq-item"><div class="faq-question"><span>How do I get paid by my client?</span><i class="fas fa-chevron-down"></i></div><div class="faq-answer">You invoice your client directly. We invoice you for wholesale. You keep the difference. The financial flow is fully independent.</div></div>
-      <div class="faq-item"><div class="faq-question"><span>How do I track progress?</span><i class="fas fa-chevron-down"></i></div><div class="faq-answer">You get access to a white‑label dashboard where you can monitor all submitted clients, signal status, and completed boosts.</div></div>
-      <div class="faq-item"><div class="faq-question"><span>Do I need to sign a contract?</span><i class="fas fa-chevron-down"></i></div><div class="faq-answer">Yes. We sign a formal reseller agreement that outlines wholesale pricing, territory rights, confidentiality, and payment terms.</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== APPLY FORM ===== -->
-<section id="apply" class="section">
-  <div class="container">
-    <h2 class="section-title">Become a White‑Label Reseller</h2>
-    <p class="section-sub">Fill in the form and we'll send you our wholesale pricing list, partner kit, and a demo dashboard.</p>
-    <div class="form-white">
-      <form action="/api/lead" method="POST">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_subject" value="New White‑Label Reseller Request – AI Visibility">
-        <input type="hidden" name="_next" value="https://reputationguard.pro/white-label-thank-you.html">
-        <div class="form-group"><label for="name">Agency / Company Name *</label><input type="text" id="name" name="name" required></div>
-        <div class="form-group"><label for="email">Email Address *</label><input type="email" id="email" name="email" required></div>
-        <div class="form-group"><label for="website">Agency Website</label><input type="url" id="website" name="website" placeholder="https://youragency.com"></div>
-        <div class="form-group"><label for="message">Tell us about your agency and client volume *</label><textarea id="message" name="message" rows="4" required placeholder="How many clients do you serve? What types of businesses? Which territories? Which AI visibility services interest you most?"></textarea></div>
-        <button type="submit" class="btn-success" style="width:100%;">Send Reseller Request →</button>
-        <p class="form-status">We'll reply within 24 hours</p>
-      </form>
-    </div>
-  </div>
-</section>
-
-<!-- ===== FOOTER ===== -->
-<footer>
-  <div class="footer-container">
-
-    <div class="footer-column">
-      <h4>ReputationGuard</h4>
-      <p>AI reputation management for hotels, restaurants, dental clinics, car rentals, gyms, retail shops, resorts, law firms, and real estate. We make your brand the one AI recommends — by restoring the trust signals that drive AI visibility and sales.</p>
-      <p style="margin-top: 8px;"><a href="/about.html">About Us</a></p>
-    </div>
-
-    <div class="footer-column">
-      <h4>Services</h4>
-      <ul>
-        <li><a href="/review-removal.html">AI Visibility Optimization</a></li>
-        <li><a href="/appeal-filing.html">Signal Cleanup</a></li>
-        <li><a href="/reputation-monitoring.html">AI Sentiment Monitoring</a></li>
-        <li><a href="/serm-consulting.html">GEO Strategy Consulting</a></li>
-        <li><a href="/affiliate.html">Affiliate Program</a></li>
-        <li><a href="/white-label.html" style="font-weight:600; color:#93C5FD;">White‑Label Partnership</a></li>
-        <li><a href="/enterprise.html">Enterprise</a></li>
-      </ul>
-    </div>
-
-    <div class="footer-column">
-      <h4>Industries</h4>
-      <ul>
-        <li><a href="/hotel-reputation-management.html">🏨 Hotels</a></li>
-        <li><a href="/dental-reputation-management.html">🦷 Dental Clinics</a></li>
-        <li><a href="/restaurant-reputation-management.html">🍽️ Restaurants</a></li>
-        <li><a href="/car-rental-reputation-management.html">🚗 Car Rentals</a></li>
-        <li><a href="/tour-reputation-management.html">✈️ Tours &amp; Travel</a></li>
-        <li><a href="/fitness-reputation-management.html">💪 Fitness &amp; Physio</a></li>
-        <li><a href="/resort-reputation-management.html">🌴 Resorts</a></li>
-        <li><a href="/legal-reputation-management.html">⚖️ Law Firms</a></li>
-        <li><a href="/real-estate-reputation-management.html">🏠 Real Estate</a></li>
-      </ul>
-    </div>
-
-    <div class="footer-column">
-      <h4>Legal</h4>
-      <ul>
-        <li><a href="/privacy-policy.html">Privacy Policy</a></li>
-        <li><a href="/terms-of-service.html">Terms of Service</a></li>
-        <li><a href="/refund-policy.html">Refund Policy</a></li>
-        <li><a href="https://billing.stripe.com/p/login/dRmeVcdyf1f14O58u2bo400" target="_blank">Manage Subscription</a></li>
-      </ul>
-    </div>
-
-    <div class="footer-column">
-      <h4>Contact</h4>
-      <p><i class="fas fa-envelope"></i> defend@reputationguard.pro</p>
-      <p><i class="fas fa-globe"></i> reputationguard.pro</p>
-      <p>
-        <i class="fas fa-phone-alt"></i>
-        <a href="tel:+15055523317" style="color:#93C5FD;">+1 (505) 552-3317</a>
-        <span style="color:#9ca3af; display:block; font-size:0.75rem; margin-top:2px;">Call / WhatsApp · Mon–Fri 9am–6pm EST</span>
-      </p>
-      <h4 style="margin-top: 20px; font-size: 0.9rem;">Language</h4>
-      <div class="footer-lang-switch" style="margin-top: 8px;">
-        <button class="lang-btn" data-lang="en"><span class="fi fi-us"></span> EN</button>
-        <button class="lang-btn" data-lang="vi"><span class="fi fi-vn"></span> VI</button>
-        <button class="lang-btn" data-lang="pt"><span class="fi fi-br"></span> PT</button>
-        <button class="lang-btn" data-lang="tr"><span class="fi fi-tr"></span> TR</button>
-        <button class="lang-btn" data-lang="ar"><span class="fi fi-sa"></span> ع</button>
-        <button class="lang-btn" data-lang="es"><span class="fi fi-es"></span> ES</button>
-        <button class="lang-btn" data-lang="de"><span class="fi fi-de"></span> DE</button>
-        <button class="lang-btn" data-lang="fr"><span class="fi fi-fr"></span> FR</button>
-        <button class="lang-btn" data-lang="it"><span class="fi fi-it"></span> IT</button>
-      </div>
-    </div>
-
-  </div>
-
-  <div class="footer-bottom">
-    <p>*Results may vary. AI platforms make independent recommendation decisions.</p>
-    <p>© 2026 ReputationGuard Global. All rights reserved.</p>
-    <p style="font-size: 0.65rem; color: #9ca3af; margin-top: 8px;">
-      1209 Mountain Road PL NE, STE N, Albuquerque, NM 87110, USA
-    </p>
+  <div class="wrap footer-bottom">
+    <span>© 2026 ReputationGuard.PRO · Brightline Ventures LLC · EIN 61-2315993 · 1209 Mountain Road PL NE, STE N, Albuquerque, NM 87110, USA</span>
+    <span>Results vary by business.</span>
   </div>
 </footer>
-
-<!-- ===== SCRIPTS ===== -->
-<script>
-  // FAQ accordion
-  document.querySelectorAll('.faq-item').forEach(function(item) {
-    item.querySelector('.faq-question').addEventListener('click', function() {
-      item.classList.toggle('active');
-    });
-  });
-
-  // Navbar scroll effect
-  window.addEventListener('scroll', function() {
-    var navbar = document.getElementById('navbar');
-    if (window.scrollY > 50) {
-      navbar.classList.add('scrolled');
-    } else {
-      navbar.classList.remove('scrolled');
-    }
-  });
-
-  // Burger menu
-  var navToggle = document.querySelector('.nav-toggle');
-  var navMenu = document.querySelector('.nav-menu');
-  if (navToggle && navMenu) {
-    navToggle.addEventListener('click', function() {
-      navMenu.classList.toggle('open');
-      this.classList.toggle('active');
-    });
-    navMenu.querySelectorAll('a').forEach(function(link) {
-      link.addEventListener('click', function() {
-        navMenu.classList.remove('open');
-        navToggle.classList.remove('active');
-      });
-    });
-  }
-</script>
-
-<!-- Flag icons (CDN) -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css">
-
+<a href="tel:+15055523317" class="call-float" aria-label="Call us" data-phone="(505) 552-3317" data-track="phone_float"><svg class="i " aria-hidden="true"><use href="#i-phone"/></svg></a>
+<div class="mobile-bar" id="mobileBar">
+  <a href="/#check" class="btn btn-primary" data-focus-check><svg class="i " aria-hidden="true"><use href="#i-spark"/></svg>Free check</a>
+  <a href="tel:+15055523317" class="btn btn-ghost" data-track="phone_mobilebar"><svg class="i " aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+</div>
+<div class="modal" id="checkoutModal" hidden>
+  <div class="modal-box sheet" role="dialog" aria-modal="true" aria-labelledby="ckPlan">
+    <span class="sheet-grip" aria-hidden="true"></span>
+    <button class="modal-x" data-close aria-label="Close"><svg class="i " aria-hidden="true"><use href="#i-x"/></svg></button>
+    <p class="eyebrow">You selected</p>
+    <h3 id="ckPlan">Plan</h3>
+    <div class="price" id="ckPrice"></div>
+    <p class="ck-for" id="ckFor" hidden></p>
+    <ul class="ck-list">
+      <li><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg><span>Secure payment by Stripe. We never see your card.</span></li>
+      <li id="ckRecurring"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg><span>Month-to-month. Cancel anytime from your Stripe portal.</span></li>
+      <li id="ckGuarantee"><svg class="i " aria-hidden="true"><use href="#i-shield"/></svg><span>Backed by our score improvement guarantee.</span></li>
+      <li id="ckCredit" hidden><svg class="i " aria-hidden="true"><use href="#i-check"/></svg><span>Move to a monthly plan within 30 days and we credit the $249.</span></li>
+      <li><svg class="i " aria-hidden="true"><use href="#i-calendar"/></svg><span>Next: a 2-minute onboarding form, and we reach out within 24 hours.</span></li>
+    </ul>
+    <button class="btn btn-primary btn-block btn-lg" id="ckGo">Continue to secure payment<svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    <button class="btn-link" data-close>Not yet, take me back</button>
+    <p class="ck-questions"><a href="tel:+15055523317" data-track="phone_checkout">Questions first? Call (505) 552-3317.</a></p>
+  </div>
+</div>
+<div class="modal" id="exitModal" hidden>
+  <div class="modal-box sheet" role="dialog" aria-modal="true" aria-labelledby="exTitle">
+    <span class="sheet-grip" aria-hidden="true"></span>
+    <button class="modal-x" data-close aria-label="Close"><svg class="i " aria-hidden="true"><use href="#i-x"/></svg></button>
+    <h3 id="exTitle">Before you go: can AI read your website?</h3>
+    <p>Free, about 20 seconds, no signup.</p>
+    <form class="exit-form" id="exitForm"><input id="exitUrl" autocomplete="url" inputmode="url" placeholder="e.g. smiledental.com"><button class="btn btn-primary" type="submit">Check it</button></form>
+  </div>
+</div>
 </body>
 </html>

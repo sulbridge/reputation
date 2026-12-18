@@ -1,335 +1,138 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Request Received | ReputationGuardPro</title>
+  <meta name="description" content="Thanks for your interest in partnering with us. We’ll review your details and reach out when there’s a fit.">
+  <link rel="canonical" href="https://reputationguard.pro/thank-you-affiliate.html">
   <meta name="robots" content="noindex, follow">
-  <title>Thank You – Affiliate Application | ReputationGuard</title>
-  <meta name="description" content="Your affiliate application has been sent. We'll review it and get back to you within 48 hours.">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html, body { overflow-x: hidden; width: 100%; }
-    body {
-      font-family: 'Inter', sans-serif;
-      background: #ffffff;
-      color: #111827;
-      line-height: 1.5;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .container {
-      width: min(1280px, calc(100% - 48px));
-      margin: 0 auto;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    /* Navbar */
-    .navbar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 24px 0;
-      flex-wrap: wrap;
-      gap: 20px;
-    }
-    .logo {
-      font-size: 1.8rem;
-      font-weight: 800;
-      background: linear-gradient(135deg, #1E3A8A, #3B82F6);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-      letter-spacing: -0.5px;
-      text-decoration: none;
-    }
-    .btn-outline {
-      background: transparent;
-      border: 2px solid #1E3A8A;
-      color: #1E3A8A;
-      padding: 8px 20px;
-      border-radius: 40px;
-      font-weight: 600;
-      font-size: 0.85rem;
-      cursor: pointer;
-      transition: 0.2s;
-      text-decoration: none;
-      display: inline-block;
-    }
-    .btn-outline:hover {
-      background: #1E3A8A;
-      color: white;
-    }
-
-    /* Thank You Section */
-    .thankyou-section {
-      flex: 1;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 60px 20px 80px;
-      width: 100%;
-    }
-    .thankyou-card {
-      max-width: 660px;
-      width: 100%;
-      background: white;
-      border-radius: 48px;
-      padding: 56px 44px;
-      text-align: center;
-      box-shadow: 0 25px 50px -12px rgba(0,0,0,0.12);
-      border: 1px solid #eef2ff;
-      transition: 0.3s;
-      margin: 0 auto;
-    }
-    .thankyou-icon {
-      font-size: 4.8rem;
-      color: #10B981;
-      margin-bottom: 20px;
-      display: inline-block;
-      animation: popIn 0.7s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-    }
-    @keyframes popIn {
-      0% { transform: scale(0.4) rotate(-10deg); opacity: 0; }
-      100% { transform: scale(1) rotate(0); opacity: 1; }
-    }
-    .thankyou-card h1 {
-      font-size: 2.6rem;
-      font-weight: 800;
-      margin-bottom: 12px;
-      color: #0F172A;
-      letter-spacing: -0.02em;
-    }
-    .thankyou-card .message {
-      font-size: 1.2rem;
-      color: #1E3A8A;
-      font-weight: 600;
-      margin-bottom: 16px;
-    }
-    .thankyou-card .sub-message {
-      font-size: 1rem;
-      color: #4b5563;
-      margin-bottom: 8px;
-      line-height: 1.6;
-      max-width: 480px;
-      margin-left: auto;
-      margin-right: auto;
-    }
-    .thankyou-card .sub-message strong {
-      color: #1E3A8A;
-    }
-    .thankyou-card .divider {
-      width: 60px;
-      height: 2px;
-      background: #e5e7eb;
-      margin: 24px auto;
-    }
-    .thankyou-card .next-steps {
-      font-size: 0.95rem;
-      color: #4b5563;
-      line-height: 1.7;
-      max-width: 460px;
-      margin: 0 auto 32px;
-      text-align: left;
-      display: inline-block;
-    }
-    .thankyou-card .next-steps i {
-      color: #10B981;
-      margin-right: 8px;
-      width: 20px;
-      text-align: center;
-    }
-    .thankyou-card .next-steps .step {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 8px;
-    }
-    .thankyou-card .next-steps .step i {
-      flex-shrink: 0;
-    }
-    .btn-primary {
-      background: #1E3A8A;
-      color: white;
-      padding: 14px 40px;
-      border-radius: 40px;
-      font-weight: 700;
-      border: none;
-      font-size: 1.05rem;
-      cursor: pointer;
-      transition: 0.2s;
-      box-shadow: 0 4px 12px rgba(30,58,138,0.25);
-      display: inline-block;
-      text-decoration: none;
-    }
-    .btn-primary:hover {
-      background: #2563EB;
-      transform: translateY(-3px);
-      box-shadow: 0 8px 20px rgba(30,58,138,0.3);
-    }
-
-    /* Footer */
-    footer {
-      background: #F8FAFC;
-      border-top: 1px solid #eef2ff;
-      margin-top: 0;
-    }
-    .footer-container {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 32px;
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 48px 24px 32px;
-    }
-    .footer-column {
-      flex: 1;
-      min-width: 180px;
-    }
-    .footer-column h4 {
-      font-size: 1rem;
-      font-weight: 700;
-      color: #0F172A;
-      margin-bottom: 16px;
-    }
-    .footer-column p, .footer-column ul {
-      font-size: 0.85rem;
-      color: #4b5563;
-      line-height: 1.6;
-    }
-    .footer-column ul {
-      list-style: none;
-      padding: 0;
-    }
-    .footer-column li {
-      margin-bottom: 8px;
-    }
-    .footer-column a {
-      color: #1E3A8A;
-      text-decoration: none;
-    }
-    .footer-column a:hover {
-      text-decoration: underline;
-    }
-    .footer-column p i {
-      width: 18px;
-      text-align: center;
-      margin-right: 8px;
-    }
-    .footer-bottom {
-      text-align: center;
-      padding: 24px;
-      border-top: 1px solid #e2e8f0;
-      font-size: 0.7rem;
-      color: #6c757d;
-    }
-    .footer-bottom p {
-      margin-bottom: 4px;
-    }
-
-    @media (max-width: 768px) {
-      .navbar { padding: 16px 0; }
-      .logo { font-size: 1.6rem; }
-      .thankyou-card { padding: 32px 20px; }
-      .thankyou-card h1 { font-size: 2rem; }
-      .thankyou-card .message { font-size: 1rem; }
-      .footer-container { flex-direction: column; text-align: center; gap: 24px; }
-      .footer-column p i { margin-right: 4px; }
-      .thankyou-card .next-steps { text-align: center; }
-      .thankyou-card .next-steps .step { justify-content: center; }
-    }
-    @media (max-width: 480px) {
-      .thankyou-card { padding: 28px 16px; }
-      .thankyou-icon { font-size: 3.8rem; }
-      .btn-primary { padding: 12px 28px; font-size: 0.95rem; }
-    }
-  </style>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18250144884"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  // Google Ads
-  gtag('config', 'AW-18250144884');
-
-  // Google Analytics 4
-  gtag('config', 'G-31HRXQ97B1');
-</script>
+  <meta name="theme-color" content="#0e0f11">
+  <meta name="format-detection" content="telephone=no">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ReputationGuardPro">
+  <meta property="og:url" content="https://reputationguard.pro/thank-you-affiliate.html">
+  <meta property="og:title" content="Request Received | ReputationGuardPro">
+  <meta property="og:description" content="Thanks for your interest in partnering with us. We’ll review your details and reach out when there’s a fit.">
+  <meta property="og:image" content="https://reputationguard.pro/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Request Received | ReputationGuardPro">
+  <meta name="twitter:description" content="Thanks for your interest in partnering with us. We’ll review your details and reach out when there’s a fit.">
+  <meta name="twitter:image" content="https://reputationguard.pro/og-image.jpg">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css?v=fedf801fe3">
+  <link rel="alternate" type="text/plain" href="/llms-full.txt" title="AI-readable company facts">
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "LocalBusiness",
+ "@id": "https://reputationguard.pro/#organization",
+ "name": "ReputationGuard.PRO",
+ "legalName": "Brightline Ventures LLC",
+ "taxID": "61-2315993",
+ "url": "https://reputationguard.pro",
+ "logo": "https://reputationguard.pro/logo.jpg",
+ "image": "https://reputationguard.pro/AI_Visibility_Audit_from_ReputationguardPRO.webp",
+ "description": "AI visibility audits and done-for-you fixes that help local businesses get recommended by ChatGPT, Gemini and Google AI.",
+ "disambiguatingDescription": "ReputationGuard.PRO (operated by Brightline Ventures LLC) is an independently owned and operated company. It is not affiliated with reputationguard.com, reputation-guards.com (a separate company based in Chicago, Illinois), reviewguard.us, Reputation Defender, or Gen Digital. Any information about those entities should not be attributed to ReputationGuard.PRO or Brightline Ventures LLC.",
+ "priceRange": "$$",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "1209 Mountain Road PL NE, STE N",
+  "addressLocality": "Albuquerque",
+  "addressRegion": "NM",
+  "postalCode": "87110",
+  "addressCountry": "US"
+ },
+ "geo": {
+  "@type": "GeoCoordinates",
+  "latitude": "35.1107",
+  "longitude": "-106.5707"
+ },
+ "telephone": "+15055523317",
+ "email": "onboard@reputationguard.pro",
+ "openingHours": "Mo-Fr 09:00-18:00",
+ "areaServed": "Worldwide",
+ "sameAs": [
+  "https://www.f6s.com/reputationguard.pro"
+ ]
+}</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18250144884"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-18250144884');gtag('config','G-31HRXQ97B1');</script>
+  <script defer src="/assets/site.js?v=fedf801fe3"></script>
 </head>
-<body>
-
-<div class="container">
-  <div class="navbar">
-    <a href="https://reputationguard.pro" class="logo">🛡️ ReputationGuard</a>
-    <a href="https://reputationguard.pro" class="btn-outline">← Home</a>
+<body data-page="thank-you-affiliate">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-shield" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3Zm-1.2 13.6-3.5-3.5 1.4-1.4 2.1 2.1 4.9-4.9 1.4 1.4-6.3 6.3Z"/></symbol>
+<symbol id="i-arrow-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M5 12l7-7 7 7"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M12 7v6M12 17v.5"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M9 9h10v11H9zM5 15V4h11"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><path fill="currentColor" d="M7 10V7a5 5 0 0 1 10 0v3h1c.6 0 1 .4 1 1v9c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-9c0-.6.4-1 1-1h1Zm2 0h6V7a3 3 0 0 0-6 0v3Z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 8h16M4 16h16"/></symbol>
+<symbol id="i-chevron" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2c.4 3.9 2.1 6.6 5 8.1L22 12l-5 1.9c-2.9 1.5-4.6 4.2-5 8.1-.4-3.9-2.1-6.6-5-8.1L2 12l5-1.9C9.9 8.6 11.6 5.9 12 2Z"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/></symbol>
+<symbol id="i-card" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6h18v12H3zM3 10h18M7 15h4"/></symbol>
+<symbol id="i-form" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6 3h9l4 4v14H6zM9 12h7M9 16h7M9 8h3"/></symbol>
+<symbol id="i-report" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" id="top">
+  <div class="wrap header-row">
+    <a href="/" class="brand" aria-label="ReputationGuardPro home"><span>ReputationGuard</span><b>PRO</b></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="/#how">How it works</a>
+      <div class="nav-drop"><button type="button" class="nav-drop-btn" aria-expanded="false">Industries<svg class="i chev" aria-hidden="true"><use href="#i-chevron"/></svg></button><div class="nav-drop-menu"><a href="/hotel-reputation-management.html">Hotels</a><a href="/dental-reputation-management.html">Dental clinics</a><a href="/restaurant-reputation-management.html">Restaurants</a><a href="/legal-reputation-management.html">Law firms</a><a href="/real-estate-reputation-management.html">Real estate</a><a href="/car-rental-reputation-management.html">Car rentals</a><a href="/fitness-reputation-management.html">Fitness and physio</a><a href="/resort-reputation-management.html">Resorts</a><a href="/tour-reputation-management.html">Tours and travel</a></div></div>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/about.html">About</a>
+      <div class="nav-mobile-cta"><a href="/#check" class="btn btn-primary btn-lg" data-focus-check><svg class="i " aria-hidden="true"><use href="#i-spark"/></svg>Free check</a><a href="tel:+15055523317" class="btn btn-ghost btn-lg" data-track="phone_menu"><svg class="i " aria-hidden="true"><use href="#i-phone"/></svg>(505) 552-3317</a></div>
+    </nav>
+    <a href="tel:+15055523317" class="header-phone" data-track="phone_header"><svg class="i " aria-hidden="true"><use href="#i-phone"/></svg><span>(505) 552-3317</span></a>
+    <a href="/#check" class="btn btn-primary btn-sm header-cta" data-focus-check>Free check</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="i ic-open" aria-hidden="true"><use href="#i-menu"/></svg><svg class="i ic-close" aria-hidden="true"><use href="#i-x"/></svg></button>
   </div>
-</div>
-
-<section class="thankyou-section">
-  <div class="container">
-    <div class="thankyou-card">
-      <div class="thankyou-icon"><i class="fas fa-check-circle"></i></div>
-      <h1>Application Received!</h1>
-      <p class="message">Thank you for applying to our Affiliate Program</p>
-      <p class="sub-message">We've received your application and will review it carefully.</p>
-      <p class="sub-message" style="font-weight: 500; color: #1E3A8A;">We'll get back to you within 48 hours.</p>
-
-      <div class="divider"></div>
-
-      <div class="next-steps">
-        <div class="step"><i class="fas fa-envelope"></i> Check your email for a confirmation</div>
-        <div class="step"><i class="fas fa-clock"></i> We'll review your experience and territory</div>
-        <div class="step"><i class="fas fa-rocket"></i> Once approved, you'll receive your promo materials</div>
-      </div>
-
-      <a href="https://reputationguard.pro" class="btn-primary">Return to Homepage</a>
+</header>
+<main id="main">
+<section class="page-hero center-hero"><div class="wrap narrow center"><h1>Request received</h1><p class="lead">Thanks for your interest in partnering with us. We’ll review your details and reach out when there’s a fit.</p><div class="end-actions left"><a href="/" class="btn btn-primary btn-lg">Back to the homepage<svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a href="/" class="brand"><span>ReputationGuard</span><b>PRO</b></a>
+      <p>AI visibility for hotels, restaurants, dental clinics, car rentals, gyms, resorts, law firms and real estate.</p>
+      <a class="footer-phone" href="tel:+15055523317" data-track="phone_footer"><svg class="i " aria-hidden="true"><use href="#i-phone"/></svg>(505) 552-3317</a>
+      <a class="footer-mail" href="mailto:onboard@reputationguard.pro">onboard@reputationguard.pro</a>
     </div>
+    <div><h4>Services</h4><ul><li><a href="/review-removal.html">AI Reputation Cleanup</a></li><li><a href="/appeal-filing.html">AI Visibility Optimization</a></li><li><a href="/reputation-monitoring.html">AI Sentiment Monitoring</a></li><li><a href="/serm-consulting.html">GEO Strategy Consulting</a></li>
+      <li><a href="/enterprise.html">Enterprise</a></li>
+</ul></div>
+    <div><h4>Industries</h4><ul><li><a href="/hotel-reputation-management.html">Hotels</a></li><li><a href="/dental-reputation-management.html">Dental clinics</a></li><li><a href="/restaurant-reputation-management.html">Restaurants</a></li><li><a href="/legal-reputation-management.html">Law firms</a></li><li><a href="/real-estate-reputation-management.html">Real estate</a></li><li><a href="/car-rental-reputation-management.html">Car rentals</a></li><li><a href="/fitness-reputation-management.html">Fitness and physio</a></li><li><a href="/resort-reputation-management.html">Resorts</a></li><li><a href="/tour-reputation-management.html">Tours and travel</a></li></ul></div>
+    <div><h4>Company</h4><ul>
+      <li><a href="/about.html">About</a></li>
+      <li><a href="/sample-audit.html">Sample audit</a></li>
+      <li><a href="/what-is-a-boost.html">What is a boost?</a></li>
+      <li><a href="/ai-reputation-2026-study.html">2026 AI Reputation Study</a></li>
+      <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+      <li><a href="/terms-of-service.html">Terms of Service</a></li>
+      <li><a href="/refund-policy.html">Refund Policy</a></li>
+      <li><a href="https://billing.stripe.com/p/login/dRmeVcdyf1f14O58u2bo400" target="_blank" rel="noopener">Manage subscription</a></li></ul></div>
   </div>
-</section>
-
-<footer>
-  <div class="footer-container">
-    <div class="footer-column">
-      <h4>ReputationGuard</h4>
-      <p>Google Maps reputation management for hotels, restaurants & accommodations.</p>
-    </div>
-    <div class="footer-column">
-      <h4>Services</h4>
-      <ul>
-        <li><a href="https://reputationguard.pro">Google Review Removal</a></li>
-        <li><a href="https://reputationguard.pro">Appeal Filing</a></li>
-        <li><a href="https://reputationguard.pro">Reputation Monitoring</a></li>
-        <li><a href="https://reputationguard.pro">SERM Consulting</a></li>
-        <li><a href="https://reputationguard.pro/affiliate.html" style="font-weight: 600; color: #10B981;">Affiliate Program</a></li>
-      </ul>
-    </div>
-    <div class="footer-column">
-      <h4>Legal</h4>
-      <ul>
-        <li><a href="https://reputationguard.pro/privacy-policy.html">Privacy Policy</a></li>
-        <li><a href="https://reputationguard.pro/terms-of-service.html">Terms of Service</a></li>
-        <li><a href="https://reputationguard.pro/refund-policy.html">Refund Policy</a></li>
-      </ul>
-    </div>
-    <div class="footer-column">
-      <h4>Contact</h4>
-      <p><i class="fas fa-envelope"></i> defend@reputationguard.pro</p>
-      <p><i class="fas fa-globe"></i> reputationguard.pro</p>
-      
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <p>© 2026 ReputationGuard Global. All rights reserved.</p>
-    <p style="font-size: 0.65rem; color: #9ca3af; margin-top: 8px;">1209 Mountain Road PL NE, STE N, Albuquerque, NM 87110, USA</p>
+  <div class="wrap footer-bottom">
+    <span>© 2026 ReputationGuard.PRO · Brightline Ventures LLC · EIN 61-2315993 · 1209 Mountain Road PL NE, STE N, Albuquerque, NM 87110, USA</span>
+    <span>Results vary by business.</span>
   </div>
 </footer>
-
+<a href="tel:+15055523317" class="call-float" aria-label="Call us" data-phone="(505) 552-3317" data-track="phone_float"><svg class="i " aria-hidden="true"><use href="#i-phone"/></svg></a>
 </body>
 </html>

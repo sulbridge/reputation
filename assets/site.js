@@ -1056,6 +1056,75 @@
     });
   }
 
+
+  // ---------- data pages ----------
+
+  function initLeadForms() {
+    document.querySelectorAll('form.lead-form').forEach(function (form) {
+      var status = form.querySelector('.form-status');
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var bad = null;
+        form.querySelectorAll('.field').forEach(function (f) { f.classList.remove('invalid'); });
+        form.querySelectorAll('[required]').forEach(function (el) {
+          var v = el.value.trim();
+          var ok = el.type === 'email' ? /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) : Boolean(v);
+          if (!ok) { if (el.closest('.field')) el.closest('.field').classList.add('invalid'); if (!bad) bad = el; }
+        });
+        if (bad) { status.className = 'form-status err'; status.textContent = status.dataset.err; bad.focus(); return; }
+        var btn = form.querySelector('button[type="submit"]');
+        btn.disabled = true;
+        var data = { source: form.dataset.source || ('Form (' + PAGE + ')') };
+        new FormData(form).forEach(function (v, k) { data[k] = String(v).trim(); });
+        sendLead(data).then(function () {
+          track('generate_lead', { source: form.dataset.source || PAGE });
+          if (form.dataset.next) { location.href = form.dataset.next; return; }
+          form.replaceChildren(el('p', { class: 'form-status ok', text: form.dataset.ok || t('cb.ok') }));
+        }).catch(function () {
+          btn.disabled = false;
+          status.className = 'form-status err';
+          status.textContent = t('cb.fail', { phone: PHONE });
+        });
+      });
+    });
+  }
+
+  function money(n) { return '$' + Math.round(n).toLocaleString('en-US'); }
+
+  function initRiskCalc() {
+    var box = document.getElementById('riskCalc');
+    if (!box) return;
+    var get = function (k) { return parseFloat(box.querySelector('[data-rc="' + k + '"]').value); };
+    var sync = function () {
+      box.querySelectorAll('[data-rc]').forEach(function (inp) {
+        var out = box.querySelector('[data-rc-out="' + inp.dataset.rc + '"]');
+        var f = out.dataset.fmt, v = parseFloat(inp.value);
+        out.textContent = f === '$' ? money(v) : f === '%' ? v + '%' : f === '/100' ? v + '/100' : String(v);
+      });
+      var lost = get('loc') * get('rev') * (get('share') / 100) * (1 - get('score') / 100);
+      document.getElementById('rcValue').textContent = money(lost);
+    };
+    box.addEventListener('input', function () { sync(); track('calc_used', { calc: 'enterprise_risk' }); });
+    sync();
+  }
+
+  function initTiers() {
+    var range = document.getElementById('locCount');
+    if (!range) return;
+    var out = document.getElementById('locOut');
+    var sync = function () {
+      var n = parseInt(range.value, 10);
+      out.textContent = n + (n >= 300 ? '+' : '');
+      document.querySelectorAll('#tiers .plan').forEach(function (p) {
+        var rate = parseFloat(p.dataset.rate);
+        var total = p.querySelector('[data-total]');
+        total.textContent = p.dataset.unit === 'yr' ? money(rate * n) + ' / year' : money(rate * n) + ' / month';
+      });
+    };
+    range.addEventListener('input', sync);
+    sync();
+  }
+
   initHeader();
   initChat();
   initCallback();
@@ -1064,4 +1133,7 @@
   initPlans();
   initCalc();
   initReveal();
+  initLeadForms();
+  initRiskCalc();
+  initTiers();
 })();
