@@ -254,7 +254,7 @@ h1 em, h2 em {
 .ring .bar { stroke-linecap: round; transition: stroke-dashoffset 1.2s var(--ease); filter: drop-shadow(0 0 6px currentColor); }
 .ring-num { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; }
 .ring-num b { font-family: var(--display); font-size: 2.1rem; font-weight: 600; color: var(--text); line-height: 1; letter-spacing: -0.03em; }
-.ring-num small { display: block; color: var(--muted); font-size: 0.68rem; margin-top: 3px; text-transform: uppercase; letter-spacing: 0.06em; }
+.ring-num small { display: block; color: var(--muted); font-size: 0.62rem; line-height: 1.2; max-width: 76px; margin: 4px auto 0; text-transform: uppercase; letter-spacing: 0.05em; }
 .result-title { flex: 1; min-width: 220px; }
 .result-title h3 { font-size: 1.4rem; }
 .result-title p { margin-top: 6px; }
@@ -656,6 +656,7 @@ h3 { font-size: 1.2rem; letter-spacing: -0.02em; }
   .card { padding: 18px; border-radius: 20px; }
   .ring, .ring svg { width: 88px; height: 88px; flex-basis: 88px; }
   .ring-num b { font-size: 1.6rem; }
+  .ring-num small { font-size: 0.55rem; max-width: 62px; letter-spacing: 0.03em; margin-top: 3px; }
   .result-title h3 { font-size: 1.2rem; }
   .signal { grid-template-columns: 22px 1fr; gap: 12px; }
   .signal .tag { grid-column: 2; justify-self: start; margin-top: 2px; }
