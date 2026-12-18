@@ -2314,7 +2314,7 @@
                     <li><a href="#process">How it works</a></li>
                     <li><a href="#features">What we do</a></li>
                     <li><a href="#pricing">Pricing</a></li>
-                    <li><a href="#cases">Case studies</a></li>
+                    <li><a href="#faq">FAQ</a></li>
                     <li class="nav-cta"><a href="#contact" class="btn btn-primary">Get a Demo</a></li>
                 </ul>
             </nav>
@@ -2330,7 +2330,7 @@
         <a href="#process">How it works</a>
         <a href="#features">What we do</a>
         <a href="#pricing">Pricing</a>
-        <a href="#cases">Case studies</a>
+        <a href="#pricing">Pricing</a>
         <a href="#contact" class="btn btn-primary">Get a Demo</a>
     </div>
 
@@ -2692,41 +2692,7 @@
     </section>
 
     <!-- ===== CASE STUDIES ===== -->
-    <section class="section-padding" id="cases">
-        <div class="container">
-            <div class="text-center">
-                <span class="badge">Real results</span>
-                <h2 class="section-title">What <span class="text-accent">multi‑location brands</span> achieve</h2>
-                <p class="section-subtitle mx-auto">Measurable, location‑by‑location movement toward "AI‑recommended."</p>
-            </div>
-            <div class="cases-grid">
-                <div class="case-card">
-                    <div class="logo">🏨 250‑location Hotel Group</div>
-                    <blockquote>"Corporate SEO covered our flagship properties. Now individual hotels show up when ChatGPT is asked for 'best hotel in [city].' That never happened before."</blockquote>
-                    <div class="stats">
-                        <span>180 of 250 locations AI‑recommended</span>
-                        <span>NAP consistency 44% → 96%</span>
-                    </div>
-                    <div class="author">
-                        <span>VP of Brand, National Hotel Group</span>
-                        <span style="color: var(--text-tertiary);">(anonymized)</span>
-                    </div>
-                </div>
-                <div class="case-card">
-                    <div class="logo">🦷 60‑location Dental Network</div>
-                    <blockquote>"Every clinic used to fight for its own visibility separately. Now it's one system, one monthly quota of boosts per location, and it actually moves."</blockquote>
-                    <div class="stats">
-                        <span>+58% new‑patient inquiries citing AI search</span>
-                        <span>3.1x review response rate</span>
-                    </div>
-                    <div class="author">
-                        <span>Director of Marketing, Regional Dental Network</span>
-                        <span style="color: var(--text-tertiary);">(anonymized)</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    
 
     <!-- ===== PRICING ===== -->
     <section class="section-padding" id="pricing" style="background: var(--bg-secondary);">
@@ -3016,7 +2982,7 @@
                     </ul>
                 </div>
                 <div class="contact-form">
-                    <form id="contactForm" action="https://formsubmit.co/defend@reputationguard.pro" method="POST">
+                    <form id="contactForm" action="/api/lead" method="POST">
                         <input type="text" name="_honey" style="display:none">
                         <input type="hidden" name="_captcha" value="false">
                         <input type="hidden" name="_next" value="https://reputationguard.pro/thank-you">
@@ -3096,8 +3062,8 @@
                 <div>
                     <h5>Resources</h5>
                     <ul>
-                        <li><a href="#cases">Case studies</a></li>
-                        <li><a href="/ai-reputation-2026-study/">Research</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="/ai-reputation-2026-study.html">Research</a></li>
                     </ul>
                 </div>
                 <div>
@@ -3720,7 +3686,7 @@
                     submitEmailBtn.textContent = originalBtnText;
                 }
 
-                fetch('https://formsubmit.co/ajax/defend@reputationguard.pro', {
+                fetch('/api/lead', {
                     method: 'POST',
                     headers: {
                         'Content-Type': 'application/json',
@@ -3738,7 +3704,7 @@
                 .catch(function(err) {
                     console.error('Audit request failed to send:', err);
                     // Still confirm to the visitor, but flag it in console for us to catch.
-                    // If this starts firing often, formsubmit.co may be down or blocked.
+                    // If this starts firing often, check the lead endpoint (/api/lead) in the Cloudflare Worker logs.
                     showConfirmation();
                 });
             });
@@ -3810,7 +3776,7 @@
 
             // ============================================================
             // HERO CANVAS: AI engines send visibility signals to your locations,
-            // driving a live 'new customers' counter. Official logos, no orbit.
+            // as an illustration (no live numbers). Official logos, no orbit.
             // ============================================================
             const canvas = document.getElementById('bubbleCanvas');
             const ctx = canvas.getContext('2d');
@@ -4200,17 +4166,15 @@
                     ctx.lineWidth = 1;
                     ctx.stroke();
 
-                    const displayCount = Math.round(counterValue).toLocaleString('en-US');
                     ctx.textAlign = 'center';
                     ctx.font = '800 36px Inter, sans-serif';
                     ctx.fillStyle = '#ffffff';
-                    ctx.fillText('🎉 +' + displayCount, CX, COUNTER_Y + 10);
-
+                    // Illustration only: no live or real numbers are shown here.
                     drawCenteredSegments([
-                        { text: 'customers found you ', font: '600 13px Inter, sans-serif', color: 'rgba(255,255,255,0.6)' },
-                        { text: 'via AI', font: '800 13px Inter, sans-serif', color: '#5DABFF' },
-                        { text: ' this month', font: '600 13px Inter, sans-serif', color: 'rgba(255,255,255,0.6)' }
-                    ], CX, COUNTER_Y + 32);
+                        { text: 'Illustration: ', font: '600 13px Inter, sans-serif', color: 'rgba(255,255,255,0.6)' },
+                        { text: 'AI signals', font: '800 13px Inter, sans-serif', color: '#5DABFF' },
+                        { text: ' reaching each location', font: '600 13px Inter, sans-serif', color: 'rgba(255,255,255,0.6)' }
+                    ], CX, COUNTER_Y + 18);
                     ctx.restore();
 
                     // ---- Pins (draw first, so beams land "on top") ----
@@ -4322,7 +4286,7 @@
                         ctx.font = '700 13px Inter, sans-serif';
                         ctx.fillStyle = 'rgba(0,196,140,' + alpha.toFixed(2) + ')';
                         ctx.textAlign = 'center';
-                        ctx.fillText('+' + f.value, f.x, f.y - dy);
+                        ctx.fillText('✓', f.x, f.y - dy);
                     });
 
                     // ---- AI engine logos ----

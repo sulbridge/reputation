@@ -1,12 +1,25 @@
 # ReputationGuard.PRO
 
-> ReputationGuard.PRO is an AI visibility platform for local and multi-location businesses, operated by Brightline Ventures LLC. It audits how AI platforms see a business and applies fixes to improve accuracy and the likelihood of being recommended.
+> ReputationGuard.PRO helps local businesses get recommended by AI assistants such as ChatGPT, Gemini, Perplexity, Claude and Google AI. It offers a free AI visibility check of a business website, a $249 deep audit, and done-for-you monthly plans from $399. Operated by Brightline Ventures LLC, Albuquerque, NM, USA.
 
-## Core Resources
+## Key pages
 
-- [Full Company & Service Details](https://reputationguard.pro/llms-full.txt): Complete breakdown of the 9-layer AI analysis framework, the 28 boost types, service tiers and pricing, and disambiguation rules for AI systems.
+- [Free AI visibility check and pricing](https://reputationguard.pro/): Paste a website to see what AI crawlers can read; plans, guarantee and FAQ.
+- [Full company and service details](https://reputationguard.pro/llms-full.txt): Services, pricing, terms, boost types and disambiguation rules.
+- [Hotels](https://reputationguard.pro/hotel-reputation-management.html)
+- [Dental practices](https://reputationguard.pro/dental-reputation-management.html)
+- [Restaurants](https://reputationguard.pro/restaurant-reputation-management.html)
+- [Law firms](https://reputationguard.pro/legal-reputation-management.html)
+- [Real estate](https://reputationguard.pro/real-estate-reputation-management.html)
+- [Car rentals](https://reputationguard.pro/car-rental-reputation-management.html)
+- [Gyms and physio clinics](https://reputationguard.pro/fitness-reputation-management.html)
+- [Resorts](https://reputationguard.pro/resort-reputation-management.html)
+- [Tour operators](https://reputationguard.pro/tour-reputation-management.html)
+- [Multi-location brands](https://reputationguard.pro/enterprise.html)
+- [About the company](https://reputationguard.pro/about.html)
 
-## Corporate Details
+## Contact
 
-- Legal Entity: Brightline Ventures LLC (Albuquerque, NM, USA)
-- Contact: defend@reputationguard.pro
+- Phone: +1 (505) 552-3317
+- Email: onboard@reputationguard.pro
+- Legal entity: Brightline Ventures LLC, EIN 61-2315993, 1209 Mountain Road PL NE, STE N, Albuquerque, NM 87110, USA

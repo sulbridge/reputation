@@ -1,580 +1,113 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Thank You – ReputationGuard</title>
-  <meta name="description" content="Your free audit request has been sent. We’ll reply within 24 hours.">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@7.2.3/css/flag-icons.min.css">
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body {
-      font-family: 'Inter', sans-serif;
-      background: #ffffff;
-      color: #111827;
-      line-height: 1.5;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-    }
-    .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; width: 100%; }
-
-    
-    .navbar {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      padding: 24px 0;
-    }
-    .logo {
-      font-size: 2rem;
-      font-weight: 800;
-      background: linear-gradient(135deg, #1E3A8A, #3B82F6);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-      letter-spacing: -0.5px;
-      text-decoration: none;
-    }
-
-    
-    .thankyou-section {
-      flex: 1;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 60px 20px 80px;
-      background: linear-gradient(145deg, #F8FAFC 0%, #EFF6FF 100%);
-    }
-    .thankyou-card {
-      max-width: 660px;
-      width: 100%;
-      background: white;
-      border-radius: 48px;
-      padding: 56px 44px;
-      text-align: center;
-      box-shadow: 0 25px 50px -12px rgba(0,0,0,0.15);
-      border: 1px solid rgba(255,255,255,0.5);
-      transition: 0.3s;
-    }
-    .thankyou-icon {
-      font-size: 4.8rem;
-      color: #10B981;
-      margin-bottom: 20px;
-      display: inline-block;
-      animation: popIn 0.7s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-    }
-    @keyframes popIn {
-      0% { transform: scale(0.4) rotate(-10deg); opacity: 0; }
-      100% { transform: scale(1) rotate(0); opacity: 1; }
-    }
-    .thankyou-card h1 {
-      font-size: 2.6rem;
-      font-weight: 800;
-      margin-bottom: 12px;
-      color: #0F172A;
-      letter-spacing: -0.02em;
-    }
-    .thankyou-card .message {
-      font-size: 1.2rem;
-      color: #1E3A8A;
-      font-weight: 600;
-      margin-bottom: 16px;
-    }
-    .thankyou-card .sub-message {
-      font-size: 1rem;
-      color: #4b5563;
-      margin-bottom: 36px;
-      line-height: 1.6;
-      max-width: 480px;
-      margin-left: auto;
-      margin-right: auto;
-    }
-    .btn-primary {
-      background: #1E3A8A;
-      color: white;
-      padding: 14px 40px;
-      border-radius: 40px;
-      font-weight: 700;
-      border: none;
-      font-size: 1.05rem;
-      cursor: pointer;
-      transition: 0.2s;
-      box-shadow: 0 4px 12px rgba(30,58,138,0.25);
-      display: inline-block;
-      text-decoration: none;
-    }
-    .btn-primary:hover {
-      background: #2563EB;
-      transform: translateY(-3px);
-      box-shadow: 0 8px 20px rgba(30,58,138,0.3);
-    }
-
-    
-    footer {
-      background: #F8FAFC;
-      border-top: 1px solid #eef2ff;
-      margin-top: 0;
-    }
-    .footer-container {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 32px;
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 48px 24px 32px;
-    }
-    .footer-column {
-      flex: 1;
-      min-width: 180px;
-    }
-    .footer-column h4 {
-      font-size: 1rem;
-      font-weight: 700;
-      color: #0F172A;
-      margin-bottom: 16px;
-    }
-    .footer-column p, .footer-column ul {
-      font-size: 0.85rem;
-      color: #4b5563;
-      line-height: 1.6;
-    }
-    .footer-column ul {
-      list-style: none;
-      padding: 0;
-    }
-    .footer-column li {
-      margin-bottom: 8px;
-    }
-    .footer-column a {
-      color: #1E3A8A;
-      text-decoration: none;
-    }
-    .footer-column a:hover {
-      text-decoration: underline;
-    }
-    .footer-column p i {
-      width: 18px;
-      text-align: center;
-      margin-right: 8px;
-    }
-    .footer-lang-switch {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-      justify-items: center;
-      margin-top: 8px;
-    }
-    .footer-lang-switch .lang-btn {
-      background: #f0f2f5;
-      border: none;
-      font-weight: 600;
-      font-size: 0.75rem;
-      border-radius: 24px;
-      padding: 4px 0;
-      width: 70px;
-      transition: 0.2s;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 4px;
-      white-space: nowrap;
-      color: #4b5563;
-      font-family: 'Segoe UI Emoji', 'Segoe UI Symbol', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif;
-    }
-    .footer-lang-switch .lang-btn.active {
-      background: #1E3A8A;
-      color: white;
-    }
-    .footer-lang-switch .lang-btn:hover {
-      background: #e2e8f0;
-    }
-    .footer-bottom {
-      text-align: center;
-      padding: 24px;
-      border-top: 1px solid #e2e8f0;
-      font-size: 0.7rem;
-      color: #6c757d;
-    }
-    .footer-bottom p {
-      margin-bottom: 4px;
-    }
-
-    /* RTL support */
-    .rtl-mode {
-      direction: rtl;
-      text-align: right;
-    }
-    .rtl-mode .footer-column p i {
-      margin-right: 0;
-      margin-left: 8px;
-    }
-    .rtl-mode .footer-lang-switch .lang-btn {
-      flex-direction: row-reverse;
-    }
-    @media (max-width: 768px) {
-      .navbar { padding: 16px 0; }
-      .logo { font-size: 1.6rem; }
-      .thankyou-card { padding: 32px 20px; }
-      .thankyou-card h1 { font-size: 2rem; }
-      .thankyou-card .message { font-size: 1rem; }
-      .footer-container { flex-direction: column; text-align: center; gap: 24px; }
-      .footer-lang-switch { justify-items: center; }
-      .footer-column p i { margin-right: 4px; }
-      .rtl-mode .footer-column p i { margin-left: 4px; }
-    }
-    @media (max-width: 480px) {
-      .thankyou-card { padding: 28px 16px; }
-      .thankyou-icon { font-size: 3.8rem; }
-      .btn-primary { padding: 12px 28px; font-size: 0.95rem; }
-    }
-  </style>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18250144884"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  // Google Ads
-  gtag('config', 'AW-18250144884');
-
-  // Google Analytics 4
-  gtag('config', 'G-31HRXQ97B1');
-</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Thank you | ReputationGuardPro</title>
+  <meta name="description" content="A member of our team will reply by email, usually within one business day.">
+  <link rel="canonical" href="https://reputationguard.pro/thank-you.html">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#08090d">
+  <meta name="format-detection" content="telephone=no">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ReputationGuardPro">
+  <meta property="og:url" content="https://reputationguard.pro/thank-you.html">
+  <meta property="og:title" content="Thank you | ReputationGuardPro">
+  <meta property="og:description" content="A member of our team will reply by email, usually within one business day.">
+  <meta property="og:image" content="https://reputationguard.pro/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Thank you | ReputationGuardPro">
+  <meta name="twitter:description" content="A member of our team will reply by email, usually within one business day.">
+  <meta name="twitter:image" content="https://reputationguard.pro/og-image.jpg">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&family=Inter+Tight:wght@500;600;700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/site.css?v=20261219">
+  <link rel="alternate" type="text/plain" href="/llms-full.txt" title="AI-readable company facts">
+  
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18250144884"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-18250144884');gtag('config','G-31HRXQ97B1');</script>
+  <script defer src="/assets/site.js?v=20261219"></script>
 </head>
-<body>
-
-<div class="container">
- 
-  <div class="navbar">
-    <a href="https://reputationguard.pro" class="logo">🛡️ ReputationGuard</a>
+<body data-page="thankyou">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-shield" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3Zm-1.2 13.6-3.5-3.5 1.4-1.4 2.1 2.1 4.9-4.9 1.4 1.4-6.3 6.3Z"/></symbol>
+<symbol id="i-arrow-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M5 12l7-7 7 7"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M12 7v6M12 17v.5"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M9 9h10v11H9zM5 15V4h11"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><path fill="currentColor" d="M7 10V7a5 5 0 0 1 10 0v3h1c.6 0 1 .4 1 1v9c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-9c0-.6.4-1 1-1h1Zm2 0h6V7a3 3 0 0 0-6 0v3Z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 8h16M4 16h16"/></symbol>
+<symbol id="i-chevron" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2c.4 3.9 2.1 6.6 5 8.1L22 12l-5 1.9c-2.9 1.5-4.6 4.2-5 8.1-.4-3.9-2.1-6.6-5-8.1L2 12l5-1.9C9.9 8.6 11.6 5.9 12 2Z"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/></symbol>
+<symbol id="i-card" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6h18v12H3zM3 10h18M7 15h4"/></symbol>
+<symbol id="i-form" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6 3h9l4 4v14H6zM9 12h7M9 16h7M9 8h3"/></symbol>
+<symbol id="i-report" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" id="top">
+  <div class="wrap header-row">
+    <a href="/" class="brand" aria-label="ReputationGuardPro home"><svg class="i brand-mark" aria-hidden="true"><use href="#i-shield"/></svg><span>ReputationGuard<b>Pro</b></span></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="/#how">How it works</a>
+      <div class="nav-drop"><button type="button" class="nav-drop-btn" aria-expanded="false">Industries<svg class="i chev" aria-hidden="true"><use href="#i-chevron"/></svg></button><div class="nav-drop-menu"><a href="/hotel-reputation-management.html">Hotels</a><a href="/dental-reputation-management.html">Dental clinics</a><a href="/restaurant-reputation-management.html">Restaurants</a><a href="/legal-reputation-management.html">Law firms</a><a href="/real-estate-reputation-management.html">Real estate</a><a href="/car-rental-reputation-management.html">Car rentals</a><a href="/fitness-reputation-management.html">Fitness and physio</a><a href="/resort-reputation-management.html">Resorts</a><a href="/tour-reputation-management.html">Tours and travel</a></div></div>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/about.html">About</a>
+      <div class="nav-mobile-cta"><a href="/#check" class="btn btn-primary btn-lg" data-focus-check><svg class="i " aria-hidden="true"><use href="#i-spark"/></svg>Free check</a><a href="tel:+15055523317" class="btn btn-ghost btn-lg" data-track="phone_menu"><svg class="i " aria-hidden="true"><use href="#i-phone"/></svg>(505) 552-3317</a></div>
+    </nav>
+    <a href="tel:+15055523317" class="header-phone" data-track="phone_header"><svg class="i " aria-hidden="true"><use href="#i-phone"/></svg><span>(505) 552-3317</span></a>
+    <a href="/#check" class="btn btn-primary btn-sm header-cta" data-focus-check>Free check</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="i ic-open" aria-hidden="true"><use href="#i-menu"/></svg><svg class="i ic-close" aria-hidden="true"><use href="#i-x"/></svg></button>
   </div>
-</div>
-
-
-<section class="thankyou-section">
-  <div class="thankyou-card">
-    <div class="thankyou-icon"><i class="fas fa-check-circle"></i></div>
-    <h1 data-i18n="thankyou-title">Thank You!</h1>
-    <p class="message" data-i18n="thankyou-message">Your free audit request has been sent successfully.</p>
-    <p class="sub-message" data-i18n="thankyou-sub">We’ll review your case and get back to you within 24 hours with a detailed analysis.</p>
-    <a href="https://reputationguard.pro" class="btn-primary" data-i18n="thankyou-btn">Return to Homepage</a>
+</header>
+<main id="main">
+<section class="page-hero center-hero"><div class="hero-bg" aria-hidden="true"><img class="hero-bg-img" src="/img/18-thankyou-1024.webp" srcset="/img/18-thankyou-640.webp 640w, /img/18-thankyou-1024.webp 1024w, /img/18-thankyou-1236.webp 1236w" sizes="100vw" alt="" loading="eager" fetchpriority="high" decoding="async"></div>
+<div class="wrap narrow center">
+  <span class="success-mark"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg></span>
+  <h1>Thank you. We’ve received your request.</h1><p class="lead">A member of our team will reply by email, usually within one business day.</p>
+  <div class="ty-next glass"><h3>While you wait</h3>
+    <p>See what AI can read on your website right now. It takes about 20 seconds.</p><a href="/#check" class="btn btn-primary"><svg class="i " aria-hidden="true"><use href="#i-spark"/></svg>Run the free check</a>
+    <p class="ty-call">Prefer to talk it through? <a href="tel:+15055523317" data-track="phone_thankyou">(505) 552-3317</a></p></div>
+  <p><a href="/">Back to the homepage</a></p>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a href="/" class="brand"><svg class="i brand-mark" aria-hidden="true"><use href="#i-shield"/></svg><span>ReputationGuard<b>Pro</b></span></a>
+      <p>AI visibility for hotels, restaurants, dental clinics, car rentals, gyms, resorts, law firms and real estate.</p>
+      <a class="footer-phone" href="tel:+15055523317" data-track="phone_footer"><svg class="i " aria-hidden="true"><use href="#i-phone"/></svg>(505) 552-3317</a>
+      <a class="footer-mail" href="mailto:onboard@reputationguard.pro">onboard@reputationguard.pro</a>
+    </div>
+    <div><h4>Services</h4><ul><li><a href="/review-removal.html">AI Reputation Cleanup</a></li><li><a href="/appeal-filing.html">AI Visibility Optimization</a></li><li><a href="/reputation-monitoring.html">AI Sentiment Monitoring</a></li><li><a href="/serm-consulting.html">GEO Strategy Consulting</a></li>
+      <li><a href="/enterprise.html">Enterprise</a></li>
+      <li><a href="/white-label.html">White-Label Partnership</a></li>
+      <li><a href="/affiliate.html">Affiliate Program</a></li></ul></div>
+    <div><h4>Industries</h4><ul><li><a href="/hotel-reputation-management.html">Hotels</a></li><li><a href="/dental-reputation-management.html">Dental clinics</a></li><li><a href="/restaurant-reputation-management.html">Restaurants</a></li><li><a href="/legal-reputation-management.html">Law firms</a></li><li><a href="/real-estate-reputation-management.html">Real estate</a></li><li><a href="/car-rental-reputation-management.html">Car rentals</a></li><li><a href="/fitness-reputation-management.html">Fitness and physio</a></li><li><a href="/resort-reputation-management.html">Resorts</a></li><li><a href="/tour-reputation-management.html">Tours and travel</a></li></ul></div>
+    <div><h4>Company</h4><ul>
+      <li><a href="/about.html">About</a></li>
+      <li><a href="/what-is-a-boost.html">What is a boost?</a></li>
+      <li><a href="/ai-reputation-2026-study.html">2026 AI Reputation Study</a></li>
+      <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+      <li><a href="/terms-of-service.html">Terms of Service</a></li>
+      <li><a href="/refund-policy.html">Refund Policy</a></li>
+      <li><a href="https://billing.stripe.com/p/login/dRmeVcdyf1f14O58u2bo400" target="_blank" rel="noopener">Manage subscription</a></li></ul></div>
   </div>
-</section>
-
-
-<footer>
-  <div class="footer-container">
-    <div class="footer-column">
-      <h4 data-i18n="footer-company">ReputationGuard</h4>
-      <p data-i18n="footer-tagline">Google Maps reputation management for hotels, restaurants & accommodations.</p>
-    </div>
-
-    <div class="footer-column">
-      <h4 data-i18n="footer-services">Services</h4>
-      <ul>
-        <li><a href="#" data-i18n="footer-review-removal">Google Review Removal</a></li>
-        <li><a href="#" data-i18n="footer-appeal">Appeal Filing</a></li>
-        <li><a href="#" data-i18n="footer-monitoring">Reputation Monitoring</a></li>
-        <li><a href="#" data-i18n="footer-consulting">SERM Consulting</a></li>
-      </ul>
-    </div>
-
-    <div class="footer-column">
-      <h4 data-i18n="footer-legal">Legal</h4>
-      <ul>
-        <li><a href="/privacy-policy.html" data-i18n="footer-privacy">Privacy Policy</a></li>
-        <li><a href="/terms-of-service.html" data-i18n="footer-terms">Terms of Service</a></li>
-        <li><a href="/refund-policy.html" data-i18n="footer-refund">Refund Policy</a></li>
-      </ul>
-    </div>
-
-    <div class="footer-column">
-      <h4 data-i18n="footer-contact">Contact</h4>
-      <p><i class="fas fa-envelope"></i> defend@reputationguard.pro</p>
-      <p><i class="fas fa-globe"></i> reputationguard.pro</p>
-    </div>
-
-    <div class="footer-column">
-      <h4 data-i18n="footer-language">Language</h4>
-      <div class="footer-lang-switch">
-        <button class="lang-btn" data-lang="en"><span class="fi fi-us"></span> EN</button>
-        <button class="lang-btn" data-lang="vi"><span class="fi fi-vn"></span> VI</button>
-        <button class="lang-btn" data-lang="pt"><span class="fi fi-br"></span> PT</button>
-        <button class="lang-btn" data-lang="tr"><span class="fi fi-tr"></span> TR</button>
-        <button class="lang-btn" data-lang="ar"><span class="fi fi-sa"></span> ع</button>
-        <button class="lang-btn" data-lang="es"><span class="fi fi-es"></span> ES</button>
-        <button class="lang-btn" data-lang="de"><span class="fi fi-de"></span> DE</button>
-        <button class="lang-btn" data-lang="fr"><span class="fi fi-fr"></span> FR</button>
-        <button class="lang-btn" data-lang="ru"><span class="fi fi-ru"></span> RU</button>
-      </div>
-    </div>
-  </div>
-
-  <div class="footer-bottom">
-    <p data-i18n="footer-disclaimer">*Results may vary. Google makes final decisions on reviews.</p>
-    <p>© 2026 ReputationGuard Global. All rights reserved.</p>
-    <p style="font-size: 0.65rem; color: #9ca3af; margin-top: 8px;">
-      1209 Mountain Road PL NE, STE N, Albuquerque, NM 87110, USA
-    </p>
+  <div class="wrap footer-bottom">
+    <span>© 2026 ReputationGuard.PRO · Brightline Ventures LLC · EIN 61-2315993 · 1209 Mountain Road PL NE, STE N, Albuquerque, NM 87110, USA</span>
+    <span>Results vary by business.</span>
   </div>
 </footer>
-
-<script>
-  
-  const translations = {
-    en: {
-      "thankyou-title": "Thank You!",
-      "thankyou-message": "Your free audit request has been sent successfully.",
-      "thankyou-sub": "We’ll review your case and get back to you within 24 hours with a detailed analysis.",
-      "thankyou-btn": "Return to Homepage",
-      "footer-company": "ReputationGuard",
-      "footer-tagline": "Google Maps reputation management for hotels, restaurants & accommodations.",
-      "footer-services": "Services",
-      "footer-review-removal": "Google Review Removal",
-      "footer-appeal": "Appeal Filing",
-      "footer-monitoring": "Reputation Monitoring",
-      "footer-consulting": "SERM Consulting",
-      "footer-legal": "Legal",
-      "footer-privacy": "Privacy Policy",
-      "footer-terms": "Terms of Service",
-      "footer-refund": "Refund Policy",
-      "footer-contact": "Contact",
-      "footer-disclaimer": "*Results may vary. Google makes final decisions on reviews.",
-      "footer-language": "Language"
-    },
-    es: {
-      "thankyou-title": "¡Gracias!",
-      "thankyou-message": "Su solicitud de auditoría gratuita se ha enviado correctamente.",
-      "thankyou-sub": "Revisaremos su caso y le responderemos en 24 horas con un análisis detallado.",
-      "thankyou-btn": "Volver a la página de inicio",
-      "footer-company": "ReputationGuard",
-      "footer-tagline": "Gestión de reputación en Google Maps para hoteles, restaurantes y alojamientos.",
-      "footer-services": "Servicios",
-      "footer-review-removal": "Eliminación de reseñas de Google",
-      "footer-appeal": "Presentación de apelaciones",
-      "footer-monitoring": "Monitoreo de reputación",
-      "footer-consulting": "Consultoría SERM",
-      "footer-legal": "Legal",
-      "footer-privacy": "Política de privacidad",
-      "footer-terms": "Términos de servicio",
-      "footer-refund": "Política de reembolso",
-      "footer-contact": "Contacto",
-      "footer-disclaimer": "*Los resultados pueden variar. Google toma la decisión final sobre las reseñas.",
-      "footer-language": "Idioma"
-    },
-    de: {
-      "thankyou-title": "Vielen Dank!",
-      "thankyou-message": "Ihre Anfrage für ein kostenloses Audit wurde erfolgreich gesendet.",
-      "thankyou-sub": "Wir prüfen Ihren Fall und melden uns innerhalb von 24 Stunden mit einer detaillierten Analyse bei Ihnen.",
-      "thankyou-btn": "Zurück zur Startseite",
-      "footer-company": "ReputationGuard",
-      "footer-tagline": "Google Maps Reputationsmanagement für Hotels, Restaurants & Unterkünfte.",
-      "footer-services": "Dienstleistungen",
-      "footer-review-removal": "Google-Bewertungen entfernen",
-      "footer-appeal": "Einspruch einlegen",
-      "footer-monitoring": "Reputationsüberwachung",
-      "footer-consulting": "SERM-Beratung",
-      "footer-legal": "Rechtliches",
-      "footer-privacy": "Datenschutzerklärung",
-      "footer-terms": "Nutzungsbedingungen",
-      "footer-refund": "Rückerstattungsrichtlinie",
-      "footer-contact": "Kontakt",
-      "footer-disclaimer": "*Die Ergebnisse können variieren. Google trifft die endgültige Entscheidung über Bewertungen.",
-      "footer-language": "Sprache"
-    },
-    fr: {
-      "thankyou-title": "Merci !",
-      "thankyou-message": "Votre demande d'audit gratuit a été envoyée avec succès.",
-      "thankyou-sub": "Nous examinerons votre dossier et vous répondrons sous 24 heures avec une analyse détaillée.",
-      "thankyou-btn": "Retour à l'accueil",
-      "footer-company": "ReputationGuard",
-      "footer-tagline": "Gestion de la réputation sur Google Maps pour hôtels, restaurants et hébergements.",
-      "footer-services": "Services",
-      "footer-review-removal": "Suppression d'avis Google",
-      "footer-appeal": "Dépôt de contestation",
-      "footer-monitoring": "Surveillance de la réputation",
-      "footer-consulting": "Conseil SERM",
-      "footer-legal": "Juridique",
-      "footer-privacy": "Politique de confidentialité",
-      "footer-terms": "Conditions d'utilisation",
-      "footer-refund": "Politique de remboursement",
-      "footer-contact": "Contact",
-      "footer-disclaimer": "*Les résultats peuvent varier. Google prend la décision finale concernant les avis.",
-      "footer-language": "Langue"
-    },
-    ru: {
-      "thankyou-title": "Спасибо!",
-      "thankyou-message": "Ваш запрос на бесплатный аудит успешно отправлен.",
-      "thankyou-sub": "Мы изучим ваш случай и свяжемся с вами в течение 24 часов с подробным анализом.",
-      "thankyou-btn": "Вернуться на главную",
-      "footer-company": "ReputationGuard",
-      "footer-tagline": "Управление репутацией в Google Maps для отелей, ресторанов и жилья.",
-      "footer-services": "Услуги",
-      "footer-review-removal": "Удаление отзывов Google",
-      "footer-appeal": "Подача апелляций",
-      "footer-monitoring": "Мониторинг репутации",
-      "footer-consulting": "SERM-консалтинг",
-      "footer-legal": "Юридическая информация",
-      "footer-privacy": "Политика конфиденциальности",
-      "footer-terms": "Условия использования",
-      "footer-refund": "Политика возврата",
-      "footer-contact": "Контакты",
-      "footer-disclaimer": "*Результаты могут отличаться. Окончательное решение об удалении принимает Google.",
-      "footer-language": "Язык"
-    },
-    vi: {
-      "thankyou-title": "Cảm ơn bạn!",
-      "thankyou-message": "Yêu cầu kiểm tra miễn phí của bạn đã được gửi thành công.",
-      "thankyou-sub": "Chúng tôi sẽ xem xét trường hợp của bạn và phản hồi trong vòng 24 giờ với phân tích chi tiết.",
-      "thankyou-btn": "Quay lại trang chủ",
-      "footer-company": "ReputationGuard",
-      "footer-tagline": "Quản lý danh tiếng trên Google Maps cho khách sạn, nhà hàng và chỗ nghỉ.",
-      "footer-services": "Dịch vụ",
-      "footer-review-removal": "Xóa đánh giá Google",
-      "footer-appeal": "Nộp khiếu nại",
-      "footer-monitoring": "Giám sát danh tiếng",
-      "footer-consulting": "Tư vấn SERM",
-      "footer-legal": "Pháp lý",
-      "footer-privacy": "Chính sách bảo mật",
-      "footer-terms": "Điều khoản dịch vụ",
-      "footer-refund": "Chính sách hoàn tiền",
-      "footer-contact": "Liên hệ",
-      "footer-disclaimer": "*Kết quả có thể khác nhau. Google đưa ra quyết định cuối cùng về đánh giá.",
-      "footer-language": "Ngôn ngữ"
-    },
-    pt: {
-      "thankyou-title": "Obrigado!",
-      "thankyou-message": "Sua solicitação de auditoria gratuita foi enviada com sucesso.",
-      "thankyou-sub": "Analisaremos seu caso e retornaremos em até 24 horas com uma análise detalhada.",
-      "thankyou-btn": "Voltar para a página inicial",
-      "footer-company": "ReputationGuard",
-      "footer-tagline": "Gerenciamento de reputação no Google Maps para hotéis, restaurantes e acomodações.",
-      "footer-services": "Serviços",
-      "footer-review-removal": "Remoção de avaliações do Google",
-      "footer-appeal": "Registro de recurso",
-      "footer-monitoring": "Monitoramento de reputação",
-      "footer-consulting": "Consultoria SERM",
-      "footer-legal": "Legal",
-      "footer-privacy": "Política de privacidade",
-      "footer-terms": "Termos de serviço",
-      "footer-refund": "Política de reembolso",
-      "footer-contact": "Contato",
-      "footer-disclaimer": "*Os resultados podem variar. O Google toma a decisão final sobre as avaliações.",
-      "footer-language": "Idioma"
-    },
-    tr: {
-      "thankyou-title": "Teşekkürler!",
-      "thankyou-message": "Ücretsiz denetim talebiniz başarıyla gönderildi.",
-      "thankyou-sub": "Dosyanızı inceleyip 24 saat içinde detaylı bir analizle size dönüş yapacağız.",
-      "thankyou-btn": "Ana Sayfaya Dön",
-      "footer-company": "ReputationGuard",
-      "footer-tagline": "Oteller, restoranlar ve konaklama yerleri için Google Haritalar itibar yönetimi.",
-      "footer-services": "Hizmetler",
-      "footer-review-removal": "Google Yorumu Kaldırma",
-      "footer-appeal": "İtiraz Başvurusu",
-      "footer-monitoring": "İtibar İzleme",
-      "footer-consulting": "SERM Danışmanlığı",
-      "footer-legal": "Yasal",
-      "footer-privacy": "Gizlilik Politikası",
-      "footer-terms": "Kullanım Şartları",
-      "footer-refund": "İade Politikası",
-      "footer-contact": "İletişim",
-      "footer-disclaimer": "*Sonuçlar değişebilir. Yorumlar hakkında nihai kararı Google verir.",
-      "footer-language": "Dil"
-    },
-    ar: {
-      "thankyou-title": "شكراً لك!",
-      "thankyou-message": "تم إرسال طلب التدقيق المجاني الخاص بك بنجاح.",
-      "thankyou-sub": "سنقوم بمراجعة حالتك والرد عليك في غضون 24 ساعة مع تحليل مفصل.",
-      "thankyou-btn": "العودة إلى الصفحة الرئيسية",
-      "footer-company": "ReputationGuard",
-      "footer-tagline": "إدارة السمعة على خرائط جوجل للفنادق والمطاعم وأماكن الإقامة.",
-      "footer-services": "الخدمات",
-      "footer-review-removal": "إزالة تقييمات جوجل",
-      "footer-appeal": "تقديم الطعون",
-      "footer-monitoring": "مراقبة السمعة",
-      "footer-consulting": "استشارات SERM",
-      "footer-legal": "قانوني",
-      "footer-privacy": "سياسة الخصوصية",
-      "footer-terms": "شروط الخدمة",
-      "footer-refund": "سياسة الاسترداد",
-      "footer-contact": "اتصل بنا",
-      "footer-disclaimer": "*النتائج قد تختلف. جوجل تتخذ القرار النهائي بشأن التقييمات.",
-      "footer-language": "اللغة"
-    }
-  };
-
-  let currentLang = 'en';
-
-  function detectBrowserLanguage() {
-    const lang = navigator.language || navigator.userLanguage;
-    if (lang.startsWith('es')) return 'es';
-    if (lang.startsWith('de')) return 'de';
-    if (lang.startsWith('fr')) return 'fr';
-    if (lang.startsWith('ru')) return 'ru';
-    if (lang.startsWith('vi')) return 'vi';
-    if (lang.startsWith('pt')) return 'pt';
-    if (lang.startsWith('tr')) return 'tr';
-    if (lang.startsWith('ar')) return 'ar';
-    return 'en';
-  }
-
-  function setLanguage(lang) {
-    localStorage.setItem('preferredLanguage', lang);
-    currentLang = lang;
-    if (lang === 'ar') {
-      document.documentElement.setAttribute('dir', 'rtl');
-      document.body.classList.add('rtl-mode');
-    } else {
-      document.documentElement.setAttribute('dir', 'ltr');
-      document.body.classList.remove('rtl-mode');
-    }
-    document.querySelectorAll('[data-i18n]').forEach(el => {
-      const key = el.getAttribute('data-i18n');
-      if (translations[lang] && translations[lang][key]) {
-        el.innerText = translations[lang][key];
-      }
-    });
-    document.querySelectorAll('.footer-lang-switch .lang-btn').forEach(btn => {
-      btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
-    });
-  }
-
-  function initLanguage() {
-    const savedLang = localStorage.getItem('preferredLanguage');
-    if (savedLang && translations[savedLang]) {
-      setLanguage(savedLang);
-    } else {
-      const detected = detectBrowserLanguage();
-      setLanguage(detected);
-    }
-  }
-
-  document.querySelectorAll('.footer-lang-switch .lang-btn').forEach(btn => {
-    btn.addEventListener('click', () => setLanguage(btn.getAttribute('data-lang')));
-  });
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initLanguage);
-  } else {
-    initLanguage();
-  }
-
-  
-  (function() {
-    const phoneSpan = document.getElementById('dynamic-phone');
-    if (phoneSpan) {
-      const parts = ['+', '1', '(', '505', ')', '552', '3317'];
-      phoneSpan.textContent = parts.join('');
-    }
-  })();
-</script>
-
+<a href="tel:+15055523317" class="call-float" aria-label="Call us" data-track="phone_float"><svg class="i " aria-hidden="true"><use href="#i-phone"/></svg></a>
 </body>
 </html>
