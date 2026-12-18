@@ -155,6 +155,7 @@
     'mb.audit': 'Deep audit · $249',
     'offer.plans': 'Compare monthly plans',
     'offer.refund': 'Full refund if we can’t deliver the audit and the 3 fixes.',
+    'offer.when': 'Your report within 1 business day.',
     'result.scoreNote': 'This score is your website’s readiness. The AI visibility score in our audit and guarantee also measures what assistants actually say.',
     'offer.sample': 'See a sample report',
     'offer.call': 'Talk first: {phone}',
@@ -663,6 +664,7 @@
           el('div', { class: 'offer-price' }, [el('b', { text: '$249' }), el('span', { text: t('offer.priceNote') })]),
           auditButton('btn btn-primary btn-lg', t(ready ? 'offer.btnAudit' : 'offer.btn'))
         ]),
+        el('p', { class: 'offer-refund' }, [icon('calendar'), t('offer.when')]),
         el('p', { class: 'offer-refund' }, [icon('shield'), t('offer.refund')]),
         el('p', { class: 'offer-alt' }, [
           el('a', { href: '/sample-audit.html', target: '_blank', rel: 'noopener', text: t('offer.sample'), onclick: function () { track('view_sample', { from: 'chat' }); } }),
@@ -917,6 +919,7 @@
         document.getElementById('ckGuarantee').hidden = once;
         document.getElementById('ckCredit').hidden = !once;
         var rf = document.getElementById('ckRefund'); if (rf) rf.hidden = !once;
+        var wh = document.getElementById('ckWhen'); if (wh) wh.hidden = !once;
         var ds = document.getElementById('ckDownsell'); if (ds) ds.hidden = once;
         var forEl = document.getElementById('ckFor');
         if (forEl) { forEl.hidden = !(lastResult && lastResult.host); if (lastResult && lastResult.host) forEl.textContent = t('ck.for', { host: lastResult.host }); }
