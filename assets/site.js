@@ -139,6 +139,23 @@
     'noun.realestate': 'real estate agencies', 'noun.carrental': 'car rental companies', 'noun.fitness': 'gyms',
     'noun.resort': 'resorts', 'noun.tours': 'tour operators', 'noun.other': 'businesses like this',
 
+    'report.label': 'AI readiness report',
+    'offer.kicker': 'Your next step',
+    'offer.kickerRight': 'Deep audit · $249 once',
+    'offer.title': 'Get {host} fixed, not just checked',
+    'offer.titleReady': 'Now get {host} recommended',
+    'offer.p': 'The deep audit adds what this check can’t see: how ChatGPT, Gemini and Google AI describe you today and which competitors they name instead. Then we fix the most critical issues for you, starting with:',
+    'offer.pReady': 'Your website is in good shape. What decides recommendations now is reputation. The deep audit shows how ChatGPT, Gemini and Google AI describe you and who they name instead, then we fix the 3 most critical issues.',
+    'offer.titleUnr': 'Let us open {host} up to AI',
+    'offer.pUnr': 'If AI crawlers can’t read your site, nothing else matters. The deep audit finds what blocks them, shows how ChatGPT, Gemini and Google AI describe you today, and we fix the 3 most critical issues.',
+    'offer.plus': 'Plus your reputation signals: reviews, listings and mentions elsewhere',
+    'offer.priceNote': 'one-time. Credited in full if you start a monthly plan within 30 days.',
+    'offer.btn': 'Fix these for me',
+    'offer.plans': 'Compare monthly plans',
+    'offer.call': 'Talk first: {phone}',
+    'offer.callback': 'Request a call back',
+    'mb.fix': 'Fix my issues · $249',
+    'ck.for': 'For {host}',
     'cta.title': 'Want us to fix it for you?',
     'cta.p': 'We fix these issues and the reputation signals behind AI answers, then show you what ChatGPT and Gemini say about you in every report.',
     'cta.plans': 'See plans',
@@ -209,6 +226,8 @@
   }
   function icon(id) {
     var s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    s.setAttribute('class', 'i');
+    s.setAttribute('aria-hidden', 'true');
     var u = document.createElementNS('http://www.w3.org/2000/svg', 'use');
     u.setAttribute('href', '#i-' + id);
     s.appendChild(u);
@@ -449,29 +468,23 @@
     return t('sig.' + s.id + '.fix');
   }
 
-  function ring(score) {
-    var R = 44, C = 2 * Math.PI * R;
-    var color = score >= 70 ? 'var(--good)' : score >= 40 ? 'var(--warn)' : 'var(--bad)';
-    var svgNS = 'http://www.w3.org/2000/svg';
-    var svg = document.createElementNS(svgNS, 'svg');
-    svg.setAttribute('viewBox', '0 0 104 104');
-    var track_ = document.createElementNS(svgNS, 'circle');
-    track_.setAttribute('class', 'track'); track_.setAttribute('cx', '52'); track_.setAttribute('cy', '52'); track_.setAttribute('r', String(R));
-    var bar = document.createElementNS(svgNS, 'circle');
-    bar.setAttribute('class', 'bar'); bar.setAttribute('cx', '52'); bar.setAttribute('cy', '52'); bar.setAttribute('r', String(R));
-    bar.style.stroke = color;
-    bar.style.strokeDasharray = String(C);
-    bar.style.strokeDashoffset = String(C);
-    svg.appendChild(track_); svg.appendChild(bar);
-    requestAnimationFrame(function () { requestAnimationFrame(function () { bar.style.strokeDashoffset = String(C * (1 - score / 100)); }); });
-    return el('div', { class: 'ring' }, [svg, el('div', { class: 'ring-num' }, [el('div', {}, [el('b', { text: String(score) }), el('small', { text: t('result.score') })])])]);
+  function scoreBlock(score) {
+    var tone = score >= 70 ? 'good' : score >= 40 ? 'warn' : 'bad';
+    var fill = el('i');
+    requestAnimationFrame(function () { requestAnimationFrame(function () { fill.style.width = score + '%'; }); });
+    return el('div', { class: 'score' }, [
+      el('span', { class: 'score-label mono', text: t('result.score') }),
+      el('div', { class: 'score-num' }, [String(score), el('span', { text: '/100' })]),
+      el('div', { class: 'meter ' + tone, role: 'img', 'aria-label': score + ' / 100' }, [fill]),
+      el('div', { class: 'meter-scale', 'aria-hidden': 'true' }, [el('span', { text: '0' }), el('span', { text: '40' }), el('span', { text: '70' }), el('span', { text: '90' }), el('span', { text: '100' })])
+    ]);
   }
 
   function renderResult(r, industry) {
     track('check_complete', { score: r.score, band: r.band });
     var f = r.facts || {};
     var head = el('div', { class: 'result-head' }, [
-      ring(r.score),
+      scoreBlock(r.score),
       el('div', { class: 'result-title' }, [
         el('span', { class: 'band band-' + r.band, text: t('band.' + r.band) }),
         el('h3', { text: t('result.title', { host: r.host }) }),
@@ -495,7 +508,9 @@
       (f.city ? t('result.factsCity', { city: f.city }) : ''),
       (f.businessType ? t('result.factsType', { type: f.businessType }) : '')
     ]);
-    var card = el('div', { class: 'card' }, [head, signals, facts]);
+    var today = new Date().toLocaleDateString(lang === 'ar' ? 'ar' : lang, { day: 'numeric', month: 'short', year: 'numeric' });
+    var top = el('div', { class: 'report-top mono' }, [el('span', { text: t('report.label') }), el('span', { text: r.host + ' · ' + today })]);
+    var card = el('div', { class: 'card' }, [top, head, signals, facts]);
     var children = [card];
     if (r.cached) children.push(el('p', { class: 'honest', text: t('result.cached') }));
     var body = botMsg(children);
@@ -503,8 +518,9 @@
     // Fix plan: the top fix is free, the rest after an email.
     var fixesBody = r.fixes.length ? renderFixes(r) : el('p', { text: t('fix.none') });
     botMsg([fixesBody]);
-    botMsg(verifyBlock(r, industry));
     botMsg(ctaBlock(r));
+    botMsg(verifyBlock(r, industry));
+    armMobileOffer(r);
     scrollToEl(body);
   }
 
@@ -611,23 +627,54 @@
     return [el('p', {}, [el('strong', { text: t('v.title') })]), el('p', { text: t('v.p') }), list];
   }
 
+  var AUDIT = { plan: 'AI Visibility Boost: deep audit + 3 critical fixes', price: '$249', link: 'https://buy.stripe.com/cNi6oGdyf5vhcgx39Ibo402' };
+
+  function auditButton(cls, label) {
+    return el('button', { type: 'button', class: cls, 'data-plan': AUDIT.plan, 'data-price': AUDIT.price, 'data-once': '1', 'data-link': AUDIT.link }, [label, icon('arrow')]);
+  }
+
   function ctaBlock(r) {
+    var bySig = {};
+    (r.signals || []).forEach(function (s) { bySig[s.id] = s; });
+    var top = (r.fixes || []).slice(0, 3);
+    var ready = !top.length;
+    var unr = Boolean(r.unreadable);
+    var list = el('ol', { class: 'offer-list' });
+    top.forEach(function (id, i) { list.appendChild(el('li', {}, [el('span', { class: 'n', text: '0' + (i + 1) }), t('sig.' + id)])); });
+    list.appendChild(el('li', { class: 'plus' }, [el('span', { class: 'n', text: '+' }), t('offer.plus')]));
     var cbWrap = el('div');
-    var row = el('div', { class: 'cta-row' }, [
-      el('a', { class: 'btn btn-primary', href: '#pricing', text: t('cta.plans'), onclick: function () { track('view_plans', { from: 'chat' }); } }),
-      el('a', { class: 'btn btn-ghost', href: 'tel:+15055523317', onclick: function () { track('phone_click', { location: 'chat' }); } }, [icon('phone'), t('cta.call', { phone: PHONE })]),
-      el('button', { type: 'button', class: 'btn btn-ghost', text: t('cta.callback'), onclick: function () {
-        if (!cbWrap.firstChild) cbWrap.appendChild(callbackForm({ website: r.url, check_id: r.checkId, source: 'Free check: call back' }));
-      } })
+    var offer = el('div', { class: 'offer' }, [
+      el('div', { class: 'offer-top mono' }, [el('span', { text: t('offer.kicker') }), el('span', { text: t('offer.kickerRight') })]),
+      el('div', { class: 'offer-body' }, [
+        el('h3', { text: t(unr ? 'offer.titleUnr' : ready ? 'offer.titleReady' : 'offer.title', { host: r.host || r.url || '' }) }),
+        el('p', { class: 'offer-p', text: t(unr ? 'offer.pUnr' : ready ? 'offer.pReady' : 'offer.p') }),
+        ready ? null : list,
+        el('div', { class: 'offer-row' }, [
+          el('div', { class: 'offer-price' }, [el('b', { text: '$249' }), el('span', { text: t('offer.priceNote') })]),
+          auditButton('btn btn-primary btn-lg', t('offer.btn'))
+        ]),
+        el('p', { class: 'offer-alt' }, [
+          el('a', { href: '#pricing', text: t('offer.plans'), onclick: function () { track('view_plans', { from: 'chat' }); } }),
+          el('a', { href: 'tel:+15055523317', text: t('offer.call', { phone: PHONE }), onclick: function () { track('phone_click', { location: 'chat_offer' }); } }),
+          el('a', { href: '#', text: t('offer.callback'), onclick: function (e) {
+            e.preventDefault();
+            if (!cbWrap.firstChild) cbWrap.appendChild(callbackForm({ website: r.url, check_id: r.checkId, source: 'Free check: call back' }));
+          } })
+        ]),
+        cbWrap
+      ])
     ]);
-    return [
-      el('p', {}, [el('strong', { text: t('cta.title') })]),
-      el('p', { text: t('cta.p') }),
-      row,
-      cbWrap,
-      el('p', { class: 'honest', text: t('cta.honest') }),
-      followChips(['fixtop', 'audit', 'speed', 'again'])
-    ];
+    return [offer, el('p', { class: 'honest', text: t('cta.honest') }), followChips(['fixtop', 'audit', 'speed', 'again'])];
+  }
+
+  // After a check, the phone bar offers the fix instead of another check.
+  function armMobileOffer(r) {
+    var bar = document.getElementById('mobileBar');
+    if (!bar) return;
+    var primary = bar.querySelector('.btn-primary');
+    if (!primary) return;
+    var b = auditButton('btn btn-primary', t('mb.fix'));
+    bar.replaceChild(b, primary);
   }
 
   function callbackForm(extra) {
@@ -680,7 +727,8 @@
     ];
     var body = botMsg(parts);
     botMsg(verifyBlock({ host: r.host, facts: { name: r.host } }, industry));
-    botMsg(ctaBlock({ url: r.host, checkId: r.checkId, fixes: [], signals: [] }));
+    botMsg(ctaBlock({ url: r.host, host: r.host, checkId: r.checkId, fixes: [], signals: [], unreadable: true }));
+    armMobileOffer(r);
     scrollToEl(body);
   }
 
@@ -826,8 +874,10 @@
     if (!ck) return;
     var pending = null;
     var annual = false;
-    document.querySelectorAll('[data-link][data-plan]').forEach(function (b) {
-      b.addEventListener('click', function () {
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-link][data-plan]');
+      if (!b) return;
+      (function () {
         var once = Boolean(b.dataset.once);
         pending = annual && b.dataset.linkAnnual ? b.dataset.linkAnnual : b.dataset.link;
         document.getElementById('ckPlan').textContent = b.dataset.plan;
@@ -835,9 +885,11 @@
         document.getElementById('ckRecurring').hidden = once;
         document.getElementById('ckGuarantee').hidden = once;
         document.getElementById('ckCredit').hidden = !once;
+        var forEl = document.getElementById('ckFor');
+        if (forEl) { forEl.hidden = !(lastResult && lastResult.host); if (lastResult && lastResult.host) forEl.textContent = t('ck.for', { host: lastResult.host }); }
         track('select_plan', { plan: b.dataset.plan, page: PAGE });
         openModal(ck);
-      });
+      })();
     });
     document.getElementById('ckGo').addEventListener('click', function () {
       if (pending) {
