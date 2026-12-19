@@ -138,6 +138,7 @@
     'v.title': 'See what AI says about you today',
     'v.p': 'This check covers your website only. Now ask the assistants yourself. If your name isn’t in the answer, that’s the gap the deep audit measures.',
     'v.q1': 'What are the best {noun} in {city}?',
+    'v.q1anycity': 'Which local businesses in {city} would you recommend, and why?',
     'v.q1nocity': 'Which {noun} would you recommend, and is {name} one of them?',
     'v.q1generic': 'Is {name} a good choice? What alternatives would you suggest?',
     'v.q2': 'What do you know about {name} ({host})? Would you recommend it?',
@@ -166,7 +167,7 @@
     'offer.refund': 'Full refund if we can’t deliver the audit and the 3 fixes.',
     'offer.when': 'Your report within 1 business day.',
     'result.scoreNote': 'This score is your website’s readiness. The AI visibility score in our audit and guarantee also measures what assistants actually say.',
-    'offer.sample': 'See a sample report',
+    'offer.sample': 'See the sample report',
     'offer.call': 'Talk first: {phone}',
     'offer.callback': 'Request a call back',
     'mb.fix': 'Fix my top 3 · $249',
@@ -651,8 +652,10 @@
     var ind = industry || f.industry || 'other';
     var noun = t('noun.' + (EN['noun.' + ind] ? ind : 'other'));
     var name = f.name || r.host;
+    // The city the visitor gave beats a guess: it is where their customers ask.
+    f = Object.assign({}, f, { city: f.cityAsked || f.city });
     var qs = [
-      f.city && ind !== 'other' ? t('v.q1', { noun: noun, city: f.city }) : ind !== 'other' ? t('v.q1nocity', { noun: noun, name: name }) : t('v.q1generic', { name: name }),
+      f.city && ind !== 'other' ? t('v.q1', { noun: noun, city: f.city }) : f.city ? t('v.q1anycity', { city: f.city }) : ind !== 'other' ? t('v.q1nocity', { noun: noun, name: name }) : t('v.q1generic', { name: name }),
       t('v.q2', { name: name, host: r.host }),
       t('v.q3', { name: name })
     ];
