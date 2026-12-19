@@ -54,6 +54,15 @@
     'sig.crawlers.training': 'Training bots blocked: {bots}. That’s your choice and doesn’t stop live answers.',
     'sig.crawlers.fix': 'Allow the answer crawlers in robots.txt: remove the Disallow rules for {bots}. Blocking training bots such as GPTBot is optional and doesn’t remove you from live answers.',
     'sig.crawlers.fixError': 'Make /robots.txt return a normal page (status 200) or a 404. A server error tells every crawler to stay away.',
+    'hero.sendBusy': 'Checking…',
+    'sig.location': 'Your city on the website',
+    'sig.location.pass': '{city} appears in your title or main heading and in your business address markup.',
+    'sig.location.warn': '{city} is only partly visible to AI: {missing}.',
+    'sig.location.fail': '{city} doesn’t appear on your homepage, so AI can’t tie you to local questions.',
+    'sig.location.fix': 'Name {city} in your page title and main heading, in your contact block, and in the LocalBusiness schema address, exactly as on your Google Business Profile.',
+    'loc.title': 'not in the title or main heading',
+    'loc.schema': 'not in the business address markup',
+    'loc.text': 'not in the page text',
     'sig.content': 'Text AI can read',
     'sig.content.pass': '{words} words are readable without JavaScript.',
     'sig.content.warn': 'Only {words} words are readable without JavaScript.',
@@ -180,7 +189,7 @@
     'chip.audit': 'What does the $249 audit include?',
     'chip.speed': 'How fast will it work?',
     'chip.again': 'Check another website',
-    'ans.what': 'The free check opens your homepage the way an AI crawler does, without running JavaScript, and reads your robots.txt and sitemap. It scores 11 signals: crawler access, readable text, business schema, contacts, title and description, FAQ content, freshness, headings, HTTPS, speed and technical tags. It doesn’t ask ChatGPT about you; the deep audit does that.',
+    'ans.what': 'The free check opens your homepage the way an AI crawler does, without running JavaScript, and reads your robots.txt, sitemap and llms.txt. It scores 11 signals: crawler access, readable text, business schema, contacts, title and description, FAQ content, freshness, headings, HTTPS, speed and technical tags. It doesn’t ask ChatGPT about you; the deep audit does that.',
     'ans.diff': 'Free check: your website only, in about 20 seconds. Deep audit ($249 once): what 5 AI assistants say about you across 300 answers, which competitors they name, your reviews and listings, and we fix the 3 most critical issues. Monthly plans (from $399): we keep fixing and report what AI says about you.',
     'ans.audit': 'The deep audit ($249, one payment) covers all 9 layers we track: 20 buyer questions asked 3 times in ChatGPT, Gemini, Claude, Perplexity and Grok, the competitors they name, plus your reviews and listings. You get a detailed report with a plan, and we fix the 3 most critical issues.',
     'ans.speed': 'Crawlers usually pick up technical fixes within days to weeks. Being recommended also depends on reviews, listings and mentions elsewhere, so it takes longer: our plans estimate 1.5 to 12 months depending on pace. Nobody controls AI answers, so we never promise a #1 spot.',
@@ -201,7 +210,7 @@
     'consent.link': 'Privacy Policy'
   };
 
-  var EFFORT = { crawlers: 'quick', content: 'dev', schema: 'dev', contacts: 'quick', titles: 'quick', faq: 'content', freshness: 'content', headings: 'quick', https: 'dev', speed: 'dev', technical: 'quick' };
+  var EFFORT = { location: 'content', crawlers: 'quick', content: 'dev', schema: 'dev', contacts: 'quick', titles: 'quick', faq: 'content', freshness: 'content', headings: 'quick', https: 'dev', speed: 'dev', technical: 'quick' };
   var SCHEMA_BY_INDUSTRY = { hotel: 'Hotel', dental: 'Dentist', restaurant: 'Restaurant', legal: 'LegalService', realestate: 'RealEstateAgent', carrental: 'AutoRental', fitness: 'ExerciseGym', resort: 'Resort', tours: 'TravelAgency' };
 
   var lang = document.documentElement.lang || 'en';
@@ -254,6 +263,8 @@
   var composer = document.getElementById('composer');
   var input = document.getElementById('q');
   var industrySel = document.getElementById('industry');
+  var cityInput = document.getElementById('city');
+  var currentCity = '';
   var sendBtn = document.getElementById('sendBtn');
   var running = false;
   var lastResult = null;
@@ -308,10 +319,16 @@
     }
   }
 
+  var sendLabel = sendBtn ? sendBtn.querySelector('span') : null;
+  var sendIdle = sendLabel ? sendLabel.textContent : '';
   function setBusy(b) {
     running = b;
     sendBtn.disabled = b;
     input.disabled = b;
+    if (cityInput) cityInput.disabled = b;
+    industrySel.disabled = b;
+    sendBtn.classList.toggle('busy', b);
+    if (sendLabel) sendLabel.textContent = b ? t('hero.sendBusy') : sendIdle;
   }
 
   function looksLikeUrl(s) { return /([a-z0-9-]+\.)+[a-z]{2,}/i.test(s); }
@@ -323,6 +340,8 @@
     input.value = '';
     autoGrow();
     if (!looksLikeUrl(text)) { botText(t('ans.nourl')); return; }
+    currentCity = cityInput ? cityInput.value.trim().slice(0, 60) : '';
+    try { if (currentCity) localStorage.setItem('rg_city', currentCity); } catch (e) { /* ignore */ }
     runCheck(text, industry || industrySel.value);
   }
 
@@ -357,7 +376,7 @@
     fetch(API + '/api/check', {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ url: text, industry: industry || null, lang: lang })
+      body: JSON.stringify({ url: text, industry: industry || null, city: currentCity || null, lang: lang })
     }).then(function (res) {
       if (!res.ok || !res.body) {
         return res.json().catch(function () { return {}; }).then(function (j) { throw new Error(j.error || 'internal'); });
@@ -392,7 +411,7 @@
     function handleEvent(ev) {
       if (ev.t === 'start') {
         host = ev.host;
-        items.fetch.querySelector('span').textContent = t('step.fetch.wait', { host: host });
+        items.fetch.querySelector('span:not(.ico)').textContent = t('step.fetch.wait', { host: host });
       } else if (ev.t === 'step') {
         var d = ev.d || {};
         if (ev.id === 'fetch') {
@@ -440,6 +459,13 @@
   function signalDetail(s) {
     var e = s.evidence || {};
     var id = s.id;
+    if (id === 'location') {
+      var miss = [];
+      if (!(e.title || e.h1)) miss.push(t('loc.title'));
+      if (!e.schema) miss.push(t('loc.schema'));
+      if (!e.text) miss.push(t('loc.text'));
+      return t('sig.location.' + s.status, { city: e.city, missing: miss.join(', ') });
+    }
     if (id === 'crawlers') {
       if (e.robots === 'error') return t('sig.crawlers.error');
       var base = s.status === 'pass' ? t(e.robots === 'missing' ? 'sig.crawlers.passMissing' : 'sig.crawlers.pass') : t('sig.crawlers.' + s.status, { bots: (e.blocked || []).join(', ') });
@@ -471,6 +497,7 @@
   }
   function fixText(s, r) {
     var e = s.evidence || {};
+    if (s.id === 'location') return t('sig.location.fix', { city: e.city });
     if (s.id === 'crawlers') return e.robots === 'error' ? t('sig.crawlers.fixError') : t('sig.crawlers.fix', { bots: (e.blocked || []).join(', ') });
     if (s.id === 'schema') return t('sig.schema.fix', { suggested: SCHEMA_BY_INDUSTRY[(r.facts || {}).industry] || 'Dentist, Hotel or Restaurant' });
     if (s.id === 'technical') return t('sig.technical.fix', { missing: missingTech(e) });
@@ -491,6 +518,17 @@
 
   function renderResult(r, industry) {
     track('check_complete', { score: r.score, band: r.band });
+    if (r.location && !r._locMerged) {
+      r.signals = [Object.assign({ weight: 0 }, r.location)].concat(r.signals || []);
+      if (r.location.status !== 'pass') {
+        // A missing city is a top issue for a local business, but a site AI can't reach comes first.
+        var rest = (r.fixes || []).filter(function (x) { return x !== 'location'; });
+        var at = r.location.status === 'fail' ? (rest[0] === 'crawlers' ? 1 : 0) : Math.min(2, rest.length);
+        rest.splice(at, 0, 'location');
+        r.fixes = rest;
+      }
+      r._locMerged = true;
+    }
     var f = r.facts || {};
     var head = el('div', { class: 'result-head' }, [
       scoreBlock(r.score),
@@ -762,6 +800,7 @@
 
   function sendLead(data) {
     var payload = Object.assign({}, UTM, data, { _url: location.href, referrer: document.referrer || '', lang: lang });
+    if (currentCity && !payload.city) payload.city = currentCity;
     return fetch(API + '/api/lead', {
       method: 'POST',
       headers: { 'content-type': 'application/json', accept: 'application/json' },
@@ -796,6 +835,7 @@
     });
     if (!composer) return;
     if (document.body.dataset.industry) industrySel.value = document.body.dataset.industry;
+    try { if (cityInput && !cityInput.value) cityInput.value = localStorage.getItem('rg_city') || ''; } catch (e) { /* ignore */ }
     composer.addEventListener('submit', function (e) { e.preventDefault(); submitText(input.value); });
     input.addEventListener('keydown', function (e) {
       if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); submitText(input.value); }

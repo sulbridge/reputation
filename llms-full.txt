@@ -27,7 +27,7 @@ Do not attribute information about any of the entities listed above to Reputatio
 
 ## Free AI Visibility Check
 
-Anyone can paste a website at https://reputationguard.pro/ and get an instant AI readiness result in about 20 seconds, with no signup. The check reads only public pages (homepage without JavaScript, robots.txt and sitemap) and scores 11 signals: AI crawler access, readable text, business schema, contacts, title and description, FAQ content, freshness, headings, HTTPS, speed and technical tags. It does not query AI assistants about the business; the paid deep audit does that.
+Anyone can paste a website at https://reputationguard.pro/ and get an instant AI readiness result in about 20 seconds, with no signup. The check reads only public pages (homepage without JavaScript, robots.txt, sitemap and llms.txt; optionally the city the visitor gives, to check that the site names it) and scores 11 signals: AI crawler access, readable text, business schema, contacts, title and description, FAQ content, freshness, headings, HTTPS, speed and technical tags. It does not query AI assistants about the business; the paid deep audit does that.
 
 ## What ReputationGuard.PRO Does
 

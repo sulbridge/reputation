@@ -22,10 +22,10 @@
   <meta name="twitter:description" content="Travelers ask ChatGPT which car rental to use. See what AI can read about your company in 20 seconds, free, and let us fix the gaps for you.">
   <meta name="twitter:image" content="https://reputationguard.pro/og-image.jpg">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/site.css?v=a710278924">
+  <link rel="preload" href="/assets/fonts/instrumentserif-6c8e8a291b.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-54e77318d2.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts.css?v=d38a504e0c">
+  <link rel="stylesheet" href="/assets/site.css?v=d38a504e0c">
   <link rel="alternate" type="text/plain" href="/llms-full.txt" title="AI-readable company facts">
   <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -238,7 +238,7 @@
    "name": "What does the free check measure?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "It opens your homepage the way an AI crawler does, without running JavaScript, and reads your robots.txt and sitemap. It scores 11 signals: AI crawler access, text AI can read, business schema, contacts, titles, FAQ content, freshness, headings, HTTPS, speed and technical tags."
+    "text": "It opens your homepage the way an AI crawler does, without running JavaScript, and reads your robots.txt, sitemap and llms.txt. It scores 11 signals: AI crawler access, text AI can read, business schema, contacts, titles, FAQ content, freshness, headings, HTTPS, speed and technical tags."
    }
   },
   {
@@ -253,7 +253,7 @@
 }</script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18250144884"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-18250144884');gtag('config','G-31HRXQ97B1');</script>
-  <script defer src="/assets/site.js?v=a710278924"></script>
+  <script defer src="/assets/site.js?v=d38a504e0c"></script>
 </head>
 <body data-page="carrental" data-industry="carrental">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -311,7 +311,9 @@
         <div class="composer-bar">
           <label class="sr-only" for="industry">Business type</label>
           <select id="industry" class="industry"><option value="">Any business</option><option value="hotel">Hotel</option><option value="dental">Dental clinic</option><option value="restaurant">Restaurant</option><option value="legal">Law firm</option><option value="realestate">Real estate</option><option value="carrental" selected>Car rental</option><option value="fitness">Gym or physio</option><option value="resort">Resort</option><option value="tours">Tours and travel</option><option value="other">Other</option></select>
-          <button type="submit" class="send" id="sendBtn" aria-label="Run the check"><span>Check free</span><svg class="i " aria-hidden="true"><use href="#i-arrow-up"/></svg></button>
+          <label class="sr-only" for="city">City</label>
+          <input id="city" class="city" name="city" type="text" autocomplete="address-level2" maxlength="60" placeholder="City, state">
+          <button type="submit" class="send" id="sendBtn" aria-label="Run the check"><span>Run free check</span><svg class="i " aria-hidden="true"><use href="#i-arrow-up"/></svg></button>
         </div>
       </form>
       <div class="chips" id="starterChips">
@@ -319,7 +321,7 @@
         <button type="button" class="chip" data-ask="diff">Free check vs. full audit</button>
         <button type="button" class="chip" data-example="reputationguard.pro">Try it on our website</button>
       </div>
-      <p class="privacy"><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg>We read only public pages: your homepage, robots.txt and sitemap. Nothing is installed on your site.</p>
+      <p class="privacy"><svg class="i " aria-hidden="true"><use href="#i-lock"/></svg>We read only public pages: your homepage, robots.txt, sitemap and llms.txt. Nothing is installed on your site.</p>
     </div>
     <aside class="hero-aside"><figure class="answer" aria-label="AI assistant · answer">
       <div class="answer-top"><span class="mono">AI assistant · answer</span><i aria-hidden="true"><span></span></i></div>
@@ -357,9 +359,9 @@
 </div></section>
 <section class="section" id="sample"><div class="wrap gspread teaser">
   <div class="ts-head"><div class="section-head"><p class="eyebrow"><span class="n">04</span>What $249 gets you</p><h2>See the report before you pay for it</h2><p class="section-lead">The deep audit asks 20 real buyer questions in 5 AI assistants, shows who gets named instead of you and where AI gets its facts, then we fix the 3 most critical issues. Here’s a full sample.</p></div></div>
-  <div class="end-actions left ts-ctas"><a class="btn btn-primary btn-lg" href="/sample-audit.html">See the full sample<svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  <div class="end-actions left ts-ctas"><a class="btn btn-primary btn-lg" href="/sample-audit.html">See the sample report<svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg></a>
       <button class="btn btn-ghost btn-lg" data-plan="Deep audit + 3 critical fixes" data-price="$249" data-once="1" data-link="https://buy.stripe.com/cNi6oGdyf5vhcgx39Ibo402">Get my deep audit · $249</button></div>
-  <a class="mini-report" href="/sample-audit.html" aria-label="See the full sample">
+  <a class="mini-report" href="/sample-audit.html" aria-label="See the sample report">
     <span class="mr-top mono"><b class="rd-chip">Sample deep audit</b><span>Bayside Dental Studio</span></span>
     <span class="mr-scores"><span><small class="mono">Today</small><b>52</b></span><span class="mr-arrow">→</span><span><small class="mono">Projected</small><b class="mr-proj">88</b></span></span>
     <ul class="mr-rows"><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg><span>300 AI answers reviewed across ChatGPT, Gemini, Claude, Perplexity and Grok</span></li><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg><span>Competitors named instead of you, with share of voice</span></li><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg><span>Wrong facts AI repeats, and where they come from</span></li><li><svg class="i " aria-hidden="true"><use href="#i-check"/></svg><span>3 critical fixes done for you</span></li></ul>
@@ -393,9 +395,9 @@
     </article></div>
   <div class="plan-dots" aria-hidden="true"><span></span><span class="on"></span><span></span></div>
   <div class="starter" data-label="Start smaller">
-    <div class="starter-copy"><h3>Not ready for a plan? Start with the deep audit.</h3><p>20 buyer questions in 5 AI assistants, your competitors and sources, a 9-layer score and a plan. Then we fix the 3 most critical issues. One payment, no subscription. Not sure which plan fits? The audit tells you.</p><p class="credit"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>Move to a monthly plan within 30 days and we credit the $249 to your first month.</p><p class="sample-link"><a href="/sample-audit.html">See a full sample report<svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg></a></p></div>
+    <div class="starter-copy"><h3>Not ready for a plan? Start with the deep audit.</h3><p>20 buyer questions in 5 AI assistants, your competitors and sources, a 9-layer score and a plan. Then we fix the 3 most critical issues. One payment, no subscription. Not sure which plan fits? The audit tells you.</p><p class="credit"><svg class="i " aria-hidden="true"><use href="#i-check"/></svg>Move to a monthly plan within 30 days and we credit the $249 to your first month.</p><p class="sample-link"><a href="/sample-audit.html">See the sample report<svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg></a></p></div>
     <div class="starter-cta"><div class="price">$249<span>one-time</span><small class="starter-when mono">Report within 1 business day.</small></div>
-      <button class="btn btn-primary" data-plan="Deep audit + 3 critical fixes" data-price="$249" data-once="1" data-link="https://buy.stripe.com/cNi6oGdyf5vhcgx39Ibo402">Get the $249 audit<svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+      <button class="btn btn-primary" data-plan="Deep audit + 3 critical fixes" data-price="$249" data-once="1" data-link="https://buy.stripe.com/cNi6oGdyf5vhcgx39Ibo402">Get my deep audit · $249<svg class="i " aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
   </div>
   <div class="after"><h3>What happens after you pay</h3><ol><li><span class="after-ico"><svg class="i " aria-hidden="true"><use href="#i-card"/></svg></span><div><b>Secure checkout</b><p>Payment goes through Stripe. We never see your card.</p></div></li><li><span class="after-ico"><svg class="i " aria-hidden="true"><use href="#i-form"/></svg></span><div><b>2-minute onboarding form</b><p>Your website, Google Business Profile and, if you have one, your developer’s contact.</p></div></li><li><span class="after-ico"><svg class="i " aria-hidden="true"><use href="#i-calendar"/></svg></span><div><b>We start within 24 hours</b><p>We reach out, confirm priorities and begin your baseline audit.</p></div></li><li><span class="after-ico"><svg class="i " aria-hidden="true"><use href="#i-report"/></svg></span><div><b>Your first report</b><p>Your score and screenshots of what AI says, weekly or monthly depending on your plan.</p></div></li></ol></div>
   <p class="pricing-links"><a href="/what-is-a-boost.html">What is a boost?</a><a href="/enterprise.html">Multi-location brand or agency? See enterprise pricing</a></p>
@@ -418,7 +420,7 @@
   <div>
     <div class="objs"><details class="obj"><summary>Isn’t this just SEO with a new name?</summary><p>Partly, and that’s good news: Google says optimizing for its AI answers builds on regular SEO. But assistants such as ChatGPT also lean on reviews, business listings and mentions on other sites, which classic SEO often ignores. We work on both. <a href="https://developers.google.com/search/blog/2026/05/a-new-resource-for-optimizing" target="_blank" rel="noopener">Google’s guidance<svg class="i " aria-hidden="true"><use href="#i-external"/></svg></a></p></details><details class="obj"><summary>Can you guarantee ChatGPT will recommend me?</summary><p>No one honestly can: AI answers change and nobody controls them. What we guarantee is measurable: your AI visibility score improves within your plan’s guarantee window, or we add extra boosts at no extra charge until it does.</p></details><details class="obj"><summary>Why pay you instead of a $29 monitoring tool?</summary><p>Tools show you the problem. Someone still has to fix schema, listings, review responses and content every month. That’s the work you pay us for, and every boost is listed in your report.</p></details><details class="obj"><summary>Do I have to give you access to my website?</summary><p>No passwords needed to start. Some fixes live on your website: we send exact instructions to you or your developer, or make them ourselves with your permission. Nothing changes on your site without your sign-off.</p></details><details class="obj"><summary>What if I want to stop?</summary><p>Plans are month-to-month. Cancel anytime in your Stripe portal and the service runs until the end of the month you paid for. No minimum term and no cancellation call.</p></details><details class="obj"><summary>Is it worth it for a small business?</summary><p>Do the math with your own numbers. Enter what one new customer is worth to you:<span class="calc"><label for="calcValue">Value of one new customer ($)</label><input id="calcValue" type="number" inputmode="decimal" min="1" step="1" placeholder="400">
           <output id="calcOut" data-t399="{n} extra customer(s) a month cover the $399 plan." data-t899="For the $899 plan: {n}."></output><small>Simple break-even math, not a promise of results.</small></span></p></details><details class="obj"><summary>How much of my time will this take?</summary><p>Very little. A 2-minute onboarding form, a yes or no on any change to your website, and a short report to read. We handle listings, schema, review replies and content.</p></details><details class="obj"><summary>Is this just software?</summary><p>No. Specialists do every boost, and each one is listed in your report.</p></details></div>
-    <div class="faq"><details><summary>We get complaints about deposits. Can you help?</summary><p>We reply professionally to genuine complaints, make your deposit and insurance rules crystal clear on your site, and flag reviews that break platform rules. Clear policies are what AI quotes when travelers ask about deposits.</p></details><details><summary>We have several locations. Does each need work?</summary><p>Yes. Each location needs consistent listings and details. For many locations, see our enterprise pricing.</p></details><details><summary>Do aggregator sites matter?</summary><p>AI reads aggregators and travel sites too. We keep your details consistent there and make your own site the clearest source.</p></details><details><summary>What does the free check measure?</summary><p>It opens your homepage the way an AI crawler does, without running JavaScript, and reads your robots.txt and sitemap. It scores 11 signals: AI crawler access, text AI can read, business schema, contacts, titles, FAQ content, freshness, headings, HTTPS, speed and technical tags.</p></details><details><summary>How quickly will I see results?</summary><p>Crawlers usually pick up technical fixes within days to weeks. Being recommended also depends on reviews, listings and mentions elsewhere, so it takes longer. Our working estimates for a strong AI visibility score: 1.5–2 months on AI Dominate, 3–4 months on AI Authority and 8–12 months on AI Visibility. Nobody controls AI answers, so we never promise a #1 spot.</p></details></div>
+    <details class="faq-more"><summary class="btn btn-ghost">More questions</summary><div class="faq"><details><summary>We get complaints about deposits. Can you help?</summary><p>We reply professionally to genuine complaints, make your deposit and insurance rules crystal clear on your site, and flag reviews that break platform rules. Clear policies are what AI quotes when travelers ask about deposits.</p></details><details><summary>We have several locations. Does each need work?</summary><p>Yes. Each location needs consistent listings and details. For many locations, see our enterprise pricing.</p></details><details><summary>Do aggregator sites matter?</summary><p>AI reads aggregators and travel sites too. We keep your details consistent there and make your own site the clearest source.</p></details><details><summary>What does the free check measure?</summary><p>It opens your homepage the way an AI crawler does, without running JavaScript, and reads your robots.txt, sitemap and llms.txt. It scores 11 signals: AI crawler access, text AI can read, business schema, contacts, titles, FAQ content, freshness, headings, HTTPS, speed and technical tags.</p></details><details><summary>How quickly will I see results?</summary><p>Crawlers usually pick up technical fixes within days to weeks. Being recommended also depends on reviews, listings and mentions elsewhere, so it takes longer. Our working estimates for a strong AI visibility score: 1.5–2 months on AI Dominate, 3–4 months on AI Authority and 8–12 months on AI Visibility. Nobody controls AI answers, so we never promise a #1 spot.</p></details></div></details>
   </div>
 </div></section>
 <section class="section" id="industries"><div class="wrap">
