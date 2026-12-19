@@ -217,7 +217,7 @@
 
   var lang = document.documentElement.lang || 'en';
   var dict = window.RG_I18N || {};
-  var LANG_PREFIX = { 'es-419': 'es', 'es-ES': 'es-es', 'pt-BR': 'pt', 'ar': 'ar' };
+  var LANG_PREFIX = { 'es-419': 'es', 'es-ES': 'es-es', 'pt-BR': 'pt', 'ar': 'ar', 'de': 'de', 'fr': 'fr', 'it': 'it' };
   (function () {
     try {
       var page = document.body && document.body.dataset.page;
@@ -1167,7 +1167,7 @@
   // US dollars written the way each market reads them ("$" alone means pesos in Mexico and Argentina).
   function money(n) {
     var v = Math.round(n);
-    var fmt = { 'es-419': ['US$', '', 'en-US'], 'es-ES': ['', ' US$', 'de-DE'], 'pt-BR': ['US$ ', '', 'pt-BR'] }[lang] || ['$', '', 'en-US'];
+    var fmt = { 'es-419': ['US$', '', 'en-US'], 'es-ES': ['', ' US$', 'de-DE'], 'pt-BR': ['US$ ', '', 'pt-BR'], 'de': ['', ' US$', 'de-DE'], 'fr': ['', ' $ US', 'fr-FR'], 'it': ['', ' USD', 'it-IT'] }[lang] || ['$', '', 'en-US'];
     return fmt[0] + v.toLocaleString(fmt[2]) + fmt[1];
   }
 

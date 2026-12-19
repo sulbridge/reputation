@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AEO (Answer Engine Optimization) : définition et guide</title>
+  <meta name="description" content="L’AEO en clair : ce que signifie l’optimisation pour les moteurs de réponse, comment les assistants IA choisissent leurs réponses, et que faire en local.">
+  <link rel="canonical" href="https://reputationguard.pro/fr/blog/aeo-answer-engine-optimization-definition.html">
+  <link rel="alternate" hreflang="en" href="https://reputationguard.pro/blog/what-is-aeo.html">
+  <link rel="alternate" hreflang="es-419" href="https://reputationguard.pro/es/blog/que-es-aeo.html">
+  <link rel="alternate" hreflang="es" href="https://reputationguard.pro/es/blog/que-es-aeo.html">
+  <link rel="alternate" hreflang="es-ES" href="https://reputationguard.pro/es-es/blog/que-es-aeo.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://reputationguard.pro/pt/blog/o-que-e-aeo.html">
+  <link rel="alternate" hreflang="pt" href="https://reputationguard.pro/pt/blog/o-que-e-aeo.html">
+  <link rel="alternate" hreflang="ar" href="https://reputationguard.pro/ar/blog/what-is-aeo.html">
+  <link rel="alternate" hreflang="de" href="https://reputationguard.pro/de/blog/was-ist-aeo.html">
+  <link rel="alternate" hreflang="fr" href="https://reputationguard.pro/fr/blog/aeo-answer-engine-optimization-definition.html">
+  <link rel="alternate" hreflang="it" href="https://reputationguard.pro/it/blog/cos-e-aeo-answer-engine-optimization.html">
+  <link rel="alternate" hreflang="x-default" href="https://reputationguard.pro/blog/what-is-aeo.html">
+  <meta name="theme-color" content="#0e0f11">
+  <meta name="format-detection" content="telephone=no">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ReputationGuardPro">
+  <meta property="og:url" content="https://reputationguard.pro/fr/blog/aeo-answer-engine-optimization-definition.html">
+  <meta property="og:title" content="AEO (Answer Engine Optimization) : définition et guide">
+  <meta property="og:description" content="L’AEO en clair : ce que signifie l’optimisation pour les moteurs de réponse, comment les assistants IA choisissent leurs réponses, et que faire en local.">
+  <meta property="og:image" content="https://reputationguard.pro/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AEO (Answer Engine Optimization) : définition et guide">
+  <meta name="twitter:description" content="L’AEO en clair : ce que signifie l’optimisation pour les moteurs de réponse, comment les assistants IA choisissent leurs réponses, et que faire en local.">
+  <meta name="twitter:image" content="https://reputationguard.pro/og-image.jpg">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/instrumentserif-6c8e8a291b.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-54e77318d2.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts.css?v=d5ac50c88d">
+  <link rel="stylesheet" href="/assets/site.css?v=d5ac50c88d">
+  <link rel="alternate" type="text/plain" href="/llms-full.txt" title="AI-readable company facts">
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "LocalBusiness",
+ "@id": "https://reputationguard.pro/#organization",
+ "name": "ReputationGuard.PRO",
+ "legalName": "Brightline Ventures LLC",
+ "taxID": "61-2315993",
+ "url": "https://reputationguard.pro",
+ "logo": "https://reputationguard.pro/logo.jpg",
+ "image": "https://reputationguard.pro/AI_Visibility_Audit_from_ReputationguardPRO.webp",
+ "description": "AI visibility audits and done-for-you fixes that help local businesses get recommended by ChatGPT, Gemini and Google AI.",
+ "disambiguatingDescription": "ReputationGuard.PRO (operated by Brightline Ventures LLC) is an independently owned and operated company. It is not affiliated with reputationguard.com, reputation-guards.com (a separate company based in Chicago, Illinois), reviewguard.us, Reputation Defender, or Gen Digital. Any information about those entities should not be attributed to ReputationGuard.PRO or Brightline Ventures LLC.",
+ "priceRange": "$$",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "1209 Mountain Road PL NE, STE N",
+  "addressLocality": "Albuquerque",
+  "addressRegion": "NM",
+  "postalCode": "87110",
+  "addressCountry": "US"
+ },
+ "geo": {
+  "@type": "GeoCoordinates",
+  "latitude": "35.1107",
+  "longitude": "-106.5707"
+ },
+ "telephone": "+15055523317",
+ "email": "onboard@reputationguard.pro",
+ "openingHours": "Mo-Fr 09:00-18:00",
+ "areaServed": "Worldwide",
+ "sameAs": [
+  "https://www.f6s.com/reputationguard.pro"
+ ]
+}</script>
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Accueil",
+   "item": "https://reputationguard.pro/fr/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Articles",
+   "item": "https://reputationguard.pro/fr/blog/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Qu’est-ce que l’AEO (Answer Engine Optimization) ? Le guide en langage clair",
+   "item": "https://reputationguard.pro/fr/blog/aeo-answer-engine-optimization-definition.html"
+  }
+ ]
+}</script>
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Qu’est-ce que l’AEO (Answer Engine Optimization) ? Le guide en langage clair",
+ "description": "L’AEO en clair : ce que signifie l’optimisation pour les moteurs de réponse, comment les assistants IA choisissent leurs réponses, et que faire en local.",
+ "datePublished": "2026-12-19",
+ "dateModified": "2026-12-19",
+ "inLanguage": "fr",
+ "author": {
+  "@id": "https://reputationguard.pro/#organization"
+ },
+ "publisher": {
+  "@id": "https://reputationguard.pro/#organization"
+ },
+ "mainEntityOfPage": "https://reputationguard.pro/fr/blog/aeo-answer-engine-optimization-definition.html",
+ "image": "https://reputationguard.pro/og-image.jpg",
+ "keywords": "AEO c’est quoi, answer engine optimization, définition AEO, AEO ou SEO, optimisation pour les moteurs de réponse, AEO pour entreprise locale, comment optimiser pour les réponses de l’IA, référencement dans l’IA",
+ "articleSection": "Basics",
+ "wordCount": 1595
+}</script>
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Que signifie AEO ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "AEO signifie answer engine optimization, soit l’optimisation pour les moteurs de réponse : améliorer les chances que les assistants IA et les fonctions de recherche IA nomment ou citent votre entreprise lorsqu’ils répondent directement à une question."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "L’AEO est-il différent du SEO ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Il repose sur les mêmes bases. Google indique qu’optimiser pour la recherche par IA générative reste du SEO, mais l’AEO mesure le succès en mentions et en citations dans les réponses plutôt qu’en positions de liens, et il couvre des assistants comme ChatGPT et Perplexity, qui exploitent leurs propres robots."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "L’AEO est-il la même chose que le GEO ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Dans l’usage courant, les deux termes se recoupent largement et il n’existe pas de définition consensuelle. Google évite les deux appellations et parle de SEO, tandis que Microsoft et Bing publient leurs conseils sous le nom de GEO."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Ai-je besoin d’un fichier llms.txt pour l’AEO ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Pas pour Google. Le guide 2026 de Google indique qu’il n’est pas nécessaire de créer de nouveaux fichiers lisibles par machine ou fichiers texte pour l’IA pour apparaître dans la recherche Google. Les autres plateformes publient leurs propres consignes."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Combien de temps l’AEO met-il à fonctionner ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Personne ne peut promettre de délai, car aucune entreprise ni agence ne contrôle les réponses de l’IA. OpenAI indique que les modifications du robots.txt parviennent à ses systèmes en environ 24 heures, mais les fiches, les avis et les mentions indépendantes demandent plus de temps à construire."
+   }
+  }
+ ]
+}</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18250144884"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-18250144884');gtag('config','G-31HRXQ97B1');</script>
+  <script defer src="/assets/i18n/fr.js?v=7315474982"></script>
+  <script defer src="/assets/site.js?v=d5ac50c88d"></script>
+</head>
+<body data-page="article">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-shield" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3Zm-1.2 13.6-3.5-3.5 1.4-1.4 2.1 2.1 4.9-4.9 1.4 1.4-6.3 6.3Z"/></symbol>
+<symbol id="i-arrow-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M5 12l7-7 7 7"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M12 7v6M12 17v.5"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M9 9h10v11H9zM5 15V4h11"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-9-9h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><path fill="currentColor" d="M7 10V7a5 5 0 0 1 10 0v3h1c.6 0 1 .4 1 1v9c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-9c0-.6.4-1 1-1h1Zm2 0h6V7a3 3 0 0 0-6 0v3Z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 8h16M4 16h16"/></symbol>
+<symbol id="i-chevron" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2c.4 3.9 2.1 6.6 5 8.1L22 12l-5 1.9c-2.9 1.5-4.6 4.2-5 8.1-.4-3.9-2.1-6.6-5-8.1L2 12l5-1.9C9.9 8.6 11.6 5.9 12 2Z"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/></symbol>
+<symbol id="i-card" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6h18v12H3zM3 10h18M7 15h4"/></symbol>
+<symbol id="i-form" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6 3h9l4 4v14H6zM9 12h7M9 16h7M9 8h3"/></symbol>
+<symbol id="i-report" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+</svg>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site-header" id="top">
+  <div class="wrap header-row">
+    <a href="/fr/" class="brand" aria-label="Accueil ReputationGuardPro"><span>ReputationGuard</span><b>PRO</b></a>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="/fr/#how">Comment ça marche</a>
+      <div class="nav-drop"><button type="button" class="nav-drop-btn" aria-expanded="false">Secteurs<svg class="i i-chevron chev" aria-hidden="true"><use href="#i-chevron"/></svg></button><div class="nav-drop-menu"><a href="/fr/hotel-reputation-management.html">Hôtels</a><a href="/fr/dental-reputation-management.html">Cabinets dentaires</a><a href="/fr/restaurant-reputation-management.html">Restaurants</a><a href="/fr/legal-reputation-management.html">Cabinets d’avocats</a><a href="/fr/real-estate-reputation-management.html">Immobilier</a><a href="/fr/car-rental-reputation-management.html">Loueurs de voitures</a><a href="/fr/fitness-reputation-management.html">Sport et kinésithérapie</a><a href="/fr/resort-reputation-management.html">Resorts</a><a href="/fr/tour-reputation-management.html">Visites et voyages</a></div></div>
+      <a href="/fr/#pricing">Tarifs</a>
+      <a href="/fr/sample-audit.html">Rapport exemple</a>
+      <a href="/fr/blog/">Articles</a>
+      <a href="/fr/#faq">FAQ</a>
+      <a href="/fr/about.html">À propos</a>
+      <div class="nav-mobile-cta"><a href="/fr/#check" class="btn btn-primary btn-lg" data-focus-check><svg class="i i-spark " aria-hidden="true"><use href="#i-spark"/></svg>Test gratuit</a><a href="tel:+15055523317" class="btn btn-ghost btn-lg" data-track="phone_menu"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg>(505) 552-3317</a></div>
+    </nav>
+    <a href="tel:+15055523317" class="header-phone" data-track="phone_header"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg><span>(505) 552-3317</span></a>
+    <a href="/fr/#check" class="btn btn-primary btn-sm header-cta" data-focus-check>Test gratuit</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="i i-menu ic-open" aria-hidden="true"><use href="#i-menu"/></svg><svg class="i i-x ic-close" aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero article-hero"><div class="wrap">
+  <nav class="crumbs" aria-label="Fil d’Ariane"><a href="/fr/">Accueil</a><span>/</span><a href="/fr/blog/">Articles</a><span>/</span><span aria-current="page">Basics</span></nav>
+  <p class="hero-kicker mono"><span class="dot"></span>Basics · 6 min read · December 19, 2026</p>
+  <h1>Qu’est-ce que l’AEO (Answer Engine Optimization) ? Le guide en langage clair</h1><p class="lead">L’AEO consiste à être nommé dans la réponse, pas seulement classé dans une liste. Voici ce que cela veut dire et ce qu’il faut à une entreprise locale.</p>
+</div></section>
+<section class="section t-paper article-sec"><div class="wrap article-grid">
+  <article class="article">
+    <div class="takeaways"><p class="mono">À retenir</p><ul><li>L’AEO consiste à faire de votre entreprise la source que les assistants IA nomment ou citent quand ils répondent à une question.</li><li>Il n’existe pas de définition consensuelle : Google appelle tout cela du SEO, tandis que Microsoft et Bing parlent de GEO.</li><li>Pew a constaté que les utilisateurs cliquaient sur un résultat classique dans 8 % des visites avec un résumé IA, contre 15 % sans.</li><li>Google indique qu’aucun fichier spécial, découpage ou schema n’est nécessaire pour ses fonctions IA ; les autres assistants exploitent leurs propres robots.</li><li>Mesurez l’AEO sur des essais répétés et plusieurs assistants, car les réponses de l’IA varient.</li></ul></div>
+    <div class="prose"><p>L’AEO, ou answer engine optimization (optimisation pour les moteurs de réponse), consiste à faire de votre entreprise la source qu’un assistant IA ou un moteur de recherche utilise quand il répond directement à une question. Au lieu de seulement classer un lien en première page, l’objectif est d’être nommé, cité ou référencé dans la réponse que donnent ChatGPT, Google AI Overviews, Perplexity ou Copilot. Pour la plupart des entreprises, l’AEO repose sur les bases habituelles du SEO, avec une attention plus nette aux réponses claires et aux preuves fiables venant de tiers.</p>
+
+<h2 id="que-signifie-l-aeo-en-langage-clair">Que signifie l’AEO, en langage clair ?</h2>
+
+<p>Un moteur de recherche affiche une liste de liens et vous laisse choisir. Un moteur de réponse lit ces pages à votre place et répond par un résumé. Dans les tests de BrightLocal de 2026 sur des recherches locales, ChatGPT citait en moyenne 4,1 entreprises par réponse, le mode IA de Google 3,5 et les AI Overviews 2,5. L’AEO consiste à être l’un de ces noms et l’une de ces sources.</p>
+
+<p>Le vocabulaire n’est pas encore stabilisé. <a href="https://en.wikipedia.org/wiki/Generative_engine_optimization" target="_blank" rel="noopener">L’article de Wikipédia sur l’optimisation pour les moteurs génératifs</a> note que l’usage varie selon les praticiens, les éditeurs et les publications, « sans définition consensuelle », et cite l’AEO, le GEO et le LLMO comme des termes qui se recoupent. L’équipe publicitaire de Microsoft décrit le GEO comme « la façon de remporter la recommandation dans la découverte par l’IA » dans son <a href="https://about.ads.microsoft.com/en/blog/post/january-2026/from-discovery-to-influence-a-guide-to-geo" target="_blank" rel="noopener">guide de janvier 2026</a>. Google évite complètement ces nouvelles appellations : son <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">guide de mai 2026</a> indique qu’optimiser pour la recherche par IA générative, c’est « optimiser pour l’expérience de recherche, et donc toujours du SEO ».</p>
+
+<p>Pour un chef d’entreprise, l’étiquette compte moins que le résultat : quand un client pose à un assistant une question sur votre catégorie et votre ville, votre entreprise ressort-elle, et ce qui est dit sur elle est-il exact ? Pour la comparaison complète des termes, lisez <a href="/fr/blog/geo-seo-aeo-difference-entreprise-locale.html">GEO, SEO et AEO : les différences</a>.</p>
+
+<h2 id="pourquoi-l-aeo-compte-t-il-maintenant">Pourquoi l’AEO compte-t-il maintenant ?</h2>
+
+<p>Pour une part croissante des recherches, les réponses remplacent les clics. Le Pew Research Center a suivi la navigation de 900 adultes américains en mars 2025 et a publié les résultats en <a href="https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/" target="_blank" rel="noopener">juillet 2025</a> :</p>
+<ul>
+<li>18 % des recherches Google de l’échantillon ont produit un résumé IA.</li>
+<li>Quand un résumé apparaissait, les utilisateurs cliquaient sur un résultat classique dans 8 % des visites, contre 15 % sans résumé.</li>
+<li>Les utilisateurs cliquaient sur un lien à l’intérieur du résumé IA dans seulement 1 % des visites.</li>
+<li>Les utilisateurs mettaient fin à leur session de navigation sur 26 % des pages avec résumé, contre 16 % sans.</li>
+</ul>
+
+<p>Les clients locaux ont eux aussi changé. Dans la <a href="https://www.brightlocal.com/research/local-consumer-review-survey/" target="_blank" rel="noopener">Local Consumer Review Survey 2026</a> de BrightLocal, 45 % des consommateurs américains ont dit avoir utilisé ChatGPT ou d’autres outils d’IA générative pour obtenir des recommandations d’entreprises locales, contre 6 % un an plus tôt.</p>
+
+<p>Si la réponse est la destination, être dans la réponse est la nouvelle façon d’être en première page.</p>
+
+<h2 id="comment-les-moteurs-de-r-ponse-choisissent-ils-ce-qu-ils-dis">Comment les moteurs de réponse choisissent-ils ce qu’ils disent ?</h2>
+
+<p>La plupart des réponses de la recherche IA sont assemblées à partir de résultats web en direct, pas inventées de mémoire. Les détails diffèrent selon la plateforme :</p>
+<ul>
+<li><strong>Google.</strong> Google indique que ses fonctions d’IA sont « ancrées dans nos systèmes de classement et de qualité de la Recherche », et décrit le « query fan-out » : le modèle lance un ensemble de recherches liées en même temps pour recueillir plus d’informations avant de rédiger une réponse. Pour apparaître, une page doit être indexée et éligible à l’affichage avec un extrait (<a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener">AI features and your website</a>).</li>
+<li><strong>ChatGPT.</strong> OpenAI indique que ChatGPT peut reformuler une demande en requêtes de recherche ciblées, utilise parfois des fournisseurs de recherche partenaires et classe les résultats selon plusieurs facteurs. « La place n’est pas garantie » (<a href="https://help.openai.com/en/articles/9237897-chatgpt-search" target="_blank" rel="noopener">centre d’aide d’OpenAI</a>).</li>
+<li><strong>Microsoft Bing et Copilot.</strong> Bing appelle cette étape le grounding, « le système qui relie l’IA à des informations actuelles et faisant autorité » (<a href="https://blogs.bing.com/search/February-2026/Elevating-the-Role-of-Grounding-on-the-AI-Web" target="_blank" rel="noopener">blog Bing Search, février 2026</a>).</li>
+</ul>
+
+<p>Ce qu’il faut en retenir : un assistant ne peut citer que ce que ses systèmes peuvent explorer, récupérer et juger fiable. L’AEO agit sur ces trois points.</p>
+
+<h2 id="en-quoi-l-aeo-diff-re-t-il-du-seo">En quoi l’AEO diffère-t-il du SEO ?</h2>
+
+<table>
+<thead>
+<tr><th></th><th>SEO traditionnel</th><th>AEO</th></tr>
+</thead>
+<tbody>
+<tr><td>Objectif</td><td>Classer une page dans une liste de résultats</td><td>Être nommé ou cité dans une réponse directe</td></tr>
+<tr><td>Où cela apparaît</td><td>Liens bleus, pack local</td><td>AI Overviews, mode IA, ChatGPT, Perplexity, Copilot</td></tr>
+<tr><td>Mesure du succès</td><td>Position et clics</td><td>Mentions, citations, exactitude de ce qui est dit</td></tr>
+<tr><td>Principaux leviers</td><td>Pages pertinentes, liens, santé technique</td><td>Les mêmes, plus des réponses claires, des fiches, des avis et des mentions indépendantes</td></tr>
+<tr><td>Régularité</td><td>Google Maps : 99 % de concordance entre essais répétés</td><td>ChatGPT : 23 % de recouvrement moyen entre recherches répétées</td></tr>
+</tbody>
+</table>
+
+<p>Pour cette dernière ligne : la <a href="https://www.brightlocal.com/research/local-ai-visibility-study/" target="_blank" rel="noopener">Local AI Visibility Study</a> de BrightLocal (novembre 2026) est la source de ces chiffres, établis sur environ 200 000 recherches pour 1 342 établissements. Les réponses changent aussi selon la position de la personne qui cherche : mesurer l’AEO, c’est donc mesurer sur de nombreux essais.</p>
+
+<h2 id="quoi-ressemble-l-aeo-pour-une-entreprise-locale">À quoi ressemble l’AEO pour une entreprise locale ?</h2>
+
+<p>Pour un cabinet dentaire, un hôtel ou un cabinet d’avocats, l’AEO se résume à une courte liste de tâches concrètes.</p>
+<ol>
+<li><strong>Laisser entrer les assistants.</strong> Autorisez les robots de recherche dans le robots.txt : OAI-SearchBot pour ChatGPT (<a href="https://developers.openai.com/api/docs/bots" target="_blank" rel="noopener">OpenAI</a>), PerplexityBot pour Perplexity (<a href="https://docs.perplexity.ai/guides/bots" target="_blank" rel="noopener">Perplexity</a>) et Claude-SearchBot pour Claude (<a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler" target="_blank" rel="noopener">Anthropic</a>). Dans la Google Search Console, les sites sont inclus par défaut dans les fonctions d’IA générative ; le <a href="https://support.google.com/webmasters/answer/16908024?hl=en" target="_blank" rel="noopener">contrôle de Google</a> se trouve dans les Paramètres si vous devez le vérifier.</li>
+<li><strong>Répondre à de vraies questions sur vos pages.</strong> Services, zone d’intervention, fourchettes de prix, horaires, mutuelles ou moyens de paiement, et comment réserver, écrits en texte brut.</li>
+<li><strong>Ajouter une courte FAQ.</strong> Deux ou trois phrases par réponse, formulées comme le font les clients.</li>
+<li><strong>Garder vos fiches complètes et cohérentes.</strong> Le guide de Google indique qu’un Google Business Profile peut aider à rendre vos services visibles « dans les réponses de l’IA comme dans les autres résultats de la Recherche Google ». Dans l’étude 2026 de BrightLocal, Google Business Profile représentait 28,5 % des citations dans ChatGPT et les interfaces IA de Google.</li>
+<li><strong>Obtenir des avis et de vraies mentions.</strong> Des avis précis et une couverture indépendante donnent à un assistant des preuves au-delà de ce que vous affirmez vous-même. Voir <a href="/fr/blog/chatgpt-utilise-avis-google.html">comment les assistants IA lisent les avis</a>.</li>
+</ol>
+
+<p>Les spécificités du secteur déplacent l’accent. Les réponses concernant un hôtel dépendent beaucoup des fiches et mentions de voyage ; celles d’un cabinet dentaire, des pages de soins et des avis.</p>
+
+<h2 id="quelles-tactiques-d-aeo-sont-des-mythes">Quelles tactiques d’AEO sont des mythes ?</h2>
+
+<p>Le guide 2026 de Google est d’une franchise inhabituelle sur ce dont il n’a pas besoin pour ses propres fonctions d’IA :</p>
+<ul>
+<li>Aucun fichier spécial : « Vous n’avez pas besoin de créer de nouveaux fichiers lisibles par machine, fichiers texte pour l’IA, balisages ou fichiers Markdown pour apparaître dans la Recherche Google. » Cela inclut le llms.txt, que nous traitons dans <a href="/fr/blog/llms-txt-definition-utilite-entreprise.html">Qu’est-ce que le llms.txt</a>.</li>
+<li>Aucun découpage : « Il n’est pas nécessaire de découper votre contenu en minuscules morceaux pour que l’IA le comprenne mieux. »</li>
+<li>Aucun schema spécial : les données structurées « ne sont pas requises pour la recherche par IA générative ». Elles aident toujours pour les résultats enrichis.</li>
+<li>Aucun buzz fabriqué : « chercher des “mentions” non authentiques sur le web n’est pas aussi utile qu’il y paraît ».</li>
+</ul>
+
+<p>Google demande aussi aux propriétaires de sites de consulter ses conseils pour évaluer les avis de tiers en matière de SEO avant d’engager un service « AEO » ou « GEO ». C’est un bon conseil, et il s’applique à nous comme à n’importe qui. Demandez à tout prestataire ce qu’il va mesurer exactement, sur quels assistants, avec combien d’essais, et ce qu’il va modifier. Quiconque promet une place garantie dans les réponses de l’IA promet quelque chose que personne ne contrôle.</p>
+
+<p>Gardez en tête que le guide de Google parle pour Google. ChatGPT, Perplexity et Claude exploitent leurs propres robots et leur propre récupération : un contrôle qui ne porte que sur Google peut donc laisser passer des problèmes ailleurs.</p>
+
+<h2 id="comment-mesurer-les-r-sultats-de-l-aeo">Comment mesurer les résultats de l’AEO ?</h2>
+
+<p>La mesure est encore jeune, mais les plateformes ont commencé à la proposer.</p>
+<ul>
+<li><strong>Les Bing Webmaster Tools</strong> ont lancé un rapport AI Performance en préversion publique en <a href="https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview" target="_blank" rel="noopener">février 2026</a>, qui montre le total des citations dans Copilot et les résumés IA de Bing, les pages citées et les requêtes de grounding utilisées pour récupérer votre contenu.</li>
+<li><strong>La Google Search Console</strong> propose un rapport sur l’IA générative que le guide de Google recommande pour repérer les pages et sujets qui fonctionnent bien.</li>
+<li><strong>Les tests manuels de questions</strong> comblent les manques pour ChatGPT, Perplexity et Claude : posez les mêmes questions de clients plusieurs fois par mois, notez qui est nommé et quelles sources sont citées.</li>
+</ul>
+
+<p>Notre guide pour <a href="/fr/blog/comment-savoir-si-chatgpt-recommande-votre-entreprise.html">vérifier si ChatGPT vous recommande</a> détaille une méthode manuelle gratuite. Pour un exemple structuré sur cinq assistants, consultez le <a href="/fr/sample-audit.html">rapport d’audit exemple</a>.</p>
+
+<h2 id="par-o-commencer">Par où commencer ?</h2>
+
+<p>Commencez par les bases dont dépendent tous les assistants : accès des robots, texte lisible, informations d’entreprise exactes et quelques réponses directes aux questions courantes. Notre <a href="/fr/#check">diagnostic gratuit de votre site</a> lit votre page d’accueil comme le fait un robot d’IA et note ces signaux en environ une minute : vous savez ainsi quelles lacunes combler en premier.</p></div>
+    <div class="article-faq"><h2>Questions fréquentes</h2><div class="objs"><details class="obj"><summary>Que signifie AEO ?</summary><p>AEO signifie answer engine optimization, soit l’optimisation pour les moteurs de réponse : améliorer les chances que les assistants IA et les fonctions de recherche IA nomment ou citent votre entreprise lorsqu’ils répondent directement à une question.</p></details><details class="obj"><summary>L’AEO est-il différent du SEO ?</summary><p>Il repose sur les mêmes bases. Google indique qu’optimiser pour la recherche par IA générative reste du SEO, mais l’AEO mesure le succès en mentions et en citations dans les réponses plutôt qu’en positions de liens, et il couvre des assistants comme ChatGPT et Perplexity, qui exploitent leurs propres robots.</p></details><details class="obj"><summary>L’AEO est-il la même chose que le GEO ?</summary><p>Dans l’usage courant, les deux termes se recoupent largement et il n’existe pas de définition consensuelle. Google évite les deux appellations et parle de SEO, tandis que Microsoft et Bing publient leurs conseils sous le nom de GEO.</p></details><details class="obj"><summary>Ai-je besoin d’un fichier llms.txt pour l’AEO ?</summary><p>Pas pour Google. Le guide 2026 de Google indique qu’il n’est pas nécessaire de créer de nouveaux fichiers lisibles par machine ou fichiers texte pour l’IA pour apparaître dans la recherche Google. Les autres plateformes publient leurs propres consignes.</p></details><details class="obj"><summary>Combien de temps l’AEO met-il à fonctionner ?</summary><p>Personne ne peut promettre de délai, car aucune entreprise ni agence ne contrôle les réponses de l’IA. OpenAI indique que les modifications du robots.txt parviennent à ses systèmes en environ 24 heures, mais les fiches, les avis et les mentions indépendantes demandent plus de temps à construire.</p></details></div></div>
+    <div class="article-sources"><p class="mono">Sources</p><ol><li><a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">Optimizing your website for generative AI features on Google Search (Google Search Central, mai 2026)</a></li><li><a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener">AI features and your website (Google Search Central, consulté en décembre 2026)</a></li><li><a href="https://support.google.com/webmasters/answer/16908024?hl=en" target="_blank" rel="noopener">Search generative AI control (Google Search Console Help, consulté en décembre 2026)</a></li><li><a href="https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/" target="_blank" rel="noopener">Google users are less likely to click on links when an AI summary appears in the results (Pew Research Center, 22 juil. 2025)</a></li><li><a href="https://www.brightlocal.com/research/local-consumer-review-survey/" target="_blank" rel="noopener">Local Consumer Review Survey 2026 (BrightLocal, 21 oct. 2026)</a></li><li><a href="https://www.brightlocal.com/research/local-ai-visibility-study/" target="_blank" rel="noopener">Local AI Visibility Study (BrightLocal, 13 nov. 2026)</a></li><li><a href="https://en.wikipedia.org/wiki/Generative_engine_optimization" target="_blank" rel="noopener">Generative engine optimization (Wikipedia, consulté en décembre 2026)</a></li><li><a href="https://about.ads.microsoft.com/en/blog/post/january-2026/from-discovery-to-influence-a-guide-to-geo" target="_blank" rel="noopener">From discovery to influence: a guide to GEO (Microsoft Advertising, 6 janv. 2026)</a></li><li><a href="https://blogs.bing.com/search/February-2026/Elevating-the-Role-of-Grounding-on-the-AI-Web" target="_blank" rel="noopener">Elevating the Role of Grounding on the AI Web (Bing Search Blog, 12 févr. 2026)</a></li><li><a href="https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview" target="_blank" rel="noopener">Introducing AI Performance in Bing Webmaster Tools Public Preview (Bing Webmaster Blog, 10 févr. 2026)</a></li><li><a href="https://help.openai.com/en/articles/9237897-chatgpt-search" target="_blank" rel="noopener">Searching the web with ChatGPT (OpenAI Help Center, consulté en décembre 2026)</a></li><li><a href="https://developers.openai.com/api/docs/bots" target="_blank" rel="noopener">Overview of OpenAI crawlers (OpenAI developer docs, consulté en décembre 2026)</a></li><li><a href="https://docs.perplexity.ai/guides/bots" target="_blank" rel="noopener">Perplexity crawlers (Perplexity docs, consulté en décembre 2026)</a></li><li><a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler" target="_blank" rel="noopener">Does Anthropic crawl data from the web, and how can site owners block the crawler? (Anthropic, 4 nov. 2026)</a></li></ol></div>
+  </article>
+  <aside class="article-aside">
+    <div class="aside-cta"><p class="mono">Diagnostic gratuit · 20 secondes</p><h3>L’IA peut-elle lire votre site ?</h3><p>Saisissez votre site et voyez ce qui aide ou empêche les assistants IA de vous recommander, ainsi que votre principale correction, gratuitement.</p>
+      <a class="btn btn-primary btn-block" href="/fr/#check" data-focus-check>Lancer le diagnostic gratuit<svg class="i i-arrow " aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="aside-link" href="/fr/sample-audit.html">Voir le rapport exemple</a></div>
+    <nav class="toc" aria-label="Dans cet article"><p class="mono">Dans cet article</p><ol><li><a href="#que-signifie-l-aeo-en-langage-clair">Que signifie l’AEO, en langage clair ?</a></li><li><a href="#pourquoi-l-aeo-compte-t-il-maintenant">Pourquoi l’AEO compte-t-il maintenant ?</a></li><li><a href="#comment-les-moteurs-de-r-ponse-choisissent-ils-ce-qu-ils-dis">Comment les moteurs de réponse choisissent-ils ce qu’ils disent ?</a></li><li><a href="#en-quoi-l-aeo-diff-re-t-il-du-seo">En quoi l’AEO diffère-t-il du SEO ?</a></li><li><a href="#quoi-ressemble-l-aeo-pour-une-entreprise-locale">À quoi ressemble l’AEO pour une entreprise locale ?</a></li><li><a href="#quelles-tactiques-d-aeo-sont-des-mythes">Quelles tactiques d’AEO sont des mythes ?</a></li><li><a href="#comment-mesurer-les-r-sultats-de-l-aeo">Comment mesurer les résultats de l’AEO ?</a></li><li><a href="#par-o-commencer">Par où commencer ?</a></li></ol></nav>
+  </aside>
+</div></section>
+<section class="section t-ink related"><div class="wrap"><div class="section-head"><p class="eyebrow"><span class="n">01</span>Continuer la lecture</p><h2>Plus de guides</h2></div><div class="post-grid"><a class="post-card" href="/fr/blog/etre-recommande-par-chatgpt.html"><span class="mono">Guides · 7 min</span><h3>Comment être recommandé par ChatGPT : le guide 2026 pour votre entreprise</h3><p>Personne ne peut acheter une recommandation de ChatGPT. Voici ce que ChatGPT lit sur les entreprises locales et les étapes qui augmentent vos chances.</p></a><a class="post-card" href="/fr/blog/comment-savoir-si-chatgpt-recommande-votre-entreprise.html"><span class="mono">Guides · 7 min</span><h3>Comment savoir si ChatGPT recommande votre entreprise (méthodes gratuites)</h3><p>Une méthode reproductible et gratuite pour tester ChatGPT et d’autres assistants, noter ce que vous trouvez et le confirmer avec vos propres statistiques.</p></a><a class="post-card" href="/fr/blog/geo-seo-aeo-difference-entreprise-locale.html"><span class="mono">Les bases · 6 min</span><h3>GEO, SEO et AEO : quelles différences pour une entreprise locale ?</h3><p>Trois sigles, un seul objectif : être trouvé. En quoi SEO, AEO et GEO diffèrent, ce qui les recoupe et par quoi une entreprise locale doit commencer.</p></a></div></div></section>
+<section class="section final" id="contact"><div class="wrap">
+  <p class="eyebrow">Lancer le diagnostic gratuit</p>
+  <h2 style="margin-top:22px">Voyez en 20 secondes ce que l’IA <mark>peut lire</mark> sur vous</h2>
+  <p class="section-lead">Le diagnostic est gratuit et dure environ 20 secondes. Vous préférez parler ? Appelez-nous ou laissez votre numéro et nous vous rappellerons.</p>
+  <div class="end-actions">
+    <a href="/fr/#check" class="btn btn-primary btn-lg" data-focus-check>Lancer le diagnostic gratuit<svg class="i i-arrow " aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <a href="tel:+15055523317" class="btn btn-ghost btn-lg" data-track="phone_final"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg>(505) 552-3317</a>
+  </div>
+  <form class="callback" id="callbackForm" novalidate>
+    <p class="callback-title">Demander un rappel</p>
+    <div class="form-row">
+      <input name="name" autocomplete="name" placeholder="Votre nom" aria-label="Votre nom">
+      <input name="phone" type="tel" autocomplete="tel" required placeholder="Numéro de téléphone" aria-label="Numéro de téléphone">
+      <input name="website" autocomplete="url" inputmode="url" placeholder="Site web (facultatif)" aria-label="Site web (facultatif)">
+      <input class="hp" name="hp_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn-primary" type="submit">Rappelez-moi</button>
+    </div>
+    <p class="form-status" role="status"></p>
+    <p class="consent">En envoyant, vous acceptez notre <a href="/privacy-policy.html">Politique de confidentialité</a>. Nous utilisons vos données uniquement pour vous répondre.</p>
+    <p class="svc-lang"><svg class="i i-globe " aria-hidden="true"><use href="#i-globe"/></svg><span>Rapports, audit et support écrit en français. Les appels se font en anglais.</span></p>
+  </form>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a href="/fr/" class="brand"><span>ReputationGuard</span><b>PRO</b></a>
+      <p>Visibilité dans l’IA pour les hôtels, restaurants, cabinets dentaires, cabinets d’avocats, agences immobilières, loueurs de voitures, salles de sport et kinés, resorts et voyagistes.</p>
+      <a class="footer-phone" href="tel:+15055523317" data-track="phone_footer"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg>(505) 552-3317</a>
+      <a class="footer-mail" href="mailto:onboard@reputationguard.pro">onboard@reputationguard.pro</a>
+    </div>
+    <div><h4>Services</h4><ul><li><a href="/fr/review-removal.html">Nettoyage de réputation IA</a></li><li><a href="/fr/appeal-filing.html">Optimisation de la visibilité IA</a></li><li><a href="/fr/reputation-monitoring.html">Suivi de l’image IA</a></li><li><a href="/fr/serm-consulting.html">Conseil en stratégie GEO</a></li>
+      <li><a href="/fr/enterprise.html">Enterprise</a></li>
+</ul></div>
+    <div><h4>Secteurs</h4><ul><li><a href="/fr/hotel-reputation-management.html">Hôtels</a></li><li><a href="/fr/dental-reputation-management.html">Cabinets dentaires</a></li><li><a href="/fr/restaurant-reputation-management.html">Restaurants</a></li><li><a href="/fr/legal-reputation-management.html">Cabinets d’avocats</a></li><li><a href="/fr/real-estate-reputation-management.html">Immobilier</a></li><li><a href="/fr/car-rental-reputation-management.html">Loueurs de voitures</a></li><li><a href="/fr/fitness-reputation-management.html">Sport et kinésithérapie</a></li><li><a href="/fr/resort-reputation-management.html">Resorts</a></li><li><a href="/fr/tour-reputation-management.html">Visites et voyages</a></li></ul></div>
+    <div><h4>Société</h4><ul>
+      <li><a href="/fr/about.html">À propos</a></li>
+      <li><a href="/fr/blog/">Articles</a></li>
+      <li><a href="/fr/sample-audit.html">Audit exemple</a></li>
+      <li><a href="/fr/what-is-a-boost.html">Qu’est-ce qu’une action ?</a></li>
+      <li><a href="/fr/ai-reputation-2026-study.html">Étude 2026 sur la réputation IA</a></li>
+      <li><a href="/privacy-policy.html" hreflang="en">Politique de confidentialité <small class="en-badge">EN</small></a></li>
+      <li><a href="/terms-of-service.html" hreflang="en">Conditions d’utilisation <small class="en-badge">EN</small></a></li>
+      <li><a href="/refund-policy.html" hreflang="en">Politique de remboursement <small class="en-badge">EN</small></a></li>
+      <li><a href="https://billing.stripe.com/p/login/dRmeVcdyf1f14O58u2bo400" target="_blank" rel="noopener">Gérer l’abonnement</a></li><li><a href="/fr/#company">Mentions légales</a></li></ul></div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 ReputationGuard.PRO · Brightline Ventures LLC · EIN 61-2315993 · 1209 Mountain Road PL NE, STE N, Albuquerque, NM 87110, USA</span>
+    <span>Les résultats varient selon l’entreprise.</span><div class="langs"><span>Langue</span><a href="/blog/what-is-aeo.html" hreflang="en" lang="en" data-lang="en">English</a><a href="/es/blog/que-es-aeo.html" hreflang="es-419" lang="es-419" data-lang="es">Español (Latinoamérica)</a><a href="/es-es/blog/que-es-aeo.html" hreflang="es-ES" lang="es-ES" data-lang="es-es">Español (España)</a><a href="/pt/blog/o-que-e-aeo.html" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português (Brasil)</a><a href="/ar/blog/what-is-aeo.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a><a href="/de/blog/was-ist-aeo.html" hreflang="de" lang="de" data-lang="de">Deutsch</a><a href="/fr/blog/aeo-answer-engine-optimization-definition.html" hreflang="fr" lang="fr" data-lang="fr" aria-current="true">Français</a><a href="/it/blog/cos-e-aeo-answer-engine-optimization.html" hreflang="it" lang="it" data-lang="it">Italiano</a></div>
+  </div>
+</footer>
+<a href="tel:+15055523317" class="call-float" aria-label="Appelez-nous" data-phone="(505) 552-3317" data-track="phone_float"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg></a>
+<div class="mobile-bar" id="mobileBar">
+  <a href="/fr/#check" class="btn btn-primary" data-focus-check><svg class="i i-spark " aria-hidden="true"><use href="#i-spark"/></svg>Test gratuit</a>
+  <a href="tel:+15055523317" class="btn btn-ghost" data-track="phone_mobilebar"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg>Appeler</a>
+</div>
+<div class="modal" id="checkoutModal" hidden>
+  <div class="modal-box sheet" role="dialog" aria-modal="true" aria-labelledby="ckPlan">
+    <span class="sheet-grip" aria-hidden="true"></span>
+    <button class="modal-x" data-close aria-label="Fermer"><svg class="i i-x " aria-hidden="true"><use href="#i-x"/></svg></button>
+    <p class="eyebrow">Vous avez choisi</p>
+    <h3 id="ckPlan">Plan</h3>
+    <div class="price" id="ckPrice"></div>
+    <p class="ck-for" id="ckFor" hidden></p>
+    <ul class="ck-list"><li class="ck-lang"><svg class="i i-globe " aria-hidden="true"><use href="#i-globe"/></svg><span>Rapports, audit et support écrit en français. Les appels se font en anglais.</span></li>
+      <li><svg class="i i-lock " aria-hidden="true"><use href="#i-lock"/></svg><span>Paiement sécurisé par Stripe. Nous ne voyons jamais votre carte.</span></li>
+      <li id="ckRecurring"><svg class="i i-check " aria-hidden="true"><use href="#i-check"/></svg><span>Sans engagement, au mois. Résiliez à tout moment depuis votre portail Stripe.</span></li>
+      <li id="ckGuarantee"><svg class="i i-shield " aria-hidden="true"><use href="#i-shield"/></svg><span>Couvert par notre garantie d’amélioration du score.</span></li>
+      <li id="ckCredit" hidden><svg class="i i-check " aria-hidden="true"><use href="#i-check"/></svg><span>Passez à une offre mensuelle sous 30 jours et nous déduisons les 249 $ US.</span></li>
+      <li id="ckRefund" hidden><svg class="i i-shield " aria-hidden="true"><use href="#i-shield"/></svg><span>Remboursement intégral si nous ne pouvons pas livrer l’audit et les 3 corrections.</span></li>
+      <li id="ckWhen" hidden><svg class="i i-calendar " aria-hidden="true"><use href="#i-calendar"/></svg><span>Votre rapport sous 1 jour ouvré. Les 3 corrections suivent.</span></li>
+      <li><svg class="i i-calendar " aria-hidden="true"><use href="#i-calendar"/></svg><span>Ensuite : un formulaire de 2 minutes, et nous vous contactons sous 24 heures.</span></li>
+    </ul>
+    <button class="btn btn-primary btn-block btn-lg" id="ckGo">Continuer vers le paiement sécurisé<svg class="i i-arrow " aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    <button class="btn-link" data-close>Pas encore, retour</button>
+    <button class="btn-link ck-downsell" id="ckDownsell" type="button" hidden>Pas prêt ? Commencez par l’audit à 249 $ US</button>
+    <p class="ck-questions"><a href="tel:+15055523317" data-track="phone_checkout">Des questions d’abord ? Appelez le (505) 552-3317.</a></p>
+  </div>
+</div>
+<div class="modal" id="exitModal" hidden>
+  <div class="modal-box sheet" role="dialog" aria-modal="true" aria-labelledby="exTitle">
+    <span class="sheet-grip" aria-hidden="true"></span>
+    <button class="modal-x" data-close aria-label="Fermer"><svg class="i i-x " aria-hidden="true"><use href="#i-x"/></svg></button>
+    <h3 id="exTitle">Avant de partir : l’IA peut-elle lire votre site ?</h3>
+    <p>Gratuit, environ 20 secondes, sans inscription. Vous verrez tout de suite votre principale correction.</p>
+    <form class="exit-form" id="exitForm"><input id="exitUrl" autocomplete="url" inputmode="url" placeholder="ex. cabinet-dentaire.fr"><button class="btn btn-primary" type="submit">Analyser mon site</button></form>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Prüfen, ob ChatGPT Ihr Unternehmen empfiehlt (kostenlos)</title>
+  <meta name="description" content="Kostenlos prüfen, ob ChatGPT Ihr Unternehmen empfiehlt: sauberer Testaufbau, passende Prompts, Auswertung und wo KI-Besucher in der Analyse auftauchen.">
+  <link rel="canonical" href="https://reputationguard.pro/de/blog/pruefen-ob-chatgpt-ihr-unternehmen-empfiehlt.html">
+  <link rel="alternate" hreflang="en" href="https://reputationguard.pro/blog/check-if-chatgpt-recommends-you.html">
+  <link rel="alternate" hreflang="es-419" href="https://reputationguard.pro/es/blog/como-saber-si-chatgpt-recomienda-tu-negocio.html">
+  <link rel="alternate" hreflang="es" href="https://reputationguard.pro/es/blog/como-saber-si-chatgpt-recomienda-tu-negocio.html">
+  <link rel="alternate" hreflang="es-ES" href="https://reputationguard.pro/es-es/blog/como-saber-si-chatgpt-recomienda-tu-negocio.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://reputationguard.pro/pt/blog/como-saber-se-o-chatgpt-recomenda-sua-empresa.html">
+  <link rel="alternate" hreflang="pt" href="https://reputationguard.pro/pt/blog/como-saber-se-o-chatgpt-recomenda-sua-empresa.html">
+  <link rel="alternate" hreflang="ar" href="https://reputationguard.pro/ar/blog/check-if-chatgpt-recommends-you.html">
+  <link rel="alternate" hreflang="de" href="https://reputationguard.pro/de/blog/pruefen-ob-chatgpt-ihr-unternehmen-empfiehlt.html">
+  <link rel="alternate" hreflang="fr" href="https://reputationguard.pro/fr/blog/comment-savoir-si-chatgpt-recommande-votre-entreprise.html">
+  <link rel="alternate" hreflang="it" href="https://reputationguard.pro/it/blog/come-sapere-se-chatgpt-ti-consiglia.html">
+  <link rel="alternate" hreflang="x-default" href="https://reputationguard.pro/blog/check-if-chatgpt-recommends-you.html">
+  <meta name="theme-color" content="#0e0f11">
+  <meta name="format-detection" content="telephone=no">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ReputationGuardPro">
+  <meta property="og:url" content="https://reputationguard.pro/de/blog/pruefen-ob-chatgpt-ihr-unternehmen-empfiehlt.html">
+  <meta property="og:title" content="Prüfen, ob ChatGPT Ihr Unternehmen empfiehlt (kostenlos)">
+  <meta property="og:description" content="Kostenlos prüfen, ob ChatGPT Ihr Unternehmen empfiehlt: sauberer Testaufbau, passende Prompts, Auswertung und wo KI-Besucher in der Analyse auftauchen.">
+  <meta property="og:image" content="https://reputationguard.pro/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="de_DE">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Prüfen, ob ChatGPT Ihr Unternehmen empfiehlt (kostenlos)">
+  <meta name="twitter:description" content="Kostenlos prüfen, ob ChatGPT Ihr Unternehmen empfiehlt: sauberer Testaufbau, passende Prompts, Auswertung und wo KI-Besucher in der Analyse auftauchen.">
+  <meta name="twitter:image" content="https://reputationguard.pro/og-image.jpg">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/instrumentserif-6c8e8a291b.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-54e77318d2.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts.css?v=d5ac50c88d">
+  <link rel="stylesheet" href="/assets/site.css?v=d5ac50c88d">
+  <link rel="alternate" type="text/plain" href="/llms-full.txt" title="AI-readable company facts">
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "LocalBusiness",
+ "@id": "https://reputationguard.pro/#organization",
+ "name": "ReputationGuard.PRO",
+ "legalName": "Brightline Ventures LLC",
+ "taxID": "61-2315993",
+ "url": "https://reputationguard.pro",
+ "logo": "https://reputationguard.pro/logo.jpg",
+ "image": "https://reputationguard.pro/AI_Visibility_Audit_from_ReputationguardPRO.webp",
+ "description": "AI visibility audits and done-for-you fixes that help local businesses get recommended by ChatGPT, Gemini and Google AI.",
+ "disambiguatingDescription": "ReputationGuard.PRO (operated by Brightline Ventures LLC) is an independently owned and operated company. It is not affiliated with reputationguard.com, reputation-guards.com (a separate company based in Chicago, Illinois), reviewguard.us, Reputation Defender, or Gen Digital. Any information about those entities should not be attributed to ReputationGuard.PRO or Brightline Ventures LLC.",
+ "priceRange": "$$",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "1209 Mountain Road PL NE, STE N",
+  "addressLocality": "Albuquerque",
+  "addressRegion": "NM",
+  "postalCode": "87110",
+  "addressCountry": "US"
+ },
+ "geo": {
+  "@type": "GeoCoordinates",
+  "latitude": "35.1107",
+  "longitude": "-106.5707"
+ },
+ "telephone": "+15055523317",
+ "email": "onboard@reputationguard.pro",
+ "openingHours": "Mo-Fr 09:00-18:00",
+ "areaServed": "Worldwide",
+ "sameAs": [
+  "https://www.f6s.com/reputationguard.pro"
+ ]
+}</script>
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Startseite",
+   "item": "https://reputationguard.pro/de/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Artikel",
+   "item": "https://reputationguard.pro/de/blog/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "So prüfen Sie, ob ChatGPT Ihr Unternehmen empfiehlt (kostenlose Methoden)",
+   "item": "https://reputationguard.pro/de/blog/pruefen-ob-chatgpt-ihr-unternehmen-empfiehlt.html"
+  }
+ ]
+}</script>
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "So prüfen Sie, ob ChatGPT Ihr Unternehmen empfiehlt (kostenlose Methoden)",
+ "description": "Kostenlos prüfen, ob ChatGPT Ihr Unternehmen empfiehlt: sauberer Testaufbau, passende Prompts, Auswertung und wo KI-Besucher in der Analyse auftauchen.",
+ "datePublished": "2026-12-19",
+ "dateModified": "2026-12-19",
+ "inLanguage": "de",
+ "author": {
+  "@id": "https://reputationguard.pro/#organization"
+ },
+ "publisher": {
+  "@id": "https://reputationguard.pro/#organization"
+ },
+ "mainEntityOfPage": "https://reputationguard.pro/de/blog/pruefen-ob-chatgpt-ihr-unternehmen-empfiehlt.html",
+ "image": "https://reputationguard.pro/og-image.jpg",
+ "keywords": "prüfen ob ChatGPT mein Unternehmen empfiehlt, empfiehlt ChatGPT mein Unternehmen, in ChatGPT erscheinen prüfen, ChatGPT Traffic in Google Analytics messen, KI-Sichtbarkeit prüfen kostenlos, utm_source=chatgpt.com, Search Console Bericht generative KI",
+ "articleSection": "Guides",
+ "wordCount": 1484
+}</script>
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Wie sehe ich, ob ChatGPT mein Unternehmen empfiehlt?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Stellen Sie ChatGPT die Fragen Ihrer Kunden, in einem temporären Chat mit ausgeschalteter Personalisierung und eingeschalteter Websuche, und wiederholen Sie jede mehrmals. Notieren Sie, ob Sie genannt werden und welche Quellen zitiert werden."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Warum empfiehlt ChatGPT jedes Mal etwas anderes?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Die Antworten werden bei jedem Durchlauf neu erzeugt. Eine SparkToro-Studie vom Januar 2026 fand eine Wahrscheinlichkeit von unter 1 zu 100, dass ChatGPT zweimal dieselbe Markenliste liefert. Verfolgen Sie daher, wie oft Sie erscheinen, nicht Ihre Position."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Nutzt ChatGPT meinen Standort für lokale Empfehlungen?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "OpenAI sagt, ChatGPT könne für lokale Ergebnisse einen ungefähren Standort anhand Ihrer IP-Adresse verwenden, und die Freigabe des genauen Gerätestandorts sei standardmäßig aus. Nennen Sie die Stadt in Ihrer Frage, dann entfällt das Raten."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Wie verfolge ich den Traffic von ChatGPT in Google Analytics?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Suchen Sie nach Sitzungen mit chatgpt.com als Quelle. ChatGPT fügt seinen Links normalerweise utm_source=chatgpt.com hinzu, doch ein Fehler entfernte das Tag vom 8. bis 15. Oktober 2026, sodass manche Besuche als direkt erschienen."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Kann ich den Traffic aus AI Overviews in der Google Search Console sehen?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ja. Der Leistungsbericht für generative KI zeigt Klicks, Impressionen und Klickrate aus AI Overviews und AI Mode zusammen, und Google sagt, er sei seit dem 31. August 2026 für alle Properties verfügbar."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Kann jemand garantieren, dass ChatGPT mein Unternehmen empfiehlt?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Nein. Die Antworten schwanken von Durchlauf zu Durchlauf, und niemand kontrolliert sie. Sie können Ihre Chancen verbessern, indem Sie es Assistenten leicht machen, zutreffende Informationen über Ihr Unternehmen zu finden und zu überprüfen."
+   }
+  }
+ ]
+}</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18250144884"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-18250144884');gtag('config','G-31HRXQ97B1');</script>
+  <script defer src="/assets/i18n/de.js?v=fdd1b2b598"></script>
+  <script defer src="/assets/site.js?v=d5ac50c88d"></script>
+</head>
+<body data-page="article">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-shield" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3Zm-1.2 13.6-3.5-3.5 1.4-1.4 2.1 2.1 4.9-4.9 1.4 1.4-6.3 6.3Z"/></symbol>
+<symbol id="i-arrow-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M5 12l7-7 7 7"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M12 7v6M12 17v.5"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M9 9h10v11H9zM5 15V4h11"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-9-9h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><path fill="currentColor" d="M7 10V7a5 5 0 0 1 10 0v3h1c.6 0 1 .4 1 1v9c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-9c0-.6.4-1 1-1h1Zm2 0h6V7a3 3 0 0 0-6 0v3Z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 8h16M4 16h16"/></symbol>
+<symbol id="i-chevron" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2c.4 3.9 2.1 6.6 5 8.1L22 12l-5 1.9c-2.9 1.5-4.6 4.2-5 8.1-.4-3.9-2.1-6.6-5-8.1L2 12l5-1.9C9.9 8.6 11.6 5.9 12 2Z"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/></symbol>
+<symbol id="i-card" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6h18v12H3zM3 10h18M7 15h4"/></symbol>
+<symbol id="i-form" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6 3h9l4 4v14H6zM9 12h7M9 16h7M9 8h3"/></symbol>
+<symbol id="i-report" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+</svg>
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header class="site-header" id="top">
+  <div class="wrap header-row">
+    <a href="/de/" class="brand" aria-label="ReputationGuardPro Startseite"><span>ReputationGuard</span><b>PRO</b></a>
+    <nav class="nav" id="nav" aria-label="Hauptnavigation">
+      <a href="/de/#how">So arbeiten wir</a>
+      <div class="nav-drop"><button type="button" class="nav-drop-btn" aria-expanded="false">Branchen<svg class="i i-chevron chev" aria-hidden="true"><use href="#i-chevron"/></svg></button><div class="nav-drop-menu"><a href="/de/hotel-reputation-management.html">Hotels</a><a href="/de/dental-reputation-management.html">Zahnarztpraxen</a><a href="/de/restaurant-reputation-management.html">Restaurants</a><a href="/de/legal-reputation-management.html">Kanzleien</a><a href="/de/real-estate-reputation-management.html">Immobilien</a><a href="/de/car-rental-reputation-management.html">Autovermietungen</a><a href="/de/fitness-reputation-management.html">Fitness und Physio</a><a href="/de/resort-reputation-management.html">Resorts</a><a href="/de/tour-reputation-management.html">Touren und Reisen</a></div></div>
+      <a href="/de/#pricing">Preise</a>
+      <a href="/de/sample-audit.html">Beispielbericht</a>
+      <a href="/de/blog/">Artikel</a>
+      <a href="/de/#faq">FAQ</a>
+      <a href="/de/about.html">Über uns</a>
+      <div class="nav-mobile-cta"><a href="/de/#check" class="btn btn-primary btn-lg" data-focus-check><svg class="i i-spark " aria-hidden="true"><use href="#i-spark"/></svg>Kostenloser Check</a><a href="tel:+15055523317" class="btn btn-ghost btn-lg" data-track="phone_menu"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg>(505) 552-3317</a></div>
+    </nav>
+    <a href="tel:+15055523317" class="header-phone" data-track="phone_header"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg><span>(505) 552-3317</span></a>
+    <a href="/de/#check" class="btn btn-primary btn-sm header-cta" data-focus-check>Kostenloser Check</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menü" aria-expanded="false" aria-controls="nav"><svg class="i i-menu ic-open" aria-hidden="true"><use href="#i-menu"/></svg><svg class="i i-x ic-close" aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero article-hero"><div class="wrap">
+  <nav class="crumbs" aria-label="Brotkrumen-Navigation"><a href="/de/">Startseite</a><span>/</span><a href="/de/blog/">Artikel</a><span>/</span><span aria-current="page">Guides</span></nav>
+  <p class="hero-kicker mono"><span class="dot"></span>Guides · 7 min read · December 19, 2026</p>
+  <h1>So prüfen Sie, ob ChatGPT Ihr Unternehmen empfiehlt (kostenlose Methoden)</h1><p class="lead">Ein wiederholbarer, kostenloser Weg, ChatGPT und andere Assistenten zu testen, Ihre Funde auszuwerten und sie mit Ihren eigenen Analysedaten zu bestätigen.</p>
+</div></section>
+<section class="section t-paper article-sec"><div class="wrap article-grid">
+  <article class="article">
+    <div class="takeaways"><p class="mono">Das Wichtigste</p><ul><li>Testen Sie in einem temporären Chat mit ausgeschalteter Personalisierung und eingeschalteter Websuche, damit Ihr Verlauf die Ergebnisse nicht verzerrt.</li><li>Stellen Sie 10 bis 20 echte Kundenfragen und wiederholen Sie jede mehrmals; die Listen von ChatGPT ändern sich fast bei jedem Durchlauf.</li><li>Verfolgen Sie, wie oft Sie genannt werden und welche Quellen zitiert werden, nicht Ihre Position in der Liste.</li><li>Bestätigen Sie es mit kostenlosen Daten: Zugriffe von chatgpt.com in der Analyse, der Bericht zu generativer KI in der Search Console und der AI-Performance-Bericht von Bing.</li><li>Fehlen Sie, prüfen Sie Crawler-Zugriff, Fakten im reinen Text und die Quellen, die ChatGPT für Wettbewerber zitiert.</li></ul></div>
+    <div class="prose"><p>Um zu prüfen, ob ChatGPT Ihr Unternehmen empfiehlt, stellen Sie ihm die Fragen Ihrer Kunden, in einem temporären Chat mit ausgeschalteter Personalisierung und eingeschalteter Websuche, und wiederholen Sie jede Frage mehrmals. Notieren Sie, ob Ihr Unternehmen erscheint, wie es beschrieben wird und welche Quellen ChatGPT zitiert. Bestätigen Sie das danach mit kostenlosen Daten: Zugriffen von chatgpt.com in Ihrer Analyse und den KI-Berichten in der Google Search Console und in den Bing Webmaster Tools.</p>
+<p>Die Methode ist wichtiger, als es scheint. Die Antworten von ChatGPT ändern sich von Durchlauf zu Durchlauf, und Ihr eigener Chatverlauf kann sie zu Ihren Gunsten verzerren. Ein einzelner Test von Ihrem eigenen Konto aus sagt sehr wenig.</p>
+
+<h2 id="warum-sollte-ein-lokales-unternehmen-seine-ki-sichtbarkeit-p">Warum sollte ein lokales Unternehmen seine KI-Sichtbarkeit prüfen?</h2>
+<p>Weil Kunden bereits fragen. BrightLocals Local Consumer Review Survey 2026 unter 1.002 Erwachsenen in den USA, veröffentlicht am 21. Oktober 2026, ergab, dass 45 % der Verbraucher ChatGPT oder andere KI-Tools für Empfehlungen zu lokalen Unternehmen nutzten, nach 6 % im Jahr davor. Damit war KI in der Umfrage die drittbeliebteste Quelle für Unternehmensempfehlungen. Das Vertrauen ist gemischt: 40 % sagten, sie vertrauten KI-Plattformen bei Unternehmensempfehlungen, 32 % sagten, sie täten es nicht.</p>
+<p>Lässt ein Assistent Sie aus oder beschreibt Sie mit veralteten Öffnungszeiten oder einem falschen Schwerpunkt, sehen Sie das standardmäßig in keinem Dashboard. Sie müssen nachsehen.</p>
+
+<h2 id="warum-gibt-chatgpt-jedes-mal-eine-andere-antwort">Warum gibt ChatGPT jedes Mal eine andere Antwort?</h2>
+<p>KI-Assistenten erzeugen jede Antwort neu, daher schwanken Listen empfohlener Unternehmen. SparkToro und Gumshoe.ai testeten das Ende 2025 mit 600 Freiwilligen, die dieselben 12 Prompts insgesamt 2.961-mal durch ChatGPT, Claude und Googles KI laufen ließen. Ihr Bericht vom Januar 2026 fand, dass die Wahrscheinlichkeit, dass ChatGPT oder Googles KI in zwei Antworten dieselbe Liste von Marken liefern, unter 1 zu 100 lag, und für dieselbe Reihenfolge näher an 1 zu 1.000.</p>
+<p>Dieselbe Studie fand auch, dass manche Marken trotzdem durchgängig auftauchten. In einem Beispiel erschien ein Krankenhaus in 69 von 71 ChatGPT-Antworten auf dieselbe Frage. Der Schluss der Autoren: Wie oft Sie über viele Durchläufe erscheinen, ist eine vernünftige Kennzahl; Ihre Position in einer einzelnen Liste ist es nicht. Die Studie wurde nicht begutachtet, und ein Autor arbeitet für ein Unternehmen, das KI-Tracking anbietet, was der Bericht offenlegt.</p>
+<p>Für Unternehmer heißt das zweierlei. Urteilen Sie nie nach einer einzigen Antwort. Und verfolgen Sie „in X von Y Durchläufen genannt“, nicht „auf Platz 2“.</p>
+
+<h2 id="wie-testen-sie-chatgpt-ohne-dass-ihr-eigener-verlauf-die-erg">Wie testen Sie ChatGPT, ohne dass Ihr eigener Verlauf die Ergebnisse verzerrt?</h2>
+<p>ChatGPT kann Antworten so personalisieren, dass Ihr eigenes Unternehmen sichtbarer wirkt, als es ist. Haben Sie schon einmal nach Ihrem Unternehmen gefragt, können gespeicherte Erinnerungen die Suche beeinflussen. Das Hilfe-Center von OpenAI sagt: Ist der Speicher aktiviert, könne ChatGPT „beim Umformulieren einer Suchanfrage relevante gespeicherte Erinnerungen verwenden“. Richten Sie einen sauberen Test ein:</p>
+<ol>
+<li><strong>Öffnen Sie einen temporären Chat und wählen Sie „Unpersonalized“ (nicht personalisiert).</strong> OpenAI sagt, die nicht personalisierte Option „schaltet Speicher, benutzerdefinierte Anweisungen und Plugins für diesen Chat aus“, und temporäre Chats bleiben aus Ihrem Verlauf, sofern Sie sie nicht speichern.</li>
+<li><strong>Schalten Sie die Websuche ein.</strong> ChatGPT kann automatisch suchen, wenn aktuelle Informationen helfen würden, aber Sie können die Websuche auch selbst auswählen. Bei lokalen Fragen wollen Sie die Version der Antwort mit Live-Suche, denn nur sie zitiert Quellen.</li>
+<li><strong>Beachten Sie Ihren Standort.</strong> OpenAI sagt, ChatGPT könne anhand Ihrer IP-Adresse einen ungefähren Standort verwenden, um lokale Ergebnisse zu liefern, und die Freigabe des Gerätestandorts sei standardmäßig aus. Testen Sie von außerhalb Ihres Einzugsgebiets oder über ein VPN, nennen Sie die Stadt in der Frage.</li>
+<li><strong>Öffnen Sie die Quellen.</strong> Im Web nutzen Sie das Menü ••• der Antwort und wählen „Quellen anzeigen“, oder die Schaltfläche „Quellen“, wenn sie erscheint. Die zitierten Seiten zeigen Ihnen, woher ChatGPT sein Bild Ihres Marktes hat.</li>
+</ol>
+<p>ChatGPT im abgemeldeten Zustand ist eine weitere nützliche Ausgangsbasis, da es überhaupt keinen Kontoverlauf gibt. Bitten Sie eine Kollegin, einen Kollegen oder einen Freund, dieselben Prompts auf dem eigenen Gerät auszuführen, dann haben Sie eine zweite, unabhängige Sicht.</p>
+
+<h2 id="welche-fragen-sollten-sie-chatgpt-stellen">Welche Fragen sollten Sie ChatGPT stellen?</h2>
+<p>Verwenden Sie die Worte Ihrer Kunden, nicht Ihre Werbetexte. Praktisch sind 10 bis 20 Fragen aus fünf Arten:</p>
+<table>
+<thead><tr><th>Fragetyp</th><th>Beispiel für eine Zahnarztpraxis</th><th>Was es Ihnen sagt</th></tr></thead>
+<tbody>
+<tr><td>Kategorie + Ort</td><td>„Bester Familienzahnarzt in München“</td><td>Ob Sie überhaupt in die engere Auswahl kommen</td></tr>
+<tr><td>Konkreter Bedarf</td><td>„Zahnarzt in München für einen Notfall am Samstag“</td><td>Ob Ihre Leistungen und Öffnungszeiten verstanden werden</td></tr>
+<tr><td>Situation oder Angst</td><td>„Einfühlsamer Zahnarzt für Angstpatienten in der Nähe vom Glockenbachviertel“</td><td>Ob Ihre Bewertungen und Inhalte Ihre Stärken tragen</td></tr>
+<tr><td>Vergleich</td><td>„[Ihre Praxis] oder [Wettbewerber]: Was ist besser für Implantate?“</td><td>Wie Sie gegenüber genannten Rivalen positioniert sind</td></tr>
+<tr><td>Markenprüfung</td><td>„Was sagen Patienten über [Ihre Praxis]?“</td><td>Ob Fakten und Stimmung über Sie zutreffen</td></tr>
+</tbody>
+</table>
+<p>Passen Sie das Muster an Ihre Branche an. Ein Hotel könnte „ruhiges Hotel in der Nähe der Messe mit kostenlosem Parkplatz“ testen. Eine Kanzlei könnte „Anwalt für Schadensersatz nach einem Unfall in Hamburg, der Englisch spricht“ testen. Nennen Sie in den Entdeckungsfragen nicht Ihren Unternehmensnamen, denn das verrät dem Assistenten die Antwort.</p>
+
+<h2 id="wie-halten-sie-die-ergebnisse-fest-und-bewerten-sie">Wie halten Sie die Ergebnisse fest und bewerten sie?</h2>
+<p>Eine einfache Tabelle genügt. Halten Sie für jeden Durchlauf fest:</p>
+<ul>
+<li>Den genauen Prompt, das Datum und den Assistenten</li>
+<li>Ob Ihr Unternehmen genannt wurde (ja oder nein)</li>
+<li>Wie Sie beschrieben wurden und ob Angaben falsch waren</li>
+<li>Welche Wettbewerber genannt wurden</li>
+<li>Welche Quellen zitiert wurden: Ihre Website, Google-Bewertungen, Yelp, ein Verzeichnis, ein Nachrichtenartikel, ein Reddit-Thread</li>
+</ul>
+<p>Führen Sie jede Frage mindestens drei- bis fünfmal aus und berechnen Sie dann eine Sichtbarkeitsquote: Erwähnungen geteilt durch Durchläufe. SparkToro meint, verlässliches Tracking brauche deutlich mehr Durchläufe pro Prompt, meist mindestens 60 bis 100, verstehen Sie eine kleine manuelle Stichprobe also als Richtwert. Sie zeigt trotzdem das große Bild: ob Sie fehlen, gelegentlich vorkommen oder durchgängig genannt werden.</p>
+<p>Die Spalte mit den Quellen ist oft die nützlichste. Werden Wettbewerber von einer Bewertungsseite oder einem lokalen Verzeichnis zitiert, auf dem Sie nicht vertreten sind, ist das eine konkrete Lücke, die Sie schließen können. Unser Leitfaden dazu, <a href="/de/blog/nutzt-chatgpt-google-bewertungen.html">wie KI-Assistenten Bewertungen lesen</a>, behandelt diese Seite.</p>
+
+<h2 id="sollten-sie-auch-andere-ki-assistenten-pr-fen">Sollten Sie auch andere KI-Assistenten prüfen?</h2>
+<p>Ja. ChatGPT ist nur einer von mehreren Assistenten, die Ihre Kunden nutzen. Stellen Sie dieselben Fragen in Google AI Mode, Gemini, Claude, Perplexity und Microsoft Copilot. Jeder sucht anders, daher kann ein Unternehmen in einem sichtbar und in einem anderen abwesend sein. Identische Prompts machen die Ergebnisse vergleichbar.</p>
+
+<h2 id="welche-kostenlosen-daten-zeigen-ob-ki-assistenten-ihnen-besu">Welche kostenlosen Daten zeigen, ob KI-Assistenten Ihnen Besucher schicken?</h2>
+<p>Manuelle Tests zeigen, was Assistenten sagen. Die Analyse zeigt, was Kunden tatsächlich tun. Vier kostenlose Quellen helfen:</p>
+<ol>
+<li><strong>Verweise in Google Analytics.</strong> Suchen Sie nach Sitzungen mit der Quelle chatgpt.com. ChatGPT versieht ausgehende Links normalerweise mit <code>utm_source=chatgpt.com</code>. Dieses Tag ist nicht garantiert: Vom 8. bis 15. Oktober 2026 verhinderte ein Fehler, dass ChatGPT es hinzufügte, und da ChatGPT meist auch den Referrer weglässt, wurden diese Besuche als direkter Traffic erfasst. OpenAI räumte den Fehler laut marketing4ecommerce am 14. Oktober ein, und Search Engine Roundtable berichtete, die Tags seien am 15. Oktober zurückgekehrt.</li>
+<li><strong>Google Search Console.</strong> Der Leistungsbericht für generative KI zeigt Klicks, Impressionen und Klickrate aus AI Overviews und AI Mode zusammen, nach Seite, Land, Datum und Gerät. Google sagt, er sei seit dem 31. August 2026 für alle Properties weltweit ausgerollt, erscheine aber möglicherweise nicht bei Websites mit zu wenigen KI-Impressionen.</li>
+<li><strong>Bing Webmaster Tools.</strong> Der AI-Performance-Bericht von Microsoft, im Februar 2026 als öffentliche Vorschau eingeführt, zeigt, wie oft Ihre Seiten als Quellen in Microsoft Copilot und in KI-generierten Zusammenfassungen in Bing zitiert werden.</li>
+<li><strong>Server-Logs.</strong> Besuche von OAI-SearchBot bedeuten, dass der Such-Crawler von OpenAI Ihre Seiten liest. Besuche von ChatGPT-User bedeuten, dass ChatGPT eine Seite abgerufen hat, weil die Anfrage eines Nutzers es brauchte. OpenAI dokumentiert beide User-Agents und veröffentlicht ihre IP-Bereiche.</li>
+</ol>
+
+<h2 id="was-tun-wenn-chatgpt-sie-nicht-empfiehlt">Was tun, wenn ChatGPT Sie nicht empfiehlt?</h2>
+<p>Gehen Sie von der grundlegendsten Ursache aus vor:</p>
+<ol>
+<li><strong>Kann der Crawler von OpenAI Sie erreichen?</strong> Die Suchfunktionen von OpenAI stützen sich auf OAI-SearchBot. Sperrt ihn Ihre robots.txt, Ihre Firewall oder Ihr CDN, werden Ihre Seiten laut OpenAI in den Suchantworten von ChatGPT nicht angezeigt, abgesehen von möglichen Navigationslinks. Unser Leitfaden zur <a href="/de/blog/robots-txt-ki-crawler.html">robots.txt für KI-Crawler</a> zeigt, wie Sie das prüfen.</li>
+<li><strong>Stehen Ihre wichtigsten Fakten im reinen Text?</strong> Leistungen, Standort, Öffnungszeiten und Schwerpunkte sollten auf der Seite lesbar sein, nicht in Bildern oder Skripten verborgen.</li>
+<li><strong>Was sagen die zitierten Quellen?</strong> Stützt sich ChatGPT auf Bewertungsseiten und Verzeichnisse, prägen Ihre Profile dort die Antwort. Veraltete oder dünne Einträge führen zu veralteten oder dünnen Antworten.</li>
+<li><strong>Sind die Informationen falsch?</strong> Korrigieren Sie sie an der Quelle, die ChatGPT zitiert, und auf Ihrer eigenen Website, und testen Sie nach einigen Wochen erneut.</li>
+</ol>
+<p>Niemand kann eine Erwähnung garantieren, und wer einen Platz 1 in ChatGPT verspricht, verkauft zu viel. Beeinflussen können Sie, ob Assistenten zutreffende, gut belegte Informationen über Sie finden können. Unser Leitfaden, <a href="/de/blog/von-chatgpt-empfohlen-werden.html">wie Sie von ChatGPT empfohlen werden</a>, behandelt den gesamten Ablauf.</p>
+<p>Für den Einstieg auf der technischen Seite liest unser <a href="/de/#check">kostenloser Website-Check</a> Ihre Startseite so, wie es ein KI-Crawler tut, und bewertet 11 Signale. Wie ein vollständiger Test über mehrere Assistenten aussieht, mit 20 Käuferfragen an fünf Assistenten, zeigt der <a href="/de/sample-audit.html">Beispielbericht des Audits</a>.</p></div>
+    <div class="article-faq"><h2>Häufig gestellte Fragen</h2><div class="objs"><details class="obj"><summary>Wie sehe ich, ob ChatGPT mein Unternehmen empfiehlt?</summary><p>Stellen Sie ChatGPT die Fragen Ihrer Kunden, in einem temporären Chat mit ausgeschalteter Personalisierung und eingeschalteter Websuche, und wiederholen Sie jede mehrmals. Notieren Sie, ob Sie genannt werden und welche Quellen zitiert werden.</p></details><details class="obj"><summary>Warum empfiehlt ChatGPT jedes Mal etwas anderes?</summary><p>Die Antworten werden bei jedem Durchlauf neu erzeugt. Eine SparkToro-Studie vom Januar 2026 fand eine Wahrscheinlichkeit von unter 1 zu 100, dass ChatGPT zweimal dieselbe Markenliste liefert. Verfolgen Sie daher, wie oft Sie erscheinen, nicht Ihre Position.</p></details><details class="obj"><summary>Nutzt ChatGPT meinen Standort für lokale Empfehlungen?</summary><p>OpenAI sagt, ChatGPT könne für lokale Ergebnisse einen ungefähren Standort anhand Ihrer IP-Adresse verwenden, und die Freigabe des genauen Gerätestandorts sei standardmäßig aus. Nennen Sie die Stadt in Ihrer Frage, dann entfällt das Raten.</p></details><details class="obj"><summary>Wie verfolge ich den Traffic von ChatGPT in Google Analytics?</summary><p>Suchen Sie nach Sitzungen mit chatgpt.com als Quelle. ChatGPT fügt seinen Links normalerweise utm_source=chatgpt.com hinzu, doch ein Fehler entfernte das Tag vom 8. bis 15. Oktober 2026, sodass manche Besuche als direkt erschienen.</p></details><details class="obj"><summary>Kann ich den Traffic aus AI Overviews in der Google Search Console sehen?</summary><p>Ja. Der Leistungsbericht für generative KI zeigt Klicks, Impressionen und Klickrate aus AI Overviews und AI Mode zusammen, und Google sagt, er sei seit dem 31. August 2026 für alle Properties verfügbar.</p></details><details class="obj"><summary>Kann jemand garantieren, dass ChatGPT mein Unternehmen empfiehlt?</summary><p>Nein. Die Antworten schwanken von Durchlauf zu Durchlauf, und niemand kontrolliert sie. Sie können Ihre Chancen verbessern, indem Sie es Assistenten leicht machen, zutreffende Informationen über Ihr Unternehmen zu finden und zu überprüfen.</p></details></div></div>
+    <div class="article-sources"><p class="mono">Quellen</p><ol><li><a href="https://www.brightlocal.com/learn/local-consumer-Review-survey" target="_blank" rel="noopener">Local Consumer Review Survey 2026 (BrightLocal, Oct 21, 2026)</a></li><li><a href="https://sparktoro.com/blog/new-research-ais-are-highly-inconsistent-when-recommending-brands-or-products-marketers-should-take-care-when-tracking-ai-visibility/" target="_blank" rel="noopener">NEW Research: AIs are highly inconsistent when recommending brands or products (SparkToro, Jan 28, 2026)</a></li><li><a href="https://help.openai.com/en/articles/9237897-chatgpt-search" target="_blank" rel="noopener">Searching the web with ChatGPT (OpenAI Help Center)</a></li><li><a href="https://help.openai.com/en/articles/8914046-temporary-chat-faq" target="_blank" rel="noopener">Temporary Chat FAQ (OpenAI Help Center)</a></li><li><a href="https://developers.openai.com/api/docs/bots" target="_blank" rel="noopener">Overview of OpenAI Crawlers (OpenAI developer docs)</a></li><li><a href="https://support.google.com/webmasters/answer/16984139?hl=en" target="_blank" rel="noopener">Generative AI performance report (Search) (Search Console Help)</a></li><li><a href="https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview" target="_blank" rel="noopener">Introducing AI Performance in Bing Webmaster Tools Public Preview (Bing Webmaster Blog, Feb 10, 2026)</a></li><li><a href="https://seroundtable.com/utm-parameters-missing-chatgpt-42299.html" target="_blank" rel="noopener">OpenAI Drops UTM Parameters From ChatGPT Results (Search Engine Roundtable, Oct 14, 2026, updated Oct 15)</a></li><li><a href="https://marketing4ecommerce.net/en/error-traffic-chatgpt/" target="_blank" rel="noopener">OpenAI bug misclassified ChatGPT referral traffic as direct from Oct 8 to 15 (marketing4ecommerce, Oct 16, 2026)</a></li></ol></div>
+  </article>
+  <aside class="article-aside">
+    <div class="aside-cta"><p class="mono">Gratis-Check · 20 Sekunden</p><h3>Kann KI Ihre Website lesen?</h3><p>Geben Sie Ihre Website ein und sehen Sie, was KI-Assistenten beim Empfehlen hilft oder sie davon abhält, dazu Ihre wichtigste Korrektur, kostenlos.</p>
+      <a class="btn btn-primary btn-block" href="/de/#check" data-focus-check>Gratis-Check starten<svg class="i i-arrow " aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="aside-link" href="/de/sample-audit.html">Beispielbericht ansehen</a></div>
+    <nav class="toc" aria-label="In diesem Artikel"><p class="mono">In diesem Artikel</p><ol><li><a href="#warum-sollte-ein-lokales-unternehmen-seine-ki-sichtbarkeit-p">Warum sollte ein lokales Unternehmen seine KI-Sichtbarkeit prüfen?</a></li><li><a href="#warum-gibt-chatgpt-jedes-mal-eine-andere-antwort">Warum gibt ChatGPT jedes Mal eine andere Antwort?</a></li><li><a href="#wie-testen-sie-chatgpt-ohne-dass-ihr-eigener-verlauf-die-erg">Wie testen Sie ChatGPT, ohne dass Ihr eigener Verlauf die Ergebnisse verzerrt?</a></li><li><a href="#welche-fragen-sollten-sie-chatgpt-stellen">Welche Fragen sollten Sie ChatGPT stellen?</a></li><li><a href="#wie-halten-sie-die-ergebnisse-fest-und-bewerten-sie">Wie halten Sie die Ergebnisse fest und bewerten sie?</a></li><li><a href="#sollten-sie-auch-andere-ki-assistenten-pr-fen">Sollten Sie auch andere KI-Assistenten prüfen?</a></li><li><a href="#welche-kostenlosen-daten-zeigen-ob-ki-assistenten-ihnen-besu">Welche kostenlosen Daten zeigen, ob KI-Assistenten Ihnen Besucher schicken?</a></li><li><a href="#was-tun-wenn-chatgpt-sie-nicht-empfiehlt">Was tun, wenn ChatGPT Sie nicht empfiehlt?</a></li></ol></nav>
+  </aside>
+</div></section>
+<section class="section t-ink related"><div class="wrap"><div class="section-head"><p class="eyebrow"><span class="n">01</span>Weiterlesen</p><h2>Mehr aus den Ratgebern</h2></div><div class="post-grid"><a class="post-card" href="/de/blog/von-chatgpt-empfohlen-werden.html"><span class="mono">Guides · 7 min</span><h3>So werden Sie von ChatGPT empfohlen: Leitfaden 2026 für Unternehmen</h3><p>Eine ChatGPT-Empfehlung lässt sich nicht kaufen. Das liest ChatGPT über lokale Unternehmen, und diese Schritte verbessern Ihre Chancen.</p></a><a class="post-card" href="/de/blog/was-ist-aeo.html"><span class="mono">Basics · 6 min</span><h3>Was ist AEO (Answer Engine Optimization)? Einfach erklärt</h3><p>Bei AEO geht es darum, in der Antwort genannt zu werden, nicht nur in einer Liste zu ranken. Das bedeutet es und das braucht ein lokales Unternehmen.</p></a><a class="post-card" href="/de/blog/geo-vs-seo-vs-aeo-unterschied-lokale-unternehmen.html"><span class="mono">Grundlagen · 6 min</span><h3>GEO vs. SEO vs. AEO: Was ist der Unterschied für ein lokales Unternehmen?</h3><p>Drei Abkürzungen, ein Ziel: gefunden werden. Wie sich SEO, AEO und GEO unterscheiden, wo sie sich überschneiden und womit ein lokales Unternehmen beginnen sollte.</p></a></div></div></section>
+<section class="section final" id="contact"><div class="wrap">
+  <p class="eyebrow">Gratis-Check starten</p>
+  <h2 style="margin-top:22px">Sehen Sie in 20 Sekunden, was KI über Sie <mark>lesen kann</mark></h2>
+  <p class="section-lead">Der Check ist kostenlos und dauert etwa 20 Sekunden. Lieber sprechen? Rufen Sie uns an oder hinterlassen Sie Ihre Nummer, wir rufen zurück.</p>
+  <div class="end-actions">
+    <a href="/de/#check" class="btn btn-primary btn-lg" data-focus-check>Gratis-Check starten<svg class="i i-arrow " aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <a href="tel:+15055523317" class="btn btn-ghost btn-lg" data-track="phone_final"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg>(505) 552-3317</a>
+  </div>
+  <form class="callback" id="callbackForm" novalidate>
+    <p class="callback-title">Rückruf anfordern</p>
+    <div class="form-row">
+      <input name="name" autocomplete="name" placeholder="Ihr Name" aria-label="Ihr Name">
+      <input name="phone" type="tel" autocomplete="tel" required placeholder="Telefonnummer" aria-label="Telefonnummer">
+      <input name="website" autocomplete="url" inputmode="url" placeholder="Website (optional)" aria-label="Website (optional)">
+      <input class="hp" name="hp_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn-primary" type="submit">Rückruf anfordern</button>
+    </div>
+    <p class="form-status" role="status"></p>
+    <p class="consent">Mit dem Absenden stimmen Sie unserer <a href="/privacy-policy.html">Datenschutzerklärung</a> zu. Wir verwenden Ihre Angaben nur, um Ihnen zu antworten.</p>
+    <p class="svc-lang"><svg class="i i-globe " aria-hidden="true"><use href="#i-globe"/></svg><span>Berichte, Audit und schriftlicher Support auf Deutsch. Telefonate auf Englisch.</span></p>
+  </form>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a href="/de/" class="brand"><span>ReputationGuard</span><b>PRO</b></a>
+      <p>KI-Sichtbarkeit für Hotels, Restaurants, Zahnarztpraxen, Kanzleien, Immobilien, Autovermietungen, Fitnessstudios und Physiopraxen, Resorts und Reiseveranstalter.</p>
+      <a class="footer-phone" href="tel:+15055523317" data-track="phone_footer"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg>(505) 552-3317</a>
+      <a class="footer-mail" href="mailto:onboard@reputationguard.pro">onboard@reputationguard.pro</a>
+    </div>
+    <div><h4>Leistungen</h4><ul><li><a href="/de/review-removal.html">KI-Reputationsbereinigung</a></li><li><a href="/de/appeal-filing.html">KI-Sichtbarkeit optimieren</a></li><li><a href="/de/reputation-monitoring.html">KI-Stimmungsmonitoring</a></li><li><a href="/de/serm-consulting.html">GEO-Strategieberatung</a></li>
+      <li><a href="/de/enterprise.html">Enterprise</a></li>
+</ul></div>
+    <div><h4>Branchen</h4><ul><li><a href="/de/hotel-reputation-management.html">Hotels</a></li><li><a href="/de/dental-reputation-management.html">Zahnarztpraxen</a></li><li><a href="/de/restaurant-reputation-management.html">Restaurants</a></li><li><a href="/de/legal-reputation-management.html">Kanzleien</a></li><li><a href="/de/real-estate-reputation-management.html">Immobilien</a></li><li><a href="/de/car-rental-reputation-management.html">Autovermietungen</a></li><li><a href="/de/fitness-reputation-management.html">Fitness und Physio</a></li><li><a href="/de/resort-reputation-management.html">Resorts</a></li><li><a href="/de/tour-reputation-management.html">Touren und Reisen</a></li></ul></div>
+    <div><h4>Unternehmen</h4><ul>
+      <li><a href="/de/about.html">Über uns</a></li>
+      <li><a href="/de/blog/">Artikel</a></li>
+      <li><a href="/de/sample-audit.html">Beispiel-Audit</a></li>
+      <li><a href="/de/what-is-a-boost.html">Was ist ein Boost?</a></li>
+      <li><a href="/de/ai-reputation-2026-study.html">KI-Reputationsstudie 2026</a></li>
+      <li><a href="/privacy-policy.html" hreflang="en">Datenschutzerklärung <small class="en-badge">EN</small></a></li>
+      <li><a href="/terms-of-service.html" hreflang="en">Nutzungsbedingungen <small class="en-badge">EN</small></a></li>
+      <li><a href="/refund-policy.html" hreflang="en">Rückerstattung <small class="en-badge">EN</small></a></li>
+      <li><a href="https://billing.stripe.com/p/login/dRmeVcdyf1f14O58u2bo400" target="_blank" rel="noopener">Abo verwalten</a></li><li><a href="/de/#company">Impressum</a></li></ul></div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 ReputationGuard.PRO · Brightline Ventures LLC · EIN 61-2315993 · 1209 Mountain Road PL NE, STE N, Albuquerque, NM 87110, USA</span>
+    <span>Ergebnisse variieren je nach Unternehmen.</span><div class="langs"><span>Sprache</span><a href="/blog/check-if-chatgpt-recommends-you.html" hreflang="en" lang="en" data-lang="en">English</a><a href="/es/blog/como-saber-si-chatgpt-recomienda-tu-negocio.html" hreflang="es-419" lang="es-419" data-lang="es">Español (Latinoamérica)</a><a href="/es-es/blog/como-saber-si-chatgpt-recomienda-tu-negocio.html" hreflang="es-ES" lang="es-ES" data-lang="es-es">Español (España)</a><a href="/pt/blog/como-saber-se-o-chatgpt-recomenda-sua-empresa.html" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português (Brasil)</a><a href="/ar/blog/check-if-chatgpt-recommends-you.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a><a href="/de/blog/pruefen-ob-chatgpt-ihr-unternehmen-empfiehlt.html" hreflang="de" lang="de" data-lang="de" aria-current="true">Deutsch</a><a href="/fr/blog/comment-savoir-si-chatgpt-recommande-votre-entreprise.html" hreflang="fr" lang="fr" data-lang="fr">Français</a><a href="/it/blog/come-sapere-se-chatgpt-ti-consiglia.html" hreflang="it" lang="it" data-lang="it">Italiano</a></div>
+  </div>
+</footer>
+<a href="tel:+15055523317" class="call-float" aria-label="Rufen Sie uns an" data-phone="(505) 552-3317" data-track="phone_float"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg></a>
+<div class="mobile-bar" id="mobileBar">
+  <a href="/de/#check" class="btn btn-primary" data-focus-check><svg class="i i-spark " aria-hidden="true"><use href="#i-spark"/></svg>Kostenloser Check</a>
+  <a href="tel:+15055523317" class="btn btn-ghost" data-track="phone_mobilebar"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg>Anrufen</a>
+</div>
+<div class="modal" id="checkoutModal" hidden>
+  <div class="modal-box sheet" role="dialog" aria-modal="true" aria-labelledby="ckPlan">
+    <span class="sheet-grip" aria-hidden="true"></span>
+    <button class="modal-x" data-close aria-label="Schließen"><svg class="i i-x " aria-hidden="true"><use href="#i-x"/></svg></button>
+    <p class="eyebrow">Ihre Auswahl</p>
+    <h3 id="ckPlan">Plan</h3>
+    <div class="price" id="ckPrice"></div>
+    <p class="ck-for" id="ckFor" hidden></p>
+    <ul class="ck-list"><li class="ck-lang"><svg class="i i-globe " aria-hidden="true"><use href="#i-globe"/></svg><span>Berichte, Audit und schriftlicher Support auf Deutsch. Telefonate auf Englisch.</span></li>
+      <li><svg class="i i-lock " aria-hidden="true"><use href="#i-lock"/></svg><span>Sichere Zahlung über Stripe. Wir sehen Ihre Karte nie.</span></li>
+      <li id="ckRecurring"><svg class="i i-check " aria-hidden="true"><use href="#i-check"/></svg><span>Monatlich kündbar. Jederzeit über Ihr Stripe-Portal.</span></li>
+      <li id="ckGuarantee"><svg class="i i-shield " aria-hidden="true"><use href="#i-shield"/></svg><span>Mit unserer Garantie auf Score-Verbesserung.</span></li>
+      <li id="ckCredit" hidden><svg class="i i-check " aria-hidden="true"><use href="#i-check"/></svg><span>Wechseln Sie innerhalb von 30 Tagen in einen Monatsplan, und wir rechnen die 249 US$ an.</span></li>
+      <li id="ckRefund" hidden><svg class="i i-shield " aria-hidden="true"><use href="#i-shield"/></svg><span>Volle Rückerstattung, wenn wir das Audit und die 3 Korrekturen nicht liefern können.</span></li>
+      <li id="ckWhen" hidden><svg class="i i-calendar " aria-hidden="true"><use href="#i-calendar"/></svg><span>Ihr Bericht innerhalb von 1 Werktag. Die 3 Korrekturen folgen.</span></li>
+      <li><svg class="i i-calendar " aria-hidden="true"><use href="#i-calendar"/></svg><span>Danach: ein Formular in 2 Minuten, und wir melden uns innerhalb von 24 Stunden.</span></li>
+    </ul>
+    <button class="btn btn-primary btn-block btn-lg" id="ckGo">Weiter zur sicheren Zahlung<svg class="i i-arrow " aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    <button class="btn-link" data-close>Noch nicht, zurück</button>
+    <button class="btn-link ck-downsell" id="ckDownsell" type="button" hidden>Noch nicht bereit? Starten Sie mit dem Audit für 249 US$</button>
+    <p class="ck-questions"><a href="tel:+15055523317" data-track="phone_checkout">Erst Fragen? Rufen Sie (505) 552-3317 an.</a></p>
+  </div>
+</div>
+<div class="modal" id="exitModal" hidden>
+  <div class="modal-box sheet" role="dialog" aria-modal="true" aria-labelledby="exTitle">
+    <span class="sheet-grip" aria-hidden="true"></span>
+    <button class="modal-x" data-close aria-label="Schließen"><svg class="i i-x " aria-hidden="true"><use href="#i-x"/></svg></button>
+    <h3 id="exTitle">Bevor Sie gehen: Kann KI Ihre Website lesen?</h3>
+    <p>Kostenlos, etwa 20 Sekunden, ohne Anmeldung. Ihre wichtigste Korrektur sehen Sie sofort.</p>
+    <form class="exit-form" id="exitForm"><input id="exitUrl" autocomplete="url" inputmode="url" placeholder="z. B. zahnarzt-muster.de"><button class="btn btn-primary" type="submit">Meine Website prüfen</button></form>
+  </div>
+</div>
+</body>
+</html>

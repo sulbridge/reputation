@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Balisage schema LocalBusiness : guide pas à pas pour l'IA</title>
+  <meta name="description" content="Ajouter le schema LocalBusiness en JSON-LD : choisir le type, écrire et valider le code, éviter les erreurs et ce que le schema change pour l&#x27;IA.">
+  <link rel="canonical" href="https://reputationguard.pro/fr/blog/schema-localbusiness-guide-ia.html">
+  <link rel="alternate" hreflang="en" href="https://reputationguard.pro/blog/local-business-schema.html">
+  <link rel="alternate" hreflang="es-419" href="https://reputationguard.pro/es/blog/schema-localbusiness-datos-estructurados.html">
+  <link rel="alternate" hreflang="es" href="https://reputationguard.pro/es/blog/schema-localbusiness-datos-estructurados.html">
+  <link rel="alternate" hreflang="es-ES" href="https://reputationguard.pro/es-es/blog/schema-localbusiness-datos-estructurados.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://reputationguard.pro/pt/blog/schema-localbusiness-passo-a-passo.html">
+  <link rel="alternate" hreflang="pt" href="https://reputationguard.pro/pt/blog/schema-localbusiness-passo-a-passo.html">
+  <link rel="alternate" hreflang="ar" href="https://reputationguard.pro/ar/blog/local-business-schema.html">
+  <link rel="alternate" hreflang="de" href="https://reputationguard.pro/de/blog/localbusiness-schema-anleitung.html">
+  <link rel="alternate" hreflang="fr" href="https://reputationguard.pro/fr/blog/schema-localbusiness-guide-ia.html">
+  <link rel="alternate" hreflang="it" href="https://reputationguard.pro/it/blog/schema-localbusiness-guida.html">
+  <link rel="alternate" hreflang="x-default" href="https://reputationguard.pro/blog/local-business-schema.html">
+  <meta name="theme-color" content="#0e0f11">
+  <meta name="format-detection" content="telephone=no">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ReputationGuardPro">
+  <meta property="og:url" content="https://reputationguard.pro/fr/blog/schema-localbusiness-guide-ia.html">
+  <meta property="og:title" content="Balisage schema LocalBusiness : guide pas à pas pour l'IA">
+  <meta property="og:description" content="Ajouter le schema LocalBusiness en JSON-LD : choisir le type, écrire et valider le code, éviter les erreurs et ce que le schema change pour l&#x27;IA.">
+  <meta property="og:image" content="https://reputationguard.pro/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Balisage schema LocalBusiness : guide pas à pas pour l'IA">
+  <meta name="twitter:description" content="Ajouter le schema LocalBusiness en JSON-LD : choisir le type, écrire et valider le code, éviter les erreurs et ce que le schema change pour l&#x27;IA.">
+  <meta name="twitter:image" content="https://reputationguard.pro/og-image.jpg">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/instrumentserif-6c8e8a291b.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-54e77318d2.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts.css?v=d5ac50c88d">
+  <link rel="stylesheet" href="/assets/site.css?v=d5ac50c88d">
+  <link rel="alternate" type="text/plain" href="/llms-full.txt" title="AI-readable company facts">
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "LocalBusiness",
+ "@id": "https://reputationguard.pro/#organization",
+ "name": "ReputationGuard.PRO",
+ "legalName": "Brightline Ventures LLC",
+ "taxID": "61-2315993",
+ "url": "https://reputationguard.pro",
+ "logo": "https://reputationguard.pro/logo.jpg",
+ "image": "https://reputationguard.pro/AI_Visibility_Audit_from_ReputationguardPRO.webp",
+ "description": "AI visibility audits and done-for-you fixes that help local businesses get recommended by ChatGPT, Gemini and Google AI.",
+ "disambiguatingDescription": "ReputationGuard.PRO (operated by Brightline Ventures LLC) is an independently owned and operated company. It is not affiliated with reputationguard.com, reputation-guards.com (a separate company based in Chicago, Illinois), reviewguard.us, Reputation Defender, or Gen Digital. Any information about those entities should not be attributed to ReputationGuard.PRO or Brightline Ventures LLC.",
+ "priceRange": "$$",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "1209 Mountain Road PL NE, STE N",
+  "addressLocality": "Albuquerque",
+  "addressRegion": "NM",
+  "postalCode": "87110",
+  "addressCountry": "US"
+ },
+ "geo": {
+  "@type": "GeoCoordinates",
+  "latitude": "35.1107",
+  "longitude": "-106.5707"
+ },
+ "telephone": "+15055523317",
+ "email": "onboard@reputationguard.pro",
+ "openingHours": "Mo-Fr 09:00-18:00",
+ "areaServed": "Worldwide",
+ "sameAs": [
+  "https://www.f6s.com/reputationguard.pro"
+ ]
+}</script>
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Accueil",
+   "item": "https://reputationguard.pro/fr/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Articles",
+   "item": "https://reputationguard.pro/fr/blog/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Balisage schema LocalBusiness : guide pas à pas pour la recherche par IA",
+   "item": "https://reputationguard.pro/fr/blog/schema-localbusiness-guide-ia.html"
+  }
+ ]
+}</script>
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Balisage schema LocalBusiness : guide pas à pas pour la recherche par IA",
+ "description": "Ajouter le schema LocalBusiness en JSON-LD : choisir le type, écrire et valider le code, éviter les erreurs et ce que le schema change pour l'IA.",
+ "datePublished": "2026-12-19",
+ "dateModified": "2026-12-19",
+ "inLanguage": "fr",
+ "author": {
+  "@id": "https://reputationguard.pro/#organization"
+ },
+ "publisher": {
+  "@id": "https://reputationguard.pro/#organization"
+ },
+ "mainEntityOfPage": "https://reputationguard.pro/fr/blog/schema-localbusiness-guide-ia.html",
+ "image": "https://reputationguard.pro/og-image.jpg",
+ "keywords": "balisage schema LocalBusiness, schema local business, exemple JSON-LD LocalBusiness, schema markup IA, le schema aide-t-il les aperçus IA, comment ajouter des données structurées à son site, schema dentiste",
+ "articleSection": "Technique",
+ "wordCount": 1783
+}</script>
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Qu'est-ce que le schema LocalBusiness ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ce sont des données structurées, généralement écrites en JSON-LD, qui décrivent une entreprise physique : son type, son nom, son adresse, son téléphone, ses horaires et ses liens. Google exige le nom et l'adresse et recommande des propriétés comme telephone, url, geo et openingHoursSpecification."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Ai-je besoin de balisage schema pour apparaître dans Google AI Overviews ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Non. Google indique que les données structurées ne sont pas requises pour la recherche par IA générative et qu'il n'y a aucun balisage spécial à ajouter. Il les recommande toujours pour l'éligibilité aux résultats enrichis."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Le balisage schema aide-t-il ChatGPT à recommander mon entreprise ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Rien ne prouve qu'il le fasse directement. Une étude d'Ahrefs de mai 2026 n'a constaté aucune hausse mesurable des citations dans ChatGPT après l'ajout de JSON-LD sur des pages : gardez donc aussi les informations clés visibles sur la page."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Puis-je ajouter des étoiles d'avis à mon propre schema LocalBusiness ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Vous pouvez ajouter le code, mais Google indique que les pages où l'entreprise contrôle ses propres avis ne sont pas éligibles à la fonctionnalité d'étoiles d'avis. Laissez de côté les notes que vous avez rédigées vous-même."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Où placer le JSON-LD LocalBusiness sur mon site ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sur la page d'accueil pour un établissement unique, ou sur la page de chaque établissement pour plusieurs sites, dans une balise script du HTML généré côté serveur."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Quel type de schema un cabinet d'avocats doit-il utiliser ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "LegalService. Schema.org marque l'ancien type Attorney comme obsolète parce que LegalService est plus inclusif et moins ambigu."
+   }
+  }
+ ]
+}</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18250144884"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-18250144884');gtag('config','G-31HRXQ97B1');</script>
+  <script defer src="/assets/i18n/fr.js?v=7315474982"></script>
+  <script defer src="/assets/site.js?v=d5ac50c88d"></script>
+</head>
+<body data-page="article">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-shield" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3Zm-1.2 13.6-3.5-3.5 1.4-1.4 2.1 2.1 4.9-4.9 1.4 1.4-6.3 6.3Z"/></symbol>
+<symbol id="i-arrow-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M5 12l7-7 7 7"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M12 7v6M12 17v.5"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M9 9h10v11H9zM5 15V4h11"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-9-9h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><path fill="currentColor" d="M7 10V7a5 5 0 0 1 10 0v3h1c.6 0 1 .4 1 1v9c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-9c0-.6.4-1 1-1h1Zm2 0h6V7a3 3 0 0 0-6 0v3Z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 8h16M4 16h16"/></symbol>
+<symbol id="i-chevron" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2c.4 3.9 2.1 6.6 5 8.1L22 12l-5 1.9c-2.9 1.5-4.6 4.2-5 8.1-.4-3.9-2.1-6.6-5-8.1L2 12l5-1.9C9.9 8.6 11.6 5.9 12 2Z"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/></symbol>
+<symbol id="i-card" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6h18v12H3zM3 10h18M7 15h4"/></symbol>
+<symbol id="i-form" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6 3h9l4 4v14H6zM9 12h7M9 16h7M9 8h3"/></symbol>
+<symbol id="i-report" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+</svg>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site-header" id="top">
+  <div class="wrap header-row">
+    <a href="/fr/" class="brand" aria-label="Accueil ReputationGuardPro"><span>ReputationGuard</span><b>PRO</b></a>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="/fr/#how">Comment ça marche</a>
+      <div class="nav-drop"><button type="button" class="nav-drop-btn" aria-expanded="false">Secteurs<svg class="i i-chevron chev" aria-hidden="true"><use href="#i-chevron"/></svg></button><div class="nav-drop-menu"><a href="/fr/hotel-reputation-management.html">Hôtels</a><a href="/fr/dental-reputation-management.html">Cabinets dentaires</a><a href="/fr/restaurant-reputation-management.html">Restaurants</a><a href="/fr/legal-reputation-management.html">Cabinets d’avocats</a><a href="/fr/real-estate-reputation-management.html">Immobilier</a><a href="/fr/car-rental-reputation-management.html">Loueurs de voitures</a><a href="/fr/fitness-reputation-management.html">Sport et kinésithérapie</a><a href="/fr/resort-reputation-management.html">Resorts</a><a href="/fr/tour-reputation-management.html">Visites et voyages</a></div></div>
+      <a href="/fr/#pricing">Tarifs</a>
+      <a href="/fr/sample-audit.html">Rapport exemple</a>
+      <a href="/fr/blog/">Articles</a>
+      <a href="/fr/#faq">FAQ</a>
+      <a href="/fr/about.html">À propos</a>
+      <div class="nav-mobile-cta"><a href="/fr/#check" class="btn btn-primary btn-lg" data-focus-check><svg class="i i-spark " aria-hidden="true"><use href="#i-spark"/></svg>Test gratuit</a><a href="tel:+15055523317" class="btn btn-ghost btn-lg" data-track="phone_menu"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg>(505) 552-3317</a></div>
+    </nav>
+    <a href="tel:+15055523317" class="header-phone" data-track="phone_header"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg><span>(505) 552-3317</span></a>
+    <a href="/fr/#check" class="btn btn-primary btn-sm header-cta" data-focus-check>Test gratuit</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="i i-menu ic-open" aria-hidden="true"><use href="#i-menu"/></svg><svg class="i i-x ic-close" aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero article-hero"><div class="wrap">
+  <nav class="crumbs" aria-label="Fil d’Ariane"><a href="/fr/">Accueil</a><span>/</span><a href="/fr/blog/">Articles</a><span>/</span><span aria-current="page">Technique</span></nav>
+  <p class="hero-kicker mono"><span class="dot"></span>Technique · 7 min read · December 19, 2026</p>
+  <h1>Balisage schema LocalBusiness : guide pas à pas pour la recherche par IA</h1><p class="lead">Un exemple JSON-LD complet, le bon type de schema pour votre secteur et une réponse franche sur ce que le balisage fait ou non pour les réponses de l'IA.</p>
+</div></section>
+<section class="section t-paper article-sec"><div class="wrap article-grid">
+  <article class="article">
+    <div class="takeaways"><p class="mono">À retenir</p><ul><li>Le schema LocalBusiness indique vos informations en JSON-LD lisible par les machines ; Google n'exige que le nom et l'adresse.</li><li>Google indique qu'aucun balisage spécial n'est requis pour AI Overviews ou AI Mode, et un test Ahrefs de 2026 n'a constaté aucune hausse des citations après l'ajout de schema.</li><li>Utilisez le type le plus précis (Dentist, Hotel, LegalService, AutoRental) et reprenez exactement votre Google Business Profile.</li><li>Placez le balisage dans le HTML généré côté serveur et gardez les mêmes informations visibles sur la page.</li><li>N'ajoutez pas d'étoiles d'avis rédigées par vous-même : Google rend ces pages non éligibles aux extraits avec étoiles.</li></ul></div>
+    <div class="prose"><p>Le schema LocalBusiness est un court bloc de code JSON-LD qui indique le type de votre entreprise, son nom, son adresse, son téléphone, ses horaires et ses liens dans un format que les machines lisent sans deviner. Google indique qu'il n'est pas obligatoire pour apparaître dans AI Overviews ou AI Mode, et une étude de 2026 sur des pages ayant ajouté du schema n'a constaté aucune hausse mesurable des citations par l'IA. Cela vaut quand même les 30 minutes : il lève toute ambiguïté sur vos informations essentielles et vous garde éligible aux résultats enrichis de Google.</p>
+<p>Ce guide détaille la mise en place étape par étape, avec un exemple complet à adapter, et fait un point honnête sur ce que disent les données à propos du schema et de la recherche par IA.</p>
+
+<h2 id="qu-est-ce-que-le-balisage-schema-localbusiness">Qu'est-ce que le balisage schema LocalBusiness ?</h2>
+<p>Schema.org est un vocabulaire commun que les moteurs de recherche utilisent pour décrire les éléments du web. Son type LocalBusiness couvre « une entreprise physique particulière ou une succursale d'une organisation », comme un restaurant, l'établissement d'une chaîne ou un cabinet médical. Vous décrivez votre entreprise avec ce vocabulaire dans une balise <code>&lt;script type="application/ld+json"&gt;</code> de votre page.</p>
+<p>Google présente JSON-LD comme son format recommandé et dit utiliser les données structurées pour « comprendre le contenu de la page ». Pour un LocalBusiness, Google n'exige que deux propriétés, <code>name</code> et <code>address</code>, et en recommande d'autres comme <code>telephone</code>, <code>url</code>, <code>geo</code>, <code>openingHoursSpecification</code> et <code>priceRange</code>.</p>
+
+<h2 id="le-balisage-schema-aide-t-il-appara-tre-dans-la-recherche-pa">Le balisage schema aide-t-il à apparaître dans la recherche par IA ?</h2>
+<p>La réponse honnête : il aide les machines à lire correctement vos informations, mais rien ne prouve qu'il serve de levier de classement pour les réponses de l'IA. Voici ce que disent les principales sources.</p>
+<table>
+<thead><tr><th>Source</th><th>Ce qu'elle a constaté ou dit</th></tr></thead>
+<tbody>
+<tr><td>Google Search Central</td><td>« Les données structurées ne sont pas requises pour la recherche par IA générative, et il n'existe aucun balisage schema.org spécial à ajouter. » Google les recommande toujours pour l'éligibilité aux résultats enrichis.</td></tr>
+<tr><td>Ahrefs (mai 2026)</td><td>Sur 6 millions d'URL, les pages citées par l'IA avaient presque trois fois plus de chances de contenir du JSON-LD. Mais quand 1 885 pages déjà citées ont ajouté du JSON-LD, les citations n'ont pas augmenté dans ChatGPT ni dans AI Mode par rapport aux pages témoins, et les citations dans AI Overviews ont baissé de 4,6 %, une baisse que les auteurs n'ont pas pu attribuer au schema.</td></tr>
+<tr><td>Semrush (janv. 2026)</td><td>Sur 5 millions d'URL citées par ChatGPT Search et Google AI Mode, le schema LocalBusiness apparaissait sur environ 2 % et 3,5 % des pages citées. Les auteurs soulignent qu'il s'agit d'une corrélation, pas d'une causalité.</td></tr>
+<tr><td>Expérience de searchVIU (citée par Ahrefs)</td><td>ChatGPT, Claude, Perplexity, Gemini et Google AI Mode n'utilisaient que le HTML visible en récupérant une page en direct, et ignoraient le JSON-LD.</td></tr>
+<tr><td>Microsoft Bing (mars 2025, rapporté)</td><td>Fabrice Canel, de Bing, aurait déclaré au SMX Munich que le balisage schema aide les LLM de Microsoft à comprendre le contenu. L'information provient d'un message LinkedIn qu'il a reconnu, et non d'une transcription.</td></tr>
+</tbody>
+</table>
+<p>Lues ensemble, les données vont dans le même sens. Le schema relève de l'hygiène, pas de la croissance. Il rend vos informations explicites pour les moteurs de recherche qui le lisent, et il coûte peu. Mais les mêmes informations doivent aussi être visibles sur la page, car certains assistants ne lisent que le texte visible. N'attendez pas du seul balisage qu'il vous fasse entrer dans les recommandations de l'IA.</p>
+
+<h2 id="comment-ajouter-le-schema-localbusiness-tape-par-tape">Comment ajouter le schema LocalBusiness, étape par étape ?</h2>
+
+<h3>Étape 1 : choisir le type le plus précis</h3>
+<p>La consigne de Google est d'« utiliser le sous-type LocalBusiness le plus précis possible ». Un dentiste doit utiliser <code>Dentist</code>, et non le <code>LocalBusiness</code> générique. Voici les types schema.org les plus proches pour les secteurs locaux courants :</p>
+<table>
+<thead><tr><th>Entreprise</th><th>Type schema.org</th><th>Type parent</th></tr></thead>
+<tbody>
+<tr><td>Cabinet dentaire</td><td>Dentist</td><td>LocalBusiness / MedicalBusiness</td></tr>
+<tr><td>Hôtel</td><td>Hotel</td><td>LodgingBusiness</td></tr>
+<tr><td>Resort</td><td>Resort</td><td>LodgingBusiness</td></tr>
+<tr><td>Restaurant</td><td>Restaurant</td><td>FoodEstablishment</td></tr>
+<tr><td>Cabinet d'avocats</td><td>LegalService</td><td>LocalBusiness</td></tr>
+<tr><td>Agence immobilière</td><td>RealEstateAgent</td><td>LocalBusiness</td></tr>
+<tr><td>Location de voitures</td><td>AutoRental</td><td>AutomotiveBusiness</td></tr>
+<tr><td>Salle de sport</td><td>ExerciseGym ou HealthClub</td><td>SportsActivityLocation</td></tr>
+<tr><td>Cabinet de kinésithérapie</td><td>MedicalClinic, avec <code>medicalSpecialty</code> défini sur Physiotherapy</td><td>MedicalBusiness</td></tr>
+<tr><td>Tour-opérateur</td><td>TravelAgency (il n'existe pas de type dédié aux tour-opérateurs)</td><td>LocalBusiness</td></tr>
+</tbody>
+</table>
+<p>Deux remarques. Schema.org marque <code>Attorney</code> comme obsolète parce que <code>LegalService</code> est « plus inclusif et moins ambigu » : les cabinets d'avocats doivent donc utiliser LegalService. Et si votre entreprise correspond à plusieurs types, Google indique que vous pouvez les lister sous forme de tableau.</p>
+
+<h3>Étape 2 : rassembler vos informations exactement comme elles figurent partout ailleurs</h3>
+<p>Avant d'écrire le code, notez le nom de votre entreprise, votre adresse postale, votre numéro de téléphone principal avec l'indicatif du pays, vos horaires et l'URL de votre site exactement comme ils apparaissent sur votre Google Business Profile et sur votre site. Google indique que les entreprises « dont les informations sont complètes et exactes » ont plus de chances d'apparaître dans les résultats locaux. Des informations qui diffèrent entre votre site, votre fiche et les annuaires rendent plus difficile, pour n'importe quel système, de savoir lesquelles sont à jour.</p>
+<p>Rassemblez aussi vos coordonnées géographiques. Google demande au moins cinq décimales pour <code>latitude</code> et <code>longitude</code>.</p>
+
+<h3>Étape 3 : écrire le JSON-LD</h3>
+<p>Voici un exemple complet pour un cabinet dentaire fictif. Remplacez chaque valeur par les vôtres.</p>
+<pre><code>&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "@id": "https://www.example-dental.com/#business",
+  "name": "Cabinet Dentaire Exemple",
+  "url": "https://www.example-dental.com/",
+  "logo": "https://www.example-dental.com/images/logo.png",
+  "image": "https://www.example-dental.com/images/office-front.jpg",
+  "telephone": "+33-4-78-00-00-42",
+  "priceRange": "€€",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "12 rue de la République",
+    "addressLocality": "Lyon",
+    "addressRegion": "Auvergne-Rhône-Alpes",
+    "postalCode": "69002",
+    "addressCountry": "FR"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 45.75780,
+    "longitude": 4.83201
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "opens": "08:00",
+      "closes": "17:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Friday",
+      "opens": "08:00",
+      "closes": "13:00"
+    }
+  ],
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Lyon"
+    },
+    {
+      "@type": "City",
+      "name": "Villeurbanne"
+    }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/examplefamilydental",
+    "https://www.yelp.com/biz/example-family-dental-albuquerque"
+  ]
+}
+&lt;/script&gt;</code></pre>
+<p>Quelques détails comptent ici :</p>
+<ul>
+<li><strong>Horaires :</strong> utilisez un <code>OpeningHoursSpecification</code> par groupe de jours ayant les mêmes horaires. La documentation de Google montre un service 24 h/24 avec ouverture à <code>00:00</code> et fermeture à <code>23:59</code>, et un jour fermé avec <code>00:00</code> pour les deux. Ajoutez <code>validFrom</code> et <code>validThrough</code> pour les horaires saisonniers ou de jours fériés.</li>
+<li><strong>sameAs :</strong> schema.org le définit comme une URL qui « indique sans ambiguïté l'identité de l'élément ». Listez vos profils officiels, pas tous les annuaires où vous êtes déjà apparu.</li>
+<li><strong>priceRange :</strong> restez bref, par exemple <code>€€</code> ou <code>100-200 €</code>. Google n'affiche pas de fourchette de prix si la valeur compte 100 caractères ou plus.</li>
+<li><strong>url :</strong> Google demande l'URL complète de l'établissement concerné, et il doit s'agir d'un lien fonctionnel.</li>
+</ul>
+
+<h3>Étape 4 : l'ajouter à la bonne page, dans le HTML</h3>
+<p>Placez le script sur votre page d'accueil pour une entreprise à établissement unique, ou sur chaque page d'établissement pour une entreprise multi-sites, avec un bloc par établissement. Google peut lire le JSON-LD dans le <code>&lt;head&gt;</code> ou le <code>&lt;body&gt;</code>, et dit pouvoir aussi lire celui qui est injecté par JavaScript. Les autres robots peuvent ne pas le faire. Vercel a rapporté en décembre 2024 que les principaux robots d'IA qu'il avait étudiés n'exécutaient pas JavaScript. Placer le balisage directement dans le HTML généré côté serveur, plutôt que via un gestionnaire de balises, est le choix le plus sûr.</p>
+
+<h3>Étape 5 : le valider</h3>
+<ol>
+<li>Collez votre URL ou votre code dans le <a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">test des résultats enrichis</a> de Google pour repérer les erreurs de syntaxe et les champs obligatoires manquants.</li>
+<li>Passez-le dans le <a href="https://validator.schema.org/" target="_blank" rel="noopener">Schema Markup Validator</a> de schema.org pour vérifier l'usage général du vocabulaire.</li>
+<li>Après publication, utilisez l'outil d'inspection d'URL de la Search Console pour voir comment Google lit la page en ligne.</li>
+</ol>
+<p>Google est explicite : réussir la validation n'est pas une garantie, car elle « ne garantit pas que vos données structurées s'afficheront dans les résultats de recherche ».</p>
+
+<h3>Étape 6 : le tenir à jour</h3>
+<p>Le schema se périme en silence. Quand vos horaires, votre numéro de téléphone ou votre adresse changent, mettez le balisage à jour le jour même où vous modifiez votre Google Business Profile et votre page de contact. Un balisage périmé est pire que pas de balisage, car il affiche des informations fausses avec assurance.</p>
+
+<h2 id="quelles-sont-les-erreurs-les-plus-courantes-avec-le-schema-l">Quelles sont les erreurs les plus courantes avec le schema LocalBusiness ?</h2>
+<ul>
+<li><strong>Ajouter vos propres étoiles de notation.</strong> Google indique que les pages utilisant un balisage LocalBusiness ou Organization sont « non éligibles à la fonctionnalité d'étoiles d'avis » lorsque l'entreprise contrôle les avis qui la concernent. Laissez <code>aggregateRating</code> et <code>review</code> en dehors du balisage de votre propre entreprise.</li>
+<li><strong>Baliser ce que les visiteurs ne voient pas.</strong> La règle de Google est : « Ne balisez pas un contenu qui n'est pas visible par les lecteurs de la page. » Si vos horaires figurent dans le schema, affichez-les aussi sur la page. Cela compte aussi pour les assistants qui ne lisent que le texte visible.</li>
+<li><strong>Utiliser le type générique.</strong> <code>LocalBusiness</code> est valide, mais un type précis comme <code>Dentist</code> ou <code>Hotel</code> en dit plus.</li>
+<li><strong>Des blocs contradictoires.</strong> Les thèmes, les extensions et les outils SEO peuvent chacun ajouter leur propre balisage. Deux blocs avec des numéros de téléphone ou des horaires différents envoient des signaux contradictoires. Vérifiez le code source de la page et gardez un seul bloc de référence par établissement.</li>
+<li><strong>Un contenu trompeur.</strong> Google met en garde contre le balisage d'un « contenu non pertinent ou trompeur, comme de faux avis ». Une action manuelle pour données structurées retire l'éligibilité aux résultats enrichis des pages concernées.</li>
+</ul>
+
+<h2 id="le-schema-localbusiness-suffit-il-pour-tre-recommand-par-l-i">Le schema LocalBusiness suffit-il pour être recommandé par l'IA ?</h2>
+<p>Aucune correction technique isolée ne suffit. Les consignes de Google sur le classement local mettent en avant la pertinence, la distance et la notoriété d'une entreprise, y compris les avis et les liens d'autres sites. Les assistants d'IA s'appuient sur des signaux similaires : ce que dit votre site en texte simple, ce que disent les avis et ce que disent de vous les autres sources. Le schema rend plus lisibles les informations que vous avez déjà. Il ne crée pas de réputation.</p>
+<p>Les autres bases techniques comptent tout autant : laisser entrer les robots d'IA (voir notre guide du <a href="/fr/blog/robots-txt-robots-ia-autoriser.html">robots.txt pour les robots d'IA</a>) et vérifier ce que disent réellement les assistants à votre sujet (voir <a href="/fr/blog/comment-savoir-si-chatgpt-recommande-votre-entreprise.html">comment vérifier si ChatGPT recommande votre entreprise</a>). Pour une aide propre à votre secteur, consultez nos pages pour les <a href="/fr/dental-reputation-management.html">cabinets dentaires</a> et les <a href="/fr/hotel-reputation-management.html">hôtels</a>.</p>
+<p>Notre <a href="/fr/#check">diagnostic gratuit du site</a> vérifie le schema d'entreprise de votre page d'accueil, ainsi que l'accès des robots, la lisibilité du texte et huit autres signaux, et indique ce qu'il faut corriger en premier.</p></div>
+    <div class="article-faq"><h2>Questions fréquentes</h2><div class="objs"><details class="obj"><summary>Qu'est-ce que le schema LocalBusiness ?</summary><p>Ce sont des données structurées, généralement écrites en JSON-LD, qui décrivent une entreprise physique : son type, son nom, son adresse, son téléphone, ses horaires et ses liens. Google exige le nom et l'adresse et recommande des propriétés comme telephone, url, geo et openingHoursSpecification.</p></details><details class="obj"><summary>Ai-je besoin de balisage schema pour apparaître dans Google AI Overviews ?</summary><p>Non. Google indique que les données structurées ne sont pas requises pour la recherche par IA générative et qu'il n'y a aucun balisage spécial à ajouter. Il les recommande toujours pour l'éligibilité aux résultats enrichis.</p></details><details class="obj"><summary>Le balisage schema aide-t-il ChatGPT à recommander mon entreprise ?</summary><p>Rien ne prouve qu'il le fasse directement. Une étude d'Ahrefs de mai 2026 n'a constaté aucune hausse mesurable des citations dans ChatGPT après l'ajout de JSON-LD sur des pages : gardez donc aussi les informations clés visibles sur la page.</p></details><details class="obj"><summary>Puis-je ajouter des étoiles d'avis à mon propre schema LocalBusiness ?</summary><p>Vous pouvez ajouter le code, mais Google indique que les pages où l'entreprise contrôle ses propres avis ne sont pas éligibles à la fonctionnalité d'étoiles d'avis. Laissez de côté les notes que vous avez rédigées vous-même.</p></details><details class="obj"><summary>Où placer le JSON-LD LocalBusiness sur mon site ?</summary><p>Sur la page d'accueil pour un établissement unique, ou sur la page de chaque établissement pour plusieurs sites, dans une balise script du HTML généré côté serveur.</p></details><details class="obj"><summary>Quel type de schema un cabinet d'avocats doit-il utiliser ?</summary><p>LegalService. Schema.org marque l'ancien type Attorney comme obsolète parce que LegalService est plus inclusif et moins ambigu.</p></details></div></div>
+    <div class="article-sources"><p class="mono">Sources</p><ol><li><a href="https://developers.google.com/search/docs/appearance/structured-data/local-business" target="_blank" rel="noopener">Local Business (LocalBusiness) structured data (Google Search Central)</a></li><li><a href="https://developers.google.com/search/docs/appearance/structured-data/sd-policies" target="_blank" rel="noopener">General structured data guidelines (Google Search Central)</a></li><li><a href="https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data" target="_blank" rel="noopener">Introduction to structured data markup in Google Search (Google Search Central)</a></li><li><a href="https://developers.google.com/search/docs/appearance/structured-data/review-snippet" target="_blank" rel="noopener">Review snippet structured data (Google Search Central)</a></li><li><a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener">AI features and your website (Google Search Central)</a></li><li><a href="https://support.google.com/business/answer/7091" target="_blank" rel="noopener">Tips to improve your local ranking on Google (Google Business Profile Help)</a></li><li><a href="https://schema.org/LocalBusiness" target="_blank" rel="noopener">LocalBusiness (schema.org, V30.1)</a></li><li><a href="https://schema.org/version/latest/schemaorg-current-https.jsonld" target="_blank" rel="noopener">Schema.org vocabulary definitions file (schema.org, current release)</a></li><li><a href="https://ahrefs.com/blog/schema-ai-citations/" target="_blank" rel="noopener">We Tracked 1,885 Pages Adding Schema. AI Citations Barely Moved. (Ahrefs, May 11, 2026)</a></li><li><a href="https://www.semrush.com/blog/technical-seo-impact-on-ai-search-study/" target="_blank" rel="noopener">How Do Technical SEO Factors Impact AI Search? (Semrush, Jan 5, 2026)</a></li><li><a href="https://www.seroundtable.com/schema-llms-copilot-bing-microsoft-39093.html" target="_blank" rel="noopener">Schema Helps Microsoft's LLMs (Copilot) Understand Your Content (Search Engine Roundtable, Mar 20, 2025)</a></li><li><a href="https://vercel.com/blog/the-rise-of-the-ai-crawler" target="_blank" rel="noopener">The rise of the AI crawler (Vercel, Dec 17, 2024)</a></li><li><a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">Rich Results Test (Google)</a></li><li><a href="https://validator.schema.org/" target="_blank" rel="noopener">Schema Markup Validator (schema.org)</a></li></ol></div>
+  </article>
+  <aside class="article-aside">
+    <div class="aside-cta"><p class="mono">Diagnostic gratuit · 20 secondes</p><h3>L’IA peut-elle lire votre site ?</h3><p>Saisissez votre site et voyez ce qui aide ou empêche les assistants IA de vous recommander, ainsi que votre principale correction, gratuitement.</p>
+      <a class="btn btn-primary btn-block" href="/fr/#check" data-focus-check>Lancer le diagnostic gratuit<svg class="i i-arrow " aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="aside-link" href="/fr/sample-audit.html">Voir le rapport exemple</a></div>
+    <nav class="toc" aria-label="Dans cet article"><p class="mono">Dans cet article</p><ol><li><a href="#qu-est-ce-que-le-balisage-schema-localbusiness">Qu'est-ce que le balisage schema LocalBusiness ?</a></li><li><a href="#le-balisage-schema-aide-t-il-appara-tre-dans-la-recherche-pa">Le balisage schema aide-t-il à apparaître dans la recherche par IA ?</a></li><li><a href="#comment-ajouter-le-schema-localbusiness-tape-par-tape">Comment ajouter le schema LocalBusiness, étape par étape ?</a></li><li><a href="#quelles-sont-les-erreurs-les-plus-courantes-avec-le-schema-l">Quelles sont les erreurs les plus courantes avec le schema LocalBusiness ?</a></li><li><a href="#le-schema-localbusiness-suffit-il-pour-tre-recommand-par-l-i">Le schema LocalBusiness suffit-il pour être recommandé par l'IA ?</a></li></ol></nav>
+  </aside>
+</div></section>
+<section class="section t-ink related"><div class="wrap"><div class="section-head"><p class="eyebrow"><span class="n">01</span>Continuer la lecture</p><h2>Plus de guides</h2></div><div class="post-grid"><a class="post-card" href="/fr/blog/robots-txt-robots-ia-autoriser.html"><span class="mono">Technique · 8 min</span><h3>Robots.txt pour les robots d'IA : lesquels autoriser (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot)</h3><p>Robots de recherche, d'entraînement et d'utilisateur n'ont pas le même rôle. Lesquels autoriser, lesquels peser, et comment vérifier que rien n'est bloqué par accident.</p></a><a class="post-card" href="/fr/blog/llms-txt-definition-utilite-entreprise.html"><span class="mono">Technique · 6 min</span><h3>Qu'est-ce que le llms.txt, et votre entreprise en a-t-elle besoin ?</h3><p>Un regard clair sur la proposition llms.txt, ce que disent les données 2026 sur ceux qui le lisent, et quand il vaut une heure de votre temps.</p></a><a class="post-card" href="/fr/blog/etre-recommande-par-chatgpt.html"><span class="mono">Guides · 7 min</span><h3>Comment être recommandé par ChatGPT : le guide 2026 pour votre entreprise</h3><p>Personne ne peut acheter une recommandation de ChatGPT. Voici ce que ChatGPT lit sur les entreprises locales et les étapes qui augmentent vos chances.</p></a></div></div></section>
+<section class="section final" id="contact"><div class="wrap">
+  <p class="eyebrow">Lancer le diagnostic gratuit</p>
+  <h2 style="margin-top:22px">Voyez en 20 secondes ce que l’IA <mark>peut lire</mark> sur vous</h2>
+  <p class="section-lead">Le diagnostic est gratuit et dure environ 20 secondes. Vous préférez parler ? Appelez-nous ou laissez votre numéro et nous vous rappellerons.</p>
+  <div class="end-actions">
+    <a href="/fr/#check" class="btn btn-primary btn-lg" data-focus-check>Lancer le diagnostic gratuit<svg class="i i-arrow " aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <a href="tel:+15055523317" class="btn btn-ghost btn-lg" data-track="phone_final"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg>(505) 552-3317</a>
+  </div>
+  <form class="callback" id="callbackForm" novalidate>
+    <p class="callback-title">Demander un rappel</p>
+    <div class="form-row">
+      <input name="name" autocomplete="name" placeholder="Votre nom" aria-label="Votre nom">
+      <input name="phone" type="tel" autocomplete="tel" required placeholder="Numéro de téléphone" aria-label="Numéro de téléphone">
+      <input name="website" autocomplete="url" inputmode="url" placeholder="Site web (facultatif)" aria-label="Site web (facultatif)">
+      <input class="hp" name="hp_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn-primary" type="submit">Rappelez-moi</button>
+    </div>
+    <p class="form-status" role="status"></p>
+    <p class="consent">En envoyant, vous acceptez notre <a href="/privacy-policy.html">Politique de confidentialité</a>. Nous utilisons vos données uniquement pour vous répondre.</p>
+    <p class="svc-lang"><svg class="i i-globe " aria-hidden="true"><use href="#i-globe"/></svg><span>Rapports, audit et support écrit en français. Les appels se font en anglais.</span></p>
+  </form>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a href="/fr/" class="brand"><span>ReputationGuard</span><b>PRO</b></a>
+      <p>Visibilité dans l’IA pour les hôtels, restaurants, cabinets dentaires, cabinets d’avocats, agences immobilières, loueurs de voitures, salles de sport et kinés, resorts et voyagistes.</p>
+      <a class="footer-phone" href="tel:+15055523317" data-track="phone_footer"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg>(505) 552-3317</a>
+      <a class="footer-mail" href="mailto:onboard@reputationguard.pro">onboard@reputationguard.pro</a>
+    </div>
+    <div><h4>Services</h4><ul><li><a href="/fr/review-removal.html">Nettoyage de réputation IA</a></li><li><a href="/fr/appeal-filing.html">Optimisation de la visibilité IA</a></li><li><a href="/fr/reputation-monitoring.html">Suivi de l’image IA</a></li><li><a href="/fr/serm-consulting.html">Conseil en stratégie GEO</a></li>
+      <li><a href="/fr/enterprise.html">Enterprise</a></li>
+</ul></div>
+    <div><h4>Secteurs</h4><ul><li><a href="/fr/hotel-reputation-management.html">Hôtels</a></li><li><a href="/fr/dental-reputation-management.html">Cabinets dentaires</a></li><li><a href="/fr/restaurant-reputation-management.html">Restaurants</a></li><li><a href="/fr/legal-reputation-management.html">Cabinets d’avocats</a></li><li><a href="/fr/real-estate-reputation-management.html">Immobilier</a></li><li><a href="/fr/car-rental-reputation-management.html">Loueurs de voitures</a></li><li><a href="/fr/fitness-reputation-management.html">Sport et kinésithérapie</a></li><li><a href="/fr/resort-reputation-management.html">Resorts</a></li><li><a href="/fr/tour-reputation-management.html">Visites et voyages</a></li></ul></div>
+    <div><h4>Société</h4><ul>
+      <li><a href="/fr/about.html">À propos</a></li>
+      <li><a href="/fr/blog/">Articles</a></li>
+      <li><a href="/fr/sample-audit.html">Audit exemple</a></li>
+      <li><a href="/fr/what-is-a-boost.html">Qu’est-ce qu’une action ?</a></li>
+      <li><a href="/fr/ai-reputation-2026-study.html">Étude 2026 sur la réputation IA</a></li>
+      <li><a href="/privacy-policy.html" hreflang="en">Politique de confidentialité <small class="en-badge">EN</small></a></li>
+      <li><a href="/terms-of-service.html" hreflang="en">Conditions d’utilisation <small class="en-badge">EN</small></a></li>
+      <li><a href="/refund-policy.html" hreflang="en">Politique de remboursement <small class="en-badge">EN</small></a></li>
+      <li><a href="https://billing.stripe.com/p/login/dRmeVcdyf1f14O58u2bo400" target="_blank" rel="noopener">Gérer l’abonnement</a></li><li><a href="/fr/#company">Mentions légales</a></li></ul></div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 ReputationGuard.PRO · Brightline Ventures LLC · EIN 61-2315993 · 1209 Mountain Road PL NE, STE N, Albuquerque, NM 87110, USA</span>
+    <span>Les résultats varient selon l’entreprise.</span><div class="langs"><span>Langue</span><a href="/blog/local-business-schema.html" hreflang="en" lang="en" data-lang="en">English</a><a href="/es/blog/schema-localbusiness-datos-estructurados.html" hreflang="es-419" lang="es-419" data-lang="es">Español (Latinoamérica)</a><a href="/es-es/blog/schema-localbusiness-datos-estructurados.html" hreflang="es-ES" lang="es-ES" data-lang="es-es">Español (España)</a><a href="/pt/blog/schema-localbusiness-passo-a-passo.html" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português (Brasil)</a><a href="/ar/blog/local-business-schema.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a><a href="/de/blog/localbusiness-schema-anleitung.html" hreflang="de" lang="de" data-lang="de">Deutsch</a><a href="/fr/blog/schema-localbusiness-guide-ia.html" hreflang="fr" lang="fr" data-lang="fr" aria-current="true">Français</a><a href="/it/blog/schema-localbusiness-guida.html" hreflang="it" lang="it" data-lang="it">Italiano</a></div>
+  </div>
+</footer>
+<a href="tel:+15055523317" class="call-float" aria-label="Appelez-nous" data-phone="(505) 552-3317" data-track="phone_float"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg></a>
+<div class="mobile-bar" id="mobileBar">
+  <a href="/fr/#check" class="btn btn-primary" data-focus-check><svg class="i i-spark " aria-hidden="true"><use href="#i-spark"/></svg>Test gratuit</a>
+  <a href="tel:+15055523317" class="btn btn-ghost" data-track="phone_mobilebar"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg>Appeler</a>
+</div>
+<div class="modal" id="checkoutModal" hidden>
+  <div class="modal-box sheet" role="dialog" aria-modal="true" aria-labelledby="ckPlan">
+    <span class="sheet-grip" aria-hidden="true"></span>
+    <button class="modal-x" data-close aria-label="Fermer"><svg class="i i-x " aria-hidden="true"><use href="#i-x"/></svg></button>
+    <p class="eyebrow">Vous avez choisi</p>
+    <h3 id="ckPlan">Plan</h3>
+    <div class="price" id="ckPrice"></div>
+    <p class="ck-for" id="ckFor" hidden></p>
+    <ul class="ck-list"><li class="ck-lang"><svg class="i i-globe " aria-hidden="true"><use href="#i-globe"/></svg><span>Rapports, audit et support écrit en français. Les appels se font en anglais.</span></li>
+      <li><svg class="i i-lock " aria-hidden="true"><use href="#i-lock"/></svg><span>Paiement sécurisé par Stripe. Nous ne voyons jamais votre carte.</span></li>
+      <li id="ckRecurring"><svg class="i i-check " aria-hidden="true"><use href="#i-check"/></svg><span>Sans engagement, au mois. Résiliez à tout moment depuis votre portail Stripe.</span></li>
+      <li id="ckGuarantee"><svg class="i i-shield " aria-hidden="true"><use href="#i-shield"/></svg><span>Couvert par notre garantie d’amélioration du score.</span></li>
+      <li id="ckCredit" hidden><svg class="i i-check " aria-hidden="true"><use href="#i-check"/></svg><span>Passez à une offre mensuelle sous 30 jours et nous déduisons les 249 $ US.</span></li>
+      <li id="ckRefund" hidden><svg class="i i-shield " aria-hidden="true"><use href="#i-shield"/></svg><span>Remboursement intégral si nous ne pouvons pas livrer l’audit et les 3 corrections.</span></li>
+      <li id="ckWhen" hidden><svg class="i i-calendar " aria-hidden="true"><use href="#i-calendar"/></svg><span>Votre rapport sous 1 jour ouvré. Les 3 corrections suivent.</span></li>
+      <li><svg class="i i-calendar " aria-hidden="true"><use href="#i-calendar"/></svg><span>Ensuite : un formulaire de 2 minutes, et nous vous contactons sous 24 heures.</span></li>
+    </ul>
+    <button class="btn btn-primary btn-block btn-lg" id="ckGo">Continuer vers le paiement sécurisé<svg class="i i-arrow " aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    <button class="btn-link" data-close>Pas encore, retour</button>
+    <button class="btn-link ck-downsell" id="ckDownsell" type="button" hidden>Pas prêt ? Commencez par l’audit à 249 $ US</button>
+    <p class="ck-questions"><a href="tel:+15055523317" data-track="phone_checkout">Des questions d’abord ? Appelez le (505) 552-3317.</a></p>
+  </div>
+</div>
+<div class="modal" id="exitModal" hidden>
+  <div class="modal-box sheet" role="dialog" aria-modal="true" aria-labelledby="exTitle">
+    <span class="sheet-grip" aria-hidden="true"></span>
+    <button class="modal-x" data-close aria-label="Fermer"><svg class="i i-x " aria-hidden="true"><use href="#i-x"/></svg></button>
+    <h3 id="exTitle">Avant de partir : l’IA peut-elle lire votre site ?</h3>
+    <p>Gratuit, environ 20 secondes, sans inscription. Vous verrez tout de suite votre principale correction.</p>
+    <form class="exit-form" id="exitForm"><input id="exitUrl" autocomplete="url" inputmode="url" placeholder="ex. cabinet-dentaire.fr"><button class="btn btn-primary" type="submit">Analyser mon site</button></form>
+  </div>
+</div>
+</body>
+</html>
