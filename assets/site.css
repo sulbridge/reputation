@@ -1015,6 +1015,37 @@ main > section.final {
   .prompts .mini { min-height: 40px; padding-inline: 12px; }
 }
 
+
+/* landing pages: sources ledger, compact plan rows, "you need this if" */
+.src-facts dt { font-family: var(--serif); font-size: 1.25rem; letter-spacing: 0; text-transform: none; color: var(--fg); line-height: 1.2; }
+.src-facts div { grid-template-columns: 210px 1fr; gap: 20px; }
+.src-facts dd { color: var(--fg-2); }
+.prows { border-top: 1px solid var(--line-2); }
+.prow { display: grid; grid-template-columns: minmax(0, 1fr) 180px 240px; gap: 28px; align-items: center; padding: 24px 0; border-bottom: 1px solid var(--line-2); }
+.prow-name h3 { font-family: var(--serif); font-weight: 400; font-size: 1.6rem; line-height: 1.1; display: inline; }
+.prow-name .badge { position: static; display: inline-block; vertical-align: middle; margin-inline-start: 10px; }
+.prow-name p { color: var(--fg-2); margin-top: 6px; font-size: 0.95rem; max-width: 560px; }
+.prow-price { font-family: var(--serif); font-size: 2rem; line-height: 1; }
+.prow-price span { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); margin-inline-start: 4px; }
+.prow-price small { display: block; margin-top: 8px; font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.prow .btn { justify-self: end; width: 100%; }
+.prow-hl .prow-name h3 { background: linear-gradient(transparent 30%, var(--lime) 30%, var(--lime) 93%, transparent 93%); color: var(--ink); padding: 0 4px; }
+.prow-audit { border-bottom: 0; }
+.prow-audit .prow-name h3 { font-size: 1.35rem; }
+.gap-note { margin: 18px 0 28px; max-width: 460px; }
+.when { align-self: start; padding: 28px; border: 1px solid var(--line-2); border-radius: var(--r); }
+.when-title { font-family: var(--serif); font-weight: 400; font-size: 1.8rem; margin-top: 14px; }
+.when .g-terms { margin-top: 18px; }
+@media (max-width: 860px) {
+  .prow { grid-template-columns: minmax(0, 1fr) auto; gap: 14px 18px; }
+  .prow-name { grid-column: 1 / -1; }
+  .prow .btn { width: auto; }
+}
+@media (max-width: 480px) {
+  .prow { grid-template-columns: 1fr; }
+  .prow .btn { width: 100%; }
+}
+
 /* ---------- reveal ---------- */
 .reveal { opacity: 0; transform: translateY(16px); transition: opacity .8s var(--ease), transform .8s var(--ease); }
 .reveal.in { opacity: 1; transform: none; }
