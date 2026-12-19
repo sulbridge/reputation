@@ -1047,6 +1047,13 @@
       btn.setAttribute('aria-expanded', open ? 'true' : 'false');
     };
     btn.addEventListener('click', function () { setMenu(!nav.classList.contains('open')); });
+    // Escape closes the dropdown first, then the menu, and hands focus back to the button.
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape') return;
+      var drop = document.querySelector('.nav-drop.open');
+      if (drop) { drop.classList.remove('open'); drop.querySelector('.nav-drop-btn').setAttribute('aria-expanded', 'false'); }
+      if (nav.classList.contains('open')) { setMenu(false); btn.focus(); }
+    });
     nav.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
     document.querySelectorAll('.nav-drop').forEach(function (d) {
       var b = d.querySelector('.nav-drop-btn');
