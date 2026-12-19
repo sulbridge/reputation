@@ -1112,12 +1112,30 @@ main > section.final {
 .onboard .btn, .lead-form .btn { width: 100%; }
 html, body { overflow-x: clip; }
 
+
+/* the hero card, live: it types the customer's question and runs the check inside itself */
+.answer-q.typing::after { content: ''; display: inline-block; width: 2px; height: 1em; margin-inline-start: 2px; vertical-align: -0.12em; background: var(--lime); animation: caret 0.9s steps(1) infinite; }
+.hero-aside.live .answer-note { display: none; }
+.answer.live { border-color: rgba(212, 242, 90, 0.35); }
+.answer-a .steps-live { margin-top: 4px; }
+.sk { display: grid; gap: 9px; margin: 6px 0 16px; }
+.sk i { display: block; height: 10px; border-radius: 5px; width: 92%; background: linear-gradient(90deg, var(--line) 0%, var(--line-2) 50%, var(--line) 100%); background-size: 200% 100%; animation: shimmer 1.6s linear infinite; }
+.sk i:nth-child(2) { width: 78%; } .sk i:nth-child(3) { width: 64%; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+.answer-list li.st-fail::before { content: '×'; color: var(--bad); font-size: 1rem; line-height: 1; }
+.answer-list li.st-warn::before { content: '!'; color: var(--warn); }
+.answer-list li.st-pass::before { content: '✓'; color: var(--good); }
+.answer-list li.st-fail small { color: var(--bad); } .answer-list li.st-warn small { color: var(--warn); } .answer-list li.st-pass small { color: var(--good); }
+.answer-list li.is-done::before { content: '→'; }
+.hero.chatting.has-card .hero-aside { display: block; order: -1; width: 100%; max-width: 640px; margin-bottom: 30px; }
+@media (max-width: 640px) { .hero.chatting.has-card .hero-aside { margin-bottom: 22px; } }
+
 /* the customer's question, typed out while the check runs */
 .sim { display: grid; gap: 8px; }
 .sim-label { color: var(--muted); }
 .sim-q { justify-self: start; max-width: 100%; border: 1px dashed var(--line-3); border-radius: 2px 14px 14px 14px; padding: 10px 16px; font-family: var(--serif); font-size: 1.25rem; line-height: 1.3; color: var(--fg); min-height: 2.6em; overflow-wrap: anywhere; }
-.sim-q.typing::after { content: ''; display: inline-block; width: 2px; height: 1.05em; margin-inline-start: 2px; vertical-align: -0.15em; background: var(--lime); animation: blink 0.9s steps(1) infinite; }
-@keyframes blink { 50% { opacity: 0; } }
+.sim-q.typing::after { content: ''; display: inline-block; width: 2px; height: 1.05em; margin-inline-start: 2px; vertical-align: -0.15em; background: var(--lime); animation: caret 0.9s steps(1) infinite; }
+@keyframes caret { 50% { opacity: 0; } }
 [dir=rtl] .sim-q { border-radius: 14px 2px 14px 14px; }
 @media (max-width: 640px) { .sim-q { font-size: 1.1rem; } }
 

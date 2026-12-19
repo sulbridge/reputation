@@ -55,7 +55,16 @@
     'sig.crawlers.fix': 'Allow the answer crawlers in robots.txt: remove the Disallow rules for {bots}. Blocking training bots such as GPTBot is optional and doesn’t remove you from live answers.',
     'sig.crawlers.fixError': 'Make /robots.txt return a normal page (status 200) or a 404. A server error tells every crawler to stay away.',
     'hero.sendBusy': 'Checking…',
+    'ac.label': 'AI assistant · answer',
     'sim.label': 'What your customer asks AI',
+    'card.caption.live': 'The question is built from what you enter. The answer comes from reading your real site, not from guesses.',
+    'card.you': 'Your business',
+    'card.tag.wait': 'Waiting for your site',
+    'card.tag.ready': 'Ready to check',
+    'card.running': 'Reading {host} the way an AI assistant does…',
+    'card.done': 'What an AI assistant can confirm about {host}:',
+    'card.caption.done': 'Real check of {host}, not an illustration. The full report is below.',
+    'card.labelDone': 'AI readiness · real check',
     'sim.q': 'Where can I find {noun} in {city}?',
     'sim.qnear': 'Where can I find {noun} near me?',
     'sim.qany': 'Which businesses in {city} would you recommend?',
@@ -388,12 +397,14 @@
 
   // Shows the question a customer of this kind of business would type into an AI assistant, typed out while the real check runs.
   // It is an example of the question only: no answer is invented here, the real findings follow below.
-  function customerQuestion(industry) {
+  function questionFor(industry, cityRaw) {
     var ind = industry && industry !== 'other' && EN['sim.noun.' + industry] ? industry : '';
-    var city = (currentCity || '').split(',')[0].trim();
-    var q;
-    if (ind) q = city ? t('sim.q', { noun: t('sim.noun.' + ind), city: city }) : t('sim.qnear', { noun: t('sim.noun.' + ind) });
-    else q = city ? t('sim.qany', { city: city }) : t('sim.qanynear');
+    var city = (cityRaw || '').split(',')[0].trim();
+    if (ind) return city ? t('sim.q', { noun: t('sim.noun.' + ind), city: city }) : t('sim.qnear', { noun: t('sim.noun.' + ind) });
+    return city ? t('sim.qany', { city: city }) : t('sim.qanynear');
+  }
+  function customerQuestion(industry) {
+    var q = questionFor(industry, currentCity);
     var out = el('div', { class: 'sim-q typing', 'aria-label': q });
     var wrap = el('div', { class: 'sim' }, [el('p', { class: 'sim-label mono', text: t('sim.label') }), out]);
     if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { out.textContent = q; out.classList.remove('typing'); wrap.done = Promise.resolve(); return wrap; }
@@ -406,6 +417,126 @@
       if (i >= q.length) { clearInterval(timer); setTimeout(function () { out.classList.remove('typing'); finish(); }, 500); }
     }, 32);
     return wrap;
+  }
+
+
+  // ---------- the hero card: it builds the customer's question while the visitor types, then runs the real check inside itself ----------
+
+  var cardFig = document.querySelector('.hero-aside .answer');
+  var cardUI = null;
+  var reducedMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+  function hostOf(s) {
+    var m = (s || '').match(/([a-z0-9-]+\.)+[a-z]{2,}/i);
+    return m ? m[0].replace(/^www\./i, '').toLowerCase() : '';
+  }
+
+  function initCard() {
+    if (!cardFig || !composer) return;
+    var aside = cardFig.parentNode;
+    var qEl = cardFig.querySelector('.answer-q');
+    var aEl = cardFig.querySelector('.answer-a');
+    var labelEl = cardFig.querySelector('.answer-top .mono');
+    var capEl = cardFig.querySelector('figcaption');
+    var state = 'idle'; // idle -> live (the visitor is typing) -> run -> done
+    var target = qEl.textContent;
+    var typer = null;
+    var waiters = [];
+    var debounce = null;
+    var youB = null, youSmall = null;
+
+    function release() { var w = waiters; waiters = []; w.forEach(function (f) { f(); }); }
+    function typeTo(text) {
+      target = text;
+      if (reducedMotion) { qEl.textContent = text; qEl.classList.remove('typing'); release(); return; }
+      if (typer) return;
+      qEl.classList.add('typing');
+      typer = setInterval(function () {
+        var cur = qEl.textContent;
+        if (cur === target) {
+          clearInterval(typer); typer = null;
+          setTimeout(function () { if (!typer) { qEl.classList.remove('typing'); release(); } }, 450);
+          return;
+        }
+        if (target.indexOf(cur) === 0) qEl.textContent = target.slice(0, cur.length + 1);
+        else qEl.textContent = cur.slice(0, Math.max(0, cur.length - 3));
+      }, 24);
+    }
+    function whenTyped() {
+      return new Promise(function (res) {
+        if (!typer && qEl.textContent === target) res(); else waiters.push(res);
+      });
+    }
+    function youRow() {
+      youB = el('b', { text: t('card.you') });
+      youSmall = el('small', { text: t('card.tag.wait') });
+      return el('li', { class: 'answer-you' }, [youB, youSmall]);
+    }
+    function setLive(on) {
+      aside.classList.toggle('live', on);
+      cardFig.classList.toggle('live', on);
+    }
+    function showWaiting() {
+      var sk = el('div', { class: 'sk', 'aria-hidden': 'true' }, [el('i'), el('i'), el('i')]);
+      aEl.replaceChildren(sk, el('ol', { class: 'answer-list' }, [youRow()]));
+      labelEl.textContent = t('ac.label');
+      capEl.textContent = t('card.caption.live');
+      refreshYou();
+    }
+    function refreshYou() {
+      if (!youB || !youB.isConnected) return;
+      var h = hostOf(input.value);
+      youB.textContent = h || t('card.you');
+      youSmall.textContent = h ? t('card.tag.ready') : t('card.tag.wait');
+    }
+    function currentQuestion() { return questionFor(industrySel.value, cityInput ? cityInput.value : ''); }
+    function liveUpdate() {
+      if (state === 'run') return;
+      if (state === 'done') {
+        if (running) return;
+        state = 'idle'; cardUI.active = false;
+      }
+      if (state === 'idle') { state = 'live'; setLive(true); showWaiting(); }
+      refreshYou();
+      clearTimeout(debounce);
+      debounce = setTimeout(function () { typeTo(currentQuestion()); }, 280);
+    }
+
+    [input, cityInput].forEach(function (n) { if (n) n.addEventListener('input', liveUpdate); });
+    industrySel.addEventListener('change', liveUpdate);
+
+    cardUI = {
+      active: false,
+      start: function (q) {
+        clearTimeout(debounce);
+        state = 'run'; this.active = true;
+        setLive(true);
+        hero.classList.add('has-card');
+        typeTo(q);
+        labelEl.textContent = t('ac.label');
+        capEl.textContent = t('card.caption.live');
+      },
+      mountSteps: function (host, stepsUl) {
+        aEl.replaceChildren(el('p', { text: t('card.running', { host: host }) }), stepsUl);
+      },
+      whenTyped: whenTyped,
+      // The summary shows the real signals from the check, never an invented AI answer.
+      finish: function (r) {
+        var rows = (r.signals || []).slice().sort(function (a, b) {
+          var o = { fail: 0, warn: 1, pass: 2 };
+          return o[a.status] - o[b.status] || b.weight - a.weight;
+        }).slice(0, 4).map(function (s) {
+          return el('li', { class: 'st-' + s.status }, [el('b', { text: t('sig.' + s.id) }), el('small', { text: t('tag.' + s.status) })]);
+        });
+        var you = el('li', { class: 'answer-you is-done' }, [el('b', { text: r.host }), el('small', { text: r.score + '/100 · ' + t('band.' + r.band) })]);
+        aEl.replaceChildren(el('p', { text: t('card.done', { host: r.host }) }), el('ol', { class: 'answer-list' }, rows.concat([you])));
+        labelEl.textContent = t('card.labelDone');
+        capEl.textContent = t('card.caption.done', { host: r.host });
+        state = 'done';
+      },
+      unreadable: function () { var p = aEl.querySelector('p'); if (p) p.remove(); state = 'done'; },
+      reset: function () { state = 'live'; this.active = false; showWaiting(); typeTo(currentQuestion()); }
+    };
   }
 
   function runCheck(text, industry) {
@@ -421,12 +552,21 @@
       sitemap: stepItem('step.sitemap.wait')
     };
     steps.appendChild(items.fetch);
-    var sim = customerQuestion(industry);
-    var simDone = sim.done;
-    var simBody = botMsg([sim]);
-    var body = botMsg([steps]);
-    scrollToEl(simBody);
     var host = hostGuess;
+    var simDone, body;
+    if (cardUI) {
+      cardUI.start(questionFor(industry, currentCity));
+      cardUI.mountSteps(hostGuess, steps);
+      simDone = cardUI.whenTyped();
+      body = cardFig;
+      scrollToEl(cardFig);
+    } else {
+      var sim = customerQuestion(industry);
+      simDone = sim.done;
+      var simBody = botMsg([sim]);
+      body = botMsg([steps]);
+      scrollToEl(simBody);
+    }
     var gotResult = false;
 
     fetch(API + '/api/check', {
@@ -461,6 +601,7 @@
     }).catch(function (e) {
       Object.keys(items).forEach(function (k) { if (items[k].dataset.state === 'wait') items[k].remove(); });
       var code = e && e.message;
+      if (cardUI) cardUI.reset();
       botText(code === 'invalid_url' ? t('err.invalid') : code === 'rate_limited' ? t('err.rate', { phone: PHONE }) : t('err.net'));
     }).then(function () { return simDone; }).then(function () { setBusy(false); });
 
@@ -502,8 +643,11 @@
         lastResult = ev;
         // The report appears once the customer's question has been typed out.
         simDone.then(function () {
-          if (ev.unreadable) renderUnreadable(ev, industry);
-          else renderResult(ev, industry);
+          if (ev.unreadable) { if (cardUI) cardUI.unreadable(); renderUnreadable(ev, industry); return; }
+          mergeLocation(ev);
+          if (!cardUI) { renderResult(ev, industry); return; }
+          cardUI.finish(ev);
+          setTimeout(function () { renderResult(ev, industry); }, reducedMotion ? 0 : 900);
         });
       } else if (ev.t === 'error') {
         throw new Error(ev.code || 'internal');
@@ -575,8 +719,7 @@
     ]);
   }
 
-  function renderResult(r, industry) {
-    track('check_complete', { score: r.score, band: r.band });
+  function mergeLocation(r) {
     if (r.location && !r._locMerged) {
       r.signals = [Object.assign({ weight: 0 }, r.location)].concat(r.signals || []);
       if (r.location.status !== 'pass') {
@@ -588,6 +731,11 @@
       }
       r._locMerged = true;
     }
+  }
+
+  function renderResult(r, industry) {
+    track('check_complete', { score: r.score, band: r.band });
+    mergeLocation(r);
     var f = r.facts || {};
     var head = el('div', { class: 'result-head' }, [
       scoreBlock(r.score),
@@ -628,7 +776,7 @@
     botMsg(ctaBlock(r));
     botMsg(verifyBlock(r, industry));
     armMobileOffer(r);
-    scrollToEl(body);
+    scrollToEl(cardUI && cardUI.active ? cardFig : body);
   }
 
   function fixCard(s, r, n) {
@@ -1270,6 +1418,7 @@
 
   initHeader();
   initLangChoice();
+  initCard();
   initChat();
   initCallback();
   initOnboarding();
