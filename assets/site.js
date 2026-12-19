@@ -55,6 +55,20 @@
     'sig.crawlers.fix': 'Allow the answer crawlers in robots.txt: remove the Disallow rules for {bots}. Blocking training bots such as GPTBot is optional and doesn’t remove you from live answers.',
     'sig.crawlers.fixError': 'Make /robots.txt return a normal page (status 200) or a 404. A server error tells every crawler to stay away.',
     'hero.sendBusy': 'Checking…',
+    'sim.label': 'What your customer asks AI',
+    'sim.q': 'Where can I find {noun} in {city}?',
+    'sim.qnear': 'Where can I find {noun} near me?',
+    'sim.qany': 'Which businesses in {city} would you recommend?',
+    'sim.qanynear': 'Which businesses near me would you recommend?',
+    'sim.noun.hotel': 'the best hotel',
+    'sim.noun.dental': 'the best dentist',
+    'sim.noun.restaurant': 'the best restaurant',
+    'sim.noun.legal': 'the best law firm',
+    'sim.noun.realestate': 'the best real estate agency',
+    'sim.noun.carrental': 'the best car rental company',
+    'sim.noun.fitness': 'the best gym',
+    'sim.noun.resort': 'the best resort',
+    'sim.noun.tours': 'the best tour operator',
     'plan.audit': 'Deep audit + 3 critical fixes',
     'sig.location': 'Your city on the website',
     'sig.location.pass': '{city} appears in your title or main heading and in your business address markup.',
@@ -372,6 +386,28 @@
     li.dataset.state = state;
   }
 
+  // Shows the question a customer of this kind of business would type into an AI assistant, typed out while the real check runs.
+  // It is an example of the question only: no answer is invented here, the real findings follow below.
+  function customerQuestion(industry) {
+    var ind = industry && industry !== 'other' && EN['sim.noun.' + industry] ? industry : '';
+    var city = (currentCity || '').split(',')[0].trim();
+    var q;
+    if (ind) q = city ? t('sim.q', { noun: t('sim.noun.' + ind), city: city }) : t('sim.qnear', { noun: t('sim.noun.' + ind) });
+    else q = city ? t('sim.qany', { city: city }) : t('sim.qanynear');
+    var out = el('div', { class: 'sim-q typing', 'aria-label': q });
+    var wrap = el('div', { class: 'sim' }, [el('p', { class: 'sim-label mono', text: t('sim.label') }), out]);
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { out.textContent = q; out.classList.remove('typing'); wrap.done = Promise.resolve(); return wrap; }
+    var finish;
+    wrap.done = new Promise(function (r) { finish = r; });
+    var i = 0;
+    var timer = setInterval(function () {
+      i += 1;
+      out.textContent = q.slice(0, i);
+      if (i >= q.length) { clearInterval(timer); setTimeout(function () { out.classList.remove('typing'); finish(); }, 500); }
+    }, 32);
+    return wrap;
+  }
+
   function runCheck(text, industry) {
     setBusy(true);
     checksRun++;
@@ -385,8 +421,11 @@
       sitemap: stepItem('step.sitemap.wait')
     };
     steps.appendChild(items.fetch);
+    var sim = customerQuestion(industry);
+    var simDone = sim.done;
+    var simBody = botMsg([sim]);
     var body = botMsg([steps]);
-    scrollToEl(body);
+    scrollToEl(simBody);
     var host = hostGuess;
     var gotResult = false;
 
@@ -423,7 +462,7 @@
       Object.keys(items).forEach(function (k) { if (items[k].dataset.state === 'wait') items[k].remove(); });
       var code = e && e.message;
       botText(code === 'invalid_url' ? t('err.invalid') : code === 'rate_limited' ? t('err.rate', { phone: PHONE }) : t('err.net'));
-    }).then(function () { setBusy(false); });
+    }).then(function () { return simDone; }).then(function () { setBusy(false); });
 
     function handleEvent(ev) {
       if (ev.t === 'start') {
@@ -461,8 +500,11 @@
         gotResult = true;
         Object.keys(items).forEach(function (k) { if (items[k].dataset.state === 'wait') items[k].remove(); });
         lastResult = ev;
-        if (ev.unreadable) renderUnreadable(ev, industry);
-        else renderResult(ev, industry);
+        // The report appears once the customer's question has been typed out.
+        simDone.then(function () {
+          if (ev.unreadable) renderUnreadable(ev, industry);
+          else renderResult(ev, industry);
+        });
       } else if (ev.t === 'error') {
         throw new Error(ev.code || 'internal');
       }
