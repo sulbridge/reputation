@@ -632,8 +632,11 @@ main > section.final {
 .site-footer li a { color: var(--fg-2); font-size: 0.92rem; text-decoration: none; }
 .site-footer li a:hover { color: var(--fg); text-decoration: underline; text-decoration-color: var(--lime); }
 .footer-bottom { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--muted); font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.04em; }
-.langs { display: flex; gap: 10px; align-items: center; }
-.langs a { color: var(--fg-2); }
+.langs { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; max-width: 100%; }
+.langs > span { flex: 0 0 100%; opacity: .7; }
+.langs a { color: var(--fg-2); display: inline-flex; align-items: center; min-height: 32px; }
+.langs a[aria-current] { color: var(--fg); text-decoration: underline; text-decoration-color: var(--lime); text-underline-offset: 4px; }
+@media (max-width: 640px) { .langs a { min-height: 40px; } .footer-bottom > * { max-width: 100%; overflow-wrap: anywhere; } }
 
 /* ---------- floating call + mobile bar ---------- */
 .call-float {
