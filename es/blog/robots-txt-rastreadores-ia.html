@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="es-419" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Robots.txt para rastreadores de IA: qué bots permitir</title>
+  <meta name="description" content="Qué bots de IA permitir en robots.txt: GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot y Google-Extended explicados, con un ejemplo y revisiones.">
+  <link rel="canonical" href="https://reputationguard.pro/es/blog/robots-txt-rastreadores-ia.html">
+  <link rel="alternate" hreflang="en" href="https://reputationguard.pro/blog/robots-txt-ai-crawlers.html">
+  <link rel="alternate" hreflang="es-419" href="https://reputationguard.pro/es/blog/robots-txt-rastreadores-ia.html">
+  <link rel="alternate" hreflang="es" href="https://reputationguard.pro/es/blog/robots-txt-rastreadores-ia.html">
+  <link rel="alternate" hreflang="es-ES" href="https://reputationguard.pro/es-es/blog/robots-txt-rastreadores-ia.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://reputationguard.pro/pt/blog/robots-txt-rastreadores-de-ia.html">
+  <link rel="alternate" hreflang="pt" href="https://reputationguard.pro/pt/blog/robots-txt-rastreadores-de-ia.html">
+  <link rel="alternate" hreflang="ar" href="https://reputationguard.pro/ar/blog/robots-txt-ai-crawlers.html">
+  <link rel="alternate" hreflang="x-default" href="https://reputationguard.pro/blog/robots-txt-ai-crawlers.html">
+  <meta name="theme-color" content="#0e0f11">
+  <meta name="format-detection" content="telephone=no">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ReputationGuardPro">
+  <meta property="og:url" content="https://reputationguard.pro/es/blog/robots-txt-rastreadores-ia.html">
+  <meta property="og:title" content="Robots.txt para rastreadores de IA: qué bots permitir">
+  <meta property="og:description" content="Qué bots de IA permitir en robots.txt: GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot y Google-Extended explicados, con un ejemplo y revisiones.">
+  <meta property="og:image" content="https://reputationguard.pro/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="es_LA">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Robots.txt para rastreadores de IA: qué bots permitir">
+  <meta name="twitter:description" content="Qué bots de IA permitir en robots.txt: GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot y Google-Extended explicados, con un ejemplo y revisiones.">
+  <meta name="twitter:image" content="https://reputationguard.pro/og-image.jpg">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/instrumentserif-6c8e8a291b.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-54e77318d2.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts.css?v=5872735d4c">
+  <link rel="stylesheet" href="/assets/site.css?v=5872735d4c">
+  <link rel="alternate" type="text/plain" href="/llms-full.txt" title="AI-readable company facts">
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "LocalBusiness",
+ "@id": "https://reputationguard.pro/#organization",
+ "name": "ReputationGuard.PRO",
+ "legalName": "Brightline Ventures LLC",
+ "taxID": "61-2315993",
+ "url": "https://reputationguard.pro",
+ "logo": "https://reputationguard.pro/logo.jpg",
+ "image": "https://reputationguard.pro/AI_Visibility_Audit_from_ReputationguardPRO.webp",
+ "description": "AI visibility audits and done-for-you fixes that help local businesses get recommended by ChatGPT, Gemini and Google AI.",
+ "disambiguatingDescription": "ReputationGuard.PRO (operated by Brightline Ventures LLC) is an independently owned and operated company. It is not affiliated with reputationguard.com, reputation-guards.com (a separate company based in Chicago, Illinois), reviewguard.us, Reputation Defender, or Gen Digital. Any information about those entities should not be attributed to ReputationGuard.PRO or Brightline Ventures LLC.",
+ "priceRange": "$$",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "1209 Mountain Road PL NE, STE N",
+  "addressLocality": "Albuquerque",
+  "addressRegion": "NM",
+  "postalCode": "87110",
+  "addressCountry": "US"
+ },
+ "geo": {
+  "@type": "GeoCoordinates",
+  "latitude": "35.1107",
+  "longitude": "-106.5707"
+ },
+ "telephone": "+15055523317",
+ "email": "onboard@reputationguard.pro",
+ "openingHours": "Mo-Fr 09:00-18:00",
+ "areaServed": "Worldwide",
+ "sameAs": [
+  "https://www.f6s.com/reputationguard.pro"
+ ]
+}</script>
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Inicio",
+   "item": "https://reputationguard.pro/es/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Artículos",
+   "item": "https://reputationguard.pro/es/blog/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Robots.txt para rastreadores de IA: qué bots permitir (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot)",
+   "item": "https://reputationguard.pro/es/blog/robots-txt-rastreadores-ia.html"
+  }
+ ]
+}</script>
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Robots.txt para rastreadores de IA: qué bots permitir (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot)",
+ "description": "Qué bots de IA permitir en robots.txt: GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot y Google-Extended explicados, con un ejemplo y revisiones.",
+ "datePublished": "2026-12-19",
+ "dateModified": "2026-12-19",
+ "inLanguage": "es-419",
+ "author": {
+  "@id": "https://reputationguard.pro/#organization"
+ },
+ "publisher": {
+  "@id": "https://reputationguard.pro/#organization"
+ },
+ "mainEntityOfPage": "https://reputationguard.pro/es/blog/robots-txt-rastreadores-ia.html",
+ "image": "https://reputationguard.pro/og-image.jpg",
+ "keywords": "robots.txt para rastreadores de IA, ¿debo bloquear GPTBot?, OAI-SearchBot vs GPTBot, ClaudeBot robots.txt, PerplexityBot user agent, Google-Extended y AI Overviews, bloquear rastreadores de IA robots.txt, bots de IA que permitir en robots.txt",
+ "articleSection": "Técnico",
+ "wordCount": 2086
+}</script>
+  <script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "¿Debo bloquear GPTBot en el sitio web de mi negocio?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Solo si no quieres que tu contenido se use para entrenar los modelos de OpenAI. OpenAI documenta a GPTBot como independiente de OAI-SearchBot, así que bloquear a GPTBot no te saca de los resultados de búsqueda de ChatGPT."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Cuál es la diferencia entre OAI-SearchBot y ChatGPT-User?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "OAI-SearchBot rastrea para mostrar sitios web en las funciones de búsqueda de ChatGPT. ChatGPT-User visita una página solo cuando la solicitud de un usuario la necesita, y OpenAI dice que las reglas de robots.txt pueden no aplicarse a él."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Bloquear Google-Extended saca mi sitio de AI Overviews?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Google dice que Google-Extended no afecta la inclusión ni el posicionamiento en Google Search. AI Overviews y AI Mode dependen de Googlebot y del ajuste Search generative AI de Search Console."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Cuánto tarda en aplicarse a los bots de IA un cambio en robots.txt?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "OpenAI y Perplexity dicen cerca de 24 horas cada una. Google también suele guardar en caché el robots.txt hasta 24 horas."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Mi CDN puede bloquear rastreadores de IA aunque el robots.txt los permita?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí. Los firewalls y los CDN, como Cloudflare, pueden bloquear a los bots antes de que lean el robots.txt, así que revisa también esos ajustes y los registros de tu servidor."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿ClaudeBot es lo mismo que Claude-SearchBot?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Anthropic documenta a ClaudeBot para datos de entrenamiento, a Claude-SearchBot para la indexación de búsqueda y a Claude-User para obtener páginas cuando un usuario lo pide. Cada uno puede permitirse o bloquearse por separado."
+   }
+  }
+ ]
+}</script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18250144884"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-18250144884');gtag('config','G-31HRXQ97B1');</script>
+  <script defer src="/assets/i18n/es.js?v=9e641c2513"></script>
+  <script defer src="/assets/site.js?v=5872735d4c"></script>
+</head>
+<body data-page="article">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-shield" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3Zm-1.2 13.6-3.5-3.5 1.4-1.4 2.1 2.1 4.9-4.9 1.4 1.4-6.3 6.3Z"/></symbol>
+<symbol id="i-arrow-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M5 12l7-7 7 7"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M12 7v6M12 17v.5"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M9 9h10v11H9zM5 15V4h11"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-9-9h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><path fill="currentColor" d="M7 10V7a5 5 0 0 1 10 0v3h1c.6 0 1 .4 1 1v9c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-9c0-.6.4-1 1-1h1Zm2 0h6V7a3 3 0 0 0-6 0v3Z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 8h16M4 16h16"/></symbol>
+<symbol id="i-chevron" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2c.4 3.9 2.1 6.6 5 8.1L22 12l-5 1.9c-2.9 1.5-4.6 4.2-5 8.1-.4-3.9-2.1-6.6-5-8.1L2 12l5-1.9C9.9 8.6 11.6 5.9 12 2Z"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/></symbol>
+<symbol id="i-card" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6h18v12H3zM3 10h18M7 15h4"/></symbol>
+<symbol id="i-form" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6 3h9l4 4v14H6zM9 12h7M9 16h7M9 8h3"/></symbol>
+<symbol id="i-report" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+</svg>
+<a class="skip" href="#main">Ir al contenido</a>
+<header class="site-header" id="top">
+  <div class="wrap header-row">
+    <a href="/es/" class="brand" aria-label="Inicio de ReputationGuardPro"><span>ReputationGuard</span><b>PRO</b></a>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="/es/#how">Cómo funciona</a>
+      <div class="nav-drop"><button type="button" class="nav-drop-btn" aria-expanded="false">Sectores<svg class="i i-chevron chev" aria-hidden="true"><use href="#i-chevron"/></svg></button><div class="nav-drop-menu"><a href="/es/hotel-reputation-management.html">Hoteles</a><a href="/es/dental-reputation-management.html">Clínicas dentales</a><a href="/es/restaurant-reputation-management.html">Restaurantes</a><a href="/es/legal-reputation-management.html">Despachos de abogados</a><a href="/es/real-estate-reputation-management.html">Inmobiliarias</a><a href="/es/car-rental-reputation-management.html">Renta de autos</a><a href="/es/fitness-reputation-management.html">Fitness y fisioterapia</a><a href="/es/resort-reputation-management.html">Resorts</a><a href="/es/tour-reputation-management.html">Tours y viajes</a></div></div>
+      <a href="/es/#pricing">Precios</a>
+      <a href="/es/sample-audit.html">Informe de ejemplo</a>
+      <a href="/es/blog/">Artículos</a>
+      <a href="/es/#faq">Preguntas</a>
+      <a href="/es/about.html">Nosotros</a>
+      <div class="nav-mobile-cta"><a href="/es/#check" class="btn btn-primary btn-lg" data-focus-check><svg class="i i-spark " aria-hidden="true"><use href="#i-spark"/></svg>Diagnóstico gratuito</a><a href="tel:+15055523317" class="btn btn-ghost btn-lg" data-track="phone_menu"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg>(505) 552-3317</a></div>
+    </nav>
+    <a href="tel:+15055523317" class="header-phone" data-track="phone_header"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg><span>(505) 552-3317</span></a>
+    <a href="/es/#check" class="btn btn-primary btn-sm header-cta" data-focus-check>Diagnóstico gratuito</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menú" aria-expanded="false" aria-controls="nav"><svg class="i i-menu ic-open" aria-hidden="true"><use href="#i-menu"/></svg><svg class="i i-x ic-close" aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero article-hero"><div class="wrap">
+  <nav class="crumbs" aria-label="Ruta de navegación"><a href="/es/">Inicio</a><span>/</span><a href="/es/blog/">Artículos</a><span>/</span><span aria-current="page">Técnico</span></nav>
+  <p class="hero-kicker mono"><span class="dot"></span>Técnico · 8 min read · December 19, 2026</p>
+  <h1>Robots.txt para rastreadores de IA: qué bots permitir (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot)</h1><p class="lead">Los bots de búsqueda, los de entrenamiento y los de usuario hacen trabajos distintos. Aquí ves cuáles permitir, cuáles valorar y cómo comprobar que no bloqueas nada por accidente.</p>
+</div></section>
+<section class="section t-paper article-sec"><div class="wrap article-grid">
+  <article class="article">
+    <div class="takeaways"><p class="mono">Ideas clave</p><ul><li>Permite los bots de búsqueda y de usuario (OAI-SearchBot, ChatGPT-User, Claude-SearchBot, Claude-User, PerplexityBot, Perplexity-User) si quieres que los asistentes de IA te encuentren.</li><li>Bloquear rastreadores de entrenamiento como GPTBot, ClaudeBot o Google-Extended es una decisión aparte que, según sus operadores, no te saca de sus resultados de búsqueda.</li><li>AI Overviews y AI Mode dependen de Googlebot y de un ajuste de Search Console, no de Google-Extended.</li><li>Un bot que tiene su propio grupo en robots.txt ignora tus reglas de *, así que repite ahí las rutas privadas.</li><li>Revisa tu CDN, tu firewall y los registros del servidor: el robots.txt es solo una capa de acceso.</li></ul></div>
+    <div class="prose"><p>Si quieres que los asistentes de IA recomienden tu negocio, permite los bots que obtienen páginas para la búsqueda con IA y para las preguntas de usuarios en vivo: OAI-SearchBot y ChatGPT-User (OpenAI), Claude-SearchBot y Claude-User (Anthropic), PerplexityBot y Perplexity-User, además de Googlebot y Bingbot. Los rastreadores de entrenamiento, como GPTBot, ClaudeBot y el token Google-Extended, son una decisión aparte. Según la propia documentación de los operadores, bloquearlos no te saca de sus resultados de búsqueda con IA.</p>
+<p>El problema para la mayoría de los negocios locales no es la decisión en sí. Es que una línea <code>Disallow</code> olvidada, un plugin de seguridad o un ajuste del CDN pueden bloquear en silencio justo a los bots que necesitas. Esta guía explica qué user agents existen, qué hace cada uno y cómo comprobar que tu sitio es accesible.</p>
+
+<h2 id="cu-l-es-la-diferencia-entre-los-rastreadores-de-entrenamient">¿Cuál es la diferencia entre los rastreadores de entrenamiento y los de búsqueda de IA?</h2>
+<p>Las principales empresas de IA ya operan varios bots, y cada uno tiene una función distinta. Tratarlos como un solo grupo llamado “bots de IA” es una fuente común de confusión.</p>
+<ul>
+<li><strong>Los rastreadores de entrenamiento</strong> recopilan páginas públicas que pueden usarse para entrenar futuros modelos de IA. Bloquearlos es una decisión sobre derechos de contenido.</li>
+<li><strong>Los rastreadores de búsqueda</strong> construyen el índice que consulta un asistente cuando responde una pregunta con resultados web en vivo. Bloquearlos hace más difícil que te encuentren en esas respuestas.</li>
+<li><strong>Los obtenedores activados por el usuario</strong> visitan una página específica porque una persona le preguntó al asistente algo que la necesita, como “revisa el horario de este dentista”. No rastrean la web por su cuenta.</li>
+</ul>
+<p>OpenAI dice que sus ajustes son independientes: un sitio puede permitir a OAI-SearchBot para tener visibilidad en la búsqueda y a la vez bloquear a GPTBot para el entrenamiento. Anthropic y Perplexity documentan una división parecida.</p>
+
+<h2 id="qu-bots-de-ia-debe-permitir-un-negocio-local">¿Qué bots de IA debe permitir un negocio local?</h2>
+<p>Esto es lo que documenta cada operador sobre sus user agents, a diciembre de 2026.</p>
+<table>
+<thead><tr><th>User agent</th><th>Operador</th><th>Qué hace</th><th>Si lo bloqueas</th></tr></thead>
+<tbody>
+<tr><td>OAI-SearchBot</td><td>OpenAI</td><td>Muestra sitios web en las funciones de búsqueda de ChatGPT</td><td>Tus páginas no se muestran como resultados de búsqueda en ChatGPT, aunque todavía pueden aparecer como enlaces de navegación</td></tr>
+<tr><td>ChatGPT-User</td><td>OpenAI</td><td>Visita una página cuando la solicitud de un usuario de ChatGPT la necesita</td><td>OpenAI dice que las reglas de robots.txt pueden no aplicarse, porque la acción la inicia el usuario</td></tr>
+<tr><td>GPTBot</td><td>OpenAI</td><td>Rastrea contenido que puede usarse para entrenar los modelos de OpenAI</td><td>Indica que tu contenido no debe usarse para entrenamiento</td></tr>
+<tr><td>Claude-SearchBot</td><td>Anthropic</td><td>Rastrea para mejorar la calidad de los resultados de búsqueda en Claude</td><td>Tu contenido no se indexa para la búsqueda de Claude, lo que puede reducir tu visibilidad</td></tr>
+<tr><td>Claude-User</td><td>Anthropic</td><td>Obtiene páginas cuando un usuario de Claude hace una pregunta</td><td>Claude no puede recuperar tu contenido para las consultas de los usuarios</td></tr>
+<tr><td>ClaudeBot</td><td>Anthropic</td><td>Recopila contenido que podría contribuir al entrenamiento de modelos</td><td>El contenido futuro se excluye de los conjuntos de datos de entrenamiento</td></tr>
+<tr><td>PerplexityBot</td><td>Perplexity</td><td>Muestra y enlaza sitios web en los resultados de Perplexity; Perplexity dice que no se usa para entrenamiento</td><td>Perplexity recomienda permitirlo si quieres aparecer en sus resultados de búsqueda</td></tr>
+<tr><td>Perplexity-User</td><td>Perplexity</td><td>Obtiene una página para responder la pregunta de un usuario</td><td>Perplexity dice que este obtenedor generalmente ignora robots.txt</td></tr>
+<tr><td>Googlebot</td><td>Google</td><td>Rastrea para Google Search y todas sus funciones</td><td>Google no puede rastrear tus páginas para Search ni para sus funciones de IA, incluidas AI Overviews y AI Mode</td></tr>
+<tr><td>Google-Extended</td><td>Google</td><td>Un token de control, no un rastreador aparte, para el entrenamiento y el grounding de Gemini fuera de Search</td><td>Sin efecto en la inclusión ni en el posicionamiento en Search, según Google</td></tr>
+<tr><td>Applebot-Extended</td><td>Apple</td><td>Un token de control para el entrenamiento de los modelos fundacionales de Apple; no rastrea</td><td>No se considera en el posicionamiento de búsqueda de Apple, según Apple</td></tr>
+</tbody>
+</table>
+<p>Para un negocio que quiere ser encontrado, la respuesta práctica es simple: nunca bloquees las filas de búsqueda y de usuario. Googlebot y Bingbot también importan. Microsoft dice que Bing respeta las preferencias definidas en robots.txt, y su nuevo informe AI Performance en Bing Webmaster Tools registra con qué frecuencia se citan tus páginas en Microsoft Copilot y en los resúmenes de IA de Bing.</p>
+
+<h2 id="debes-bloquear-gptbot-y-claudebot">¿Debes bloquear GPTBot y ClaudeBot?</h2>
+<p>Es una decisión de negocio, no un requisito de visibilidad. Bloquear a GPTBot le indica a OpenAI que no use tu contenido para entrenamiento. Bloquear a ClaudeBot, dice Anthropic, indica que tus materiales futuros deben excluirse de sus conjuntos de datos de entrenamiento. Ninguno de los dos bloqueos afecta a los bots de búsqueda, porque las empresas los documentan como controles independientes.</p>
+<p>Algunos puntos a considerar:</p>
+<ul>
+<li>Para la mayoría de los negocios locales, el contenido del sitio es texto de marketing que quieres que se repita con exactitud: tus servicios, horarios, ubicación y precios. Hay poco que proteger y algún motivo para querer que los asistentes conozcan bien tu negocio.</li>
+<li>Los editores, los creadores de cursos y cualquiera cuyo contenido es el producto suelen decidir distinto. Es una decisión legítima.</li>
+<li>OpenAI señala que si permites a GPTBot y a OAI-SearchBot, puede usar los resultados de un solo rastreo para ambos fines.</li>
+</ul>
+<p>También se está formando un estándar compartido. El 30 de octubre de 2026, Google dijo que planea apoyar una preferencia común, legible por máquinas, sobre el entrenamiento de IA en robots.txt, basada en el trabajo del grupo IETF AIPREF, y que apunta a apoyarla con otros proveedores de IA en 2027. El centro de ayuda de Anthropic dice que, al 30 de octubre de 2026, empezó a reconocer una señal así, y que las reglas que nombran directamente a ClaudeBot tienen prioridad sobre la señal general. Los tokens específicos de cada empresa siguen funcionando junto con ella, así que no hace falta cambiar nada hoy.</p>
+
+<h2 id="bloquear-google-extended-te-deja-fuera-de-ai-overviews">¿Bloquear Google-Extended te deja fuera de AI Overviews?</h2>
+<p>No. Google afirma que Google-Extended no afecta la inclusión de un sitio en Google Search y que no es una señal de posicionamiento. Controla si el contenido que Google rastrea puede usarse para entrenar los modelos de Gemini y para fundamentar respuestas en productos de Google distintos de Search.</p>
+<p>AI Overviews y AI Mode son parte de Search. Usan lo que rastrea Googlebot. La documentación de las funciones de IA de Google dice que una página debe estar indexada y ser elegible para mostrarse con fragmento para aparecer en ellas. Google también agregó un ajuste aparte en Search Console, en Configuración, llamado Search generative AI. Por defecto incluye tu sitio; si lo cambias a excluir, tus enlaces y tu contenido se retiran de AI Overviews, AI Mode y las funciones de IA de Discover, y pierdes tráfico de esas funciones. Google dice que el control no se usa como señal de posicionamiento para el resto de Search y que se habilitó para todos los sitios web del mundo al 31 de agosto de 2026.</p>
+<p>Si tu meta es aparecer en las respuestas de IA de Google, revisa dos cosas: que Googlebot esté permitido y que ese ajuste de Search Console esté en “Incluir”. Nuestra guía para <a href="/es/blog/como-aparecer-en-ai-overviews-negocio-local.html">aparecer en Google AI Overviews y AI Mode</a> cubre el resto.</p>
+
+<h2 id="c-mo-se-ve-un-buen-robots-txt-para-la-b-squeda-con-ia">¿Cómo se ve un buen robots.txt para la búsqueda con IA?</h2>
+<p>Para la mayoría de los sitios de pequeños negocios, lo mejor es un archivo corto. Este es un ejemplo que mantiene cerradas las áreas privadas, deja abiertos todos los bots de búsqueda y de respuesta, y excluye el entrenamiento de modelos. Quita el grupo de entrenamiento si no te importa que se use.</p>
+<pre><code>User-agent: *
+Disallow: /admin/
+Disallow: /cart/
+
+# Opcional: excluir el entrenamiento de modelos de IA
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Disallow: /
+
+Sitemap: https://www.example.com/sitemap.xml</code></pre>
+<p>Tres reglas explican por qué funciona:</p>
+<ol>
+<li><strong>Un bot solo sigue su propio grupo.</strong> Según el estándar de robots.txt (RFC 9309) y la documentación de Google, un rastreador usa el grupo que lo nombra y recurre al grupo <code>*</code> solo si ninguno lo nombra. Los grupos no se combinan. Por eso, si agregas un grupo para OAI-SearchBot, ese bot ignorará tus reglas de <code>*</code>, y debes repetir ahí las rutas privadas.</li>
+<li><strong>Varios user agents pueden compartir un grupo.</strong> El estándar permite varias líneas <code>User-agent</code> antes de un conjunto de reglas.</li>
+<li><strong>Los nombres no distinguen mayúsculas de minúsculas</strong>, y el archivo debe estar en la raíz del host, como <code>https://www.example.com/robots.txt</code>. Una copia en <code>example.com</code> no cubre a <code>www.example.com</code> si sirven archivos distintos.</li>
+</ol>
+<p>Evita las líneas generales como <code>User-agent: *</code> seguida de <code>Disallow: /</code>. Si una regla así quedó de un sitio de desarrollo o de pruebas, bloquea a Googlebot, a Bingbot y a todos los bots de búsqueda de IA a la vez.</p>
+
+<h2 id="c-mo-compruebas-si-los-rastreadores-de-ia-realmente-pueden-a">¿Cómo compruebas si los rastreadores de IA realmente pueden acceder a tu sitio?</h2>
+<p>El robots.txt es solo una capa. Un bot puede estar permitido en el archivo y aun así estar bloqueado por tu hosting, tu firewall o tu CDN. Haz estas comprobaciones:</p>
+<ol>
+<li><strong>Abre tu robots.txt</strong> en un navegador y lee cada grupo. Busca <code>Disallow: /</code> bajo <code>*</code> o bajo cualquier bot de búsqueda con nombre.</li>
+<li><strong>Revisa tu CDN o tu firewall.</strong> Cloudflare, por ejemplo, permite a los dueños de sitios definir políticas separadas para bots de Search, de Agent y de Training. Su anuncio del 1 de julio de 2026 decía que, a partir del 15 de septiembre de 2026, los dominios nuevos bloquearían por defecto los bots de Training y de Agent en las páginas que muestran anuncios, y que bloquear Training también bloquea rastreadores multipropósito como Googlebot, Applebot y Bingbot a menos que lo desactives. La documentación de Cloudflare, modificada por última vez el 2 de noviembre de 2026, indica “Allow” como valor predeterminado para los dominios nuevos. Las dos fuentes describen valores distintos, así que revisa qué dice realmente tu propio panel.</li>
+<li><strong>Lee los registros de tu servidor</strong> buscando los nombres de user agent de arriba. Las visitas de OAI-SearchBot, PerplexityBot o Claude-SearchBot muestran que los bots están entrando. Las cadenas de user agent se pueden falsificar, así que OpenAI, Anthropic y Perplexity publican rangos de IP con los que puedes compararlas, como <code>openai.com/searchbot.json</code>.</li>
+<li><strong>Asegúrate de que los datos clave estén en el HTML.</strong> En diciembre de 2024, Vercel reportó que ninguno de los principales rastreadores de IA que estudió, entre ellos GPTBot, ClaudeBot y PerplexityBot, renderizaba JavaScript. Gemini, de Google, usó el renderizado de Googlebot. Si tus horarios, servicios o precios se cargan solo mediante scripts, algunos asistentes quizá nunca los vean.</li>
+<li><strong>Dale tiempo.</strong> OpenAI dice que sus sistemas pueden tardar cerca de 24 horas en reflejar un cambio en robots.txt. Perplexity da la misma estimación, y Google generalmente guarda en caché el robots.txt hasta 24 horas.</li>
+</ol>
+<p>Un detalle más: si tu robots.txt devuelve un error del servidor (5xx), Google pausa el rastreo del sitio durante las primeras 12 horas mientras reintenta. Un archivo ausente (404) se trata como “sin restricciones”. Un robots.txt dañado es peor que no tener ninguno.</p>
+
+<h2 id="los-bots-de-ia-siempre-obedecen-el-robots-txt">¿Los bots de IA siempre obedecen el robots.txt?</h2>
+<p>El robots.txt es una solicitud, no un candado. El propio estándar dice que las reglas “no son una forma de autorización de acceso”. Las políticas también varían según la empresa. Anthropic dice que sus bots respetan las directivas de robots.txt. OpenAI dice que las reglas de robots.txt pueden no aplicarse a ChatGPT-User porque la acción la inició una persona. Perplexity dice que Perplexity-User generalmente ignora el robots.txt por la misma razón.</p>
+<p>Si de verdad necesitas mantener contenido fuera del alcance de todos, ponlo detrás de un inicio de sesión. Para las páginas de marketing que quieres que lean los asistentes, la pregunta es la contraria: asegúrate de que nada se interponga por accidente.</p>
+
+<h2 id="qu-m-s-influye-en-que-los-asistentes-de-ia-te-recomienden">¿Qué más influye en que los asistentes de IA te recomienden?</h2>
+<p>El acceso de los rastreadores es el boleto de entrada, no todo el juego. Una vez que un bot puede leer tu sitio, los asistentes todavía pesan qué tan claro describes tus servicios, lo que dicen de ti las reseñas y los sitios de terceros, y si tus datos coinciden en toda la web. Nuestros artículos sobre <a href="/es/blog/que-es-llms-txt.html">llms.txt</a> y el <a href="/es/blog/schema-localbusiness-datos-estructurados.html">schema LocalBusiness</a> cubren otras dos capas técnicas.</p>
+<p>Si no estás seguro de qué permite tu configuración actual, nuestro <a href="/es/#check">diagnóstico gratuito del sitio web</a> lee tu página de inicio como lo hace un rastreador de IA y señala los bots bloqueados junto con otras 10 señales. Para ver con más detalle cómo responden los asistentes sobre tu negocio, revisa el <a href="/es/sample-audit.html">informe de auditoría de ejemplo</a>.</p></div>
+    <div class="article-faq"><h2>Preguntas frecuentes</h2><div class="objs"><details class="obj"><summary>¿Debo bloquear GPTBot en el sitio web de mi negocio?</summary><p>Solo si no quieres que tu contenido se use para entrenar los modelos de OpenAI. OpenAI documenta a GPTBot como independiente de OAI-SearchBot, así que bloquear a GPTBot no te saca de los resultados de búsqueda de ChatGPT.</p></details><details class="obj"><summary>¿Cuál es la diferencia entre OAI-SearchBot y ChatGPT-User?</summary><p>OAI-SearchBot rastrea para mostrar sitios web en las funciones de búsqueda de ChatGPT. ChatGPT-User visita una página solo cuando la solicitud de un usuario la necesita, y OpenAI dice que las reglas de robots.txt pueden no aplicarse a él.</p></details><details class="obj"><summary>¿Bloquear Google-Extended saca mi sitio de AI Overviews?</summary><p>No. Google dice que Google-Extended no afecta la inclusión ni el posicionamiento en Google Search. AI Overviews y AI Mode dependen de Googlebot y del ajuste Search generative AI de Search Console.</p></details><details class="obj"><summary>¿Cuánto tarda en aplicarse a los bots de IA un cambio en robots.txt?</summary><p>OpenAI y Perplexity dicen cerca de 24 horas cada una. Google también suele guardar en caché el robots.txt hasta 24 horas.</p></details><details class="obj"><summary>¿Mi CDN puede bloquear rastreadores de IA aunque el robots.txt los permita?</summary><p>Sí. Los firewalls y los CDN, como Cloudflare, pueden bloquear a los bots antes de que lean el robots.txt, así que revisa también esos ajustes y los registros de tu servidor.</p></details><details class="obj"><summary>¿ClaudeBot es lo mismo que Claude-SearchBot?</summary><p>No. Anthropic documenta a ClaudeBot para datos de entrenamiento, a Claude-SearchBot para la indexación de búsqueda y a Claude-User para obtener páginas cuando un usuario lo pide. Cada uno puede permitirse o bloquearse por separado.</p></details></div></div>
+    <div class="article-sources"><p class="mono">Fuentes</p><ol><li><a href="https://developers.openai.com/api/docs/bots" target="_blank" rel="noopener">Overview of OpenAI Crawlers (OpenAI developer docs)</a></li><li><a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler" target="_blank" rel="noopener">Does Anthropic crawl data from the web, and how can site owners block the crawler? (Anthropic Help Center, Nov 4, 2026)</a></li><li><a href="https://docs.perplexity.ai/guides/bots" target="_blank" rel="noopener">Perplexity Crawlers (Perplexity docs)</a></li><li><a href="https://developers.google.com/crawling/docs/google-extended" target="_blank" rel="noopener">Google-Extended (Google Crawling Infrastructure docs)</a></li><li><a href="https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers" target="_blank" rel="noopener">Google's common crawlers (Google Search Central)</a></li><li><a href="https://developers.google.com/search/blog/2026/10/ai-training-control" target="_blank" rel="noopener">A shared AI training control for robots.txt (Google Search Central Blog, Oct 30, 2026)</a></li><li><a href="https://support.google.com/webmasters/answer/16908024?hl=en" target="_blank" rel="noopener">Search generative AI control (Search Console Help)</a></li><li><a href="https://developers.google.com/search/docs/appearance/ai-features" target="_blank" rel="noopener">AI features and your website (Google Search Central)</a></li><li><a href="https://developers.google.com/search/docs/crawling-indexing/robots/robots_txt" target="_blank" rel="noopener">How Google interprets the robots.txt specification (Google Search Central)</a></li><li><a href="https://www.rfc-editor.org/rfc/rfc9309.html" target="_blank" rel="noopener">RFC 9309: Robots Exclusion Protocol (IETF, Sept 2022)</a></li><li><a href="https://support.apple.com/en-us/119829" target="_blank" rel="noopener">About Applebot (Apple Support, Sept 4, 2026)</a></li><li><a href="https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview" target="_blank" rel="noopener">Introducing AI Performance in Bing Webmaster Tools Public Preview (Bing Webmaster Blog, Feb 10, 2026)</a></li><li><a href="https://developers.cloudflare.com/bots/additional-configurations/block-ai-bots/" target="_blank" rel="noopener">AI Crawler and Agent access policies (Cloudflare docs, modified Nov 2, 2026)</a></li><li><a href="https://blog.cloudflare.com/content-independence-day-ai-options/" target="_blank" rel="noopener">Your site, your rules: new AI traffic options for all customers (Cloudflare Blog, July 1, 2026)</a></li><li><a href="https://vercel.com/blog/the-rise-of-the-ai-crawler" target="_blank" rel="noopener">The rise of the AI crawler (Vercel, Dec 17, 2024)</a></li></ol></div>
+  </article>
+  <aside class="article-aside">
+    <div class="aside-cta"><p class="mono">Diagnóstico gratuito · 20 segundos</p><h3>¿Puede la IA leer tu sitio web?</h3><p>Pega tu sitio web y mira qué ayuda o qué impide que los asistentes de IA te recomienden, además de tu corrección principal, gratis.</p>
+      <a class="btn btn-primary btn-block" href="/es/#check" data-focus-check>Hacer el diagnóstico gratuito<svg class="i i-arrow " aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="aside-link" href="/es/sample-audit.html">Ver el informe de ejemplo</a></div>
+    <nav class="toc" aria-label="En este artículo"><p class="mono">En este artículo</p><ol><li><a href="#cu-l-es-la-diferencia-entre-los-rastreadores-de-entrenamient">¿Cuál es la diferencia entre los rastreadores de entrenamiento y los de búsqueda de IA?</a></li><li><a href="#qu-bots-de-ia-debe-permitir-un-negocio-local">¿Qué bots de IA debe permitir un negocio local?</a></li><li><a href="#debes-bloquear-gptbot-y-claudebot">¿Debes bloquear GPTBot y ClaudeBot?</a></li><li><a href="#bloquear-google-extended-te-deja-fuera-de-ai-overviews">¿Bloquear Google-Extended te deja fuera de AI Overviews?</a></li><li><a href="#c-mo-se-ve-un-buen-robots-txt-para-la-b-squeda-con-ia">¿Cómo se ve un buen robots.txt para la búsqueda con IA?</a></li><li><a href="#c-mo-compruebas-si-los-rastreadores-de-ia-realmente-pueden-a">¿Cómo compruebas si los rastreadores de IA realmente pueden acceder a tu sitio?</a></li><li><a href="#los-bots-de-ia-siempre-obedecen-el-robots-txt">¿Los bots de IA siempre obedecen el robots.txt?</a></li><li><a href="#qu-m-s-influye-en-que-los-asistentes-de-ia-te-recomienden">¿Qué más influye en que los asistentes de IA te recomienden?</a></li></ol></nav>
+  </aside>
+</div></section>
+<section class="section t-ink related"><div class="wrap"><div class="section-head"><p class="eyebrow"><span class="n">01</span>Sigue leyendo</p><h2>Más de las guías</h2></div><div class="post-grid"><a class="post-card" href="/es/blog/schema-localbusiness-datos-estructurados.html"><span class="mono">Técnico · 7 min</span><h3>Marcado schema LocalBusiness: guía paso a paso para la búsqueda con IA</h3><p>Un ejemplo completo en JSON-LD, el tipo de schema correcto para tu sector y una respuesta directa sobre lo que el marcado hace y no hace en las respuestas de la IA.</p></a><a class="post-card" href="/es/blog/que-es-llms-txt.html"><span class="mono">Técnico · 6 min</span><h3>¿Qué es llms.txt y tu negocio necesita uno?</h3><p>Un vistazo en lenguaje claro a la propuesta llms.txt, qué dicen los datos de 2026 sobre quién lo lee y cuándo vale la pena dedicarle una hora.</p></a><a class="post-card" href="/es/blog/como-aparecer-en-chatgpt.html"><span class="mono">Guías · 7 min</span><h3>Cómo hacer que ChatGPT recomiende tu negocio (guía 2026)</h3><p>Nadie puede comprar una recomendación de ChatGPT. Esto es lo que ChatGPT lee sobre los negocios locales y los pasos que mejoran tus probabilidades.</p></a></div></div></section>
+<section class="section final" id="contact"><div class="wrap">
+  <p class="eyebrow">Hacer el diagnóstico gratuito</p>
+  <h2 style="margin-top:22px">Mira en 20 segundos qué <mark>puede leer</mark> la IA de ti</h2>
+  <p class="section-lead">El diagnóstico es gratuito y toma unos 20 segundos. ¿Prefieres hablar? Llámanos o déjanos tu número y te devolvemos la llamada.</p>
+  <div class="end-actions">
+    <a href="/es/#check" class="btn btn-primary btn-lg" data-focus-check>Hacer el diagnóstico gratuito<svg class="i i-arrow " aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <a href="tel:+15055523317" class="btn btn-ghost btn-lg" data-track="phone_final"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg>(505) 552-3317</a>
+  </div>
+  <form class="callback" id="callbackForm" novalidate>
+    <p class="callback-title">Pide que te llamemos</p>
+    <div class="form-row">
+      <input name="name" autocomplete="name" placeholder="Tu nombre" aria-label="Tu nombre">
+      <input name="phone" type="tel" autocomplete="tel" required placeholder="Teléfono" aria-label="Teléfono">
+      <input name="website" autocomplete="url" inputmode="url" placeholder="Sitio web (opcional)" aria-label="Sitio web (opcional)">
+      <input class="hp" name="hp_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn-primary" type="submit">Llámenme</button>
+    </div>
+    <p class="form-status" role="status"></p>
+    <p class="consent">Al enviar, aceptas nuestra <a href="/privacy-policy.html">Política de privacidad</a>. Solo usamos tus datos para responderte.</p>
+    <p class="svc-lang"><svg class="i i-globe " aria-hidden="true"><use href="#i-globe"/></svg><span>Informes, auditoría y soporte por escrito en español. Las llamadas son en inglés.</span></p>
+  </form>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a href="/es/" class="brand"><span>ReputationGuard</span><b>PRO</b></a>
+      <p>Visibilidad en IA para hoteles, restaurantes, clínicas dentales, despachos de abogados, inmobiliarias, renta de autos, gimnasios y fisioterapia, resorts y operadores de tours.</p>
+      <a class="footer-phone" href="tel:+15055523317" data-track="phone_footer"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg>(505) 552-3317</a>
+      <a class="footer-mail" href="mailto:onboard@reputationguard.pro">onboard@reputationguard.pro</a>
+    </div>
+    <div><h4>Servicios</h4><ul><li><a href="/es/review-removal.html">Limpieza de reputación en IA</a></li><li><a href="/es/appeal-filing.html">Optimización de visibilidad en IA</a></li><li><a href="/es/reputation-monitoring.html">Monitoreo de sentimiento en IA</a></li><li><a href="/es/serm-consulting.html">Consultoría de estrategia GEO</a></li>
+      <li><a href="/es/enterprise.html">Enterprise</a></li>
+</ul></div>
+    <div><h4>Sectores</h4><ul><li><a href="/es/hotel-reputation-management.html">Hoteles</a></li><li><a href="/es/dental-reputation-management.html">Clínicas dentales</a></li><li><a href="/es/restaurant-reputation-management.html">Restaurantes</a></li><li><a href="/es/legal-reputation-management.html">Despachos de abogados</a></li><li><a href="/es/real-estate-reputation-management.html">Inmobiliarias</a></li><li><a href="/es/car-rental-reputation-management.html">Renta de autos</a></li><li><a href="/es/fitness-reputation-management.html">Fitness y fisioterapia</a></li><li><a href="/es/resort-reputation-management.html">Resorts</a></li><li><a href="/es/tour-reputation-management.html">Tours y viajes</a></li></ul></div>
+    <div><h4>Empresa</h4><ul>
+      <li><a href="/es/about.html">Nosotros</a></li>
+      <li><a href="/es/blog/">Artículos</a></li>
+      <li><a href="/es/sample-audit.html">Auditoría de ejemplo</a></li>
+      <li><a href="/es/what-is-a-boost.html">¿Qué es una mejora?</a></li>
+      <li><a href="/es/ai-reputation-2026-study.html">Estudio de reputación en IA 2026</a></li>
+      <li><a href="/privacy-policy.html" hreflang="en">Política de privacidad <small class="en-badge">EN</small></a></li>
+      <li><a href="/terms-of-service.html" hreflang="en">Términos del servicio <small class="en-badge">EN</small></a></li>
+      <li><a href="/refund-policy.html" hreflang="en">Política de reembolso <small class="en-badge">EN</small></a></li>
+      <li><a href="https://billing.stripe.com/p/login/dRmeVcdyf1f14O58u2bo400" target="_blank" rel="noopener">Administrar suscripción</a></li></ul></div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 ReputationGuard.PRO · Brightline Ventures LLC · EIN 61-2315993 · 1209 Mountain Road PL NE, STE N, Albuquerque, NM 87110, USA</span>
+    <span>Los resultados varían según el negocio.</span><div class="langs"><span>Idioma</span><a href="/blog/robots-txt-ai-crawlers.html" hreflang="en" lang="en" data-lang="en">English</a><a href="/es/blog/robots-txt-rastreadores-ia.html" hreflang="es-419" lang="es-419" data-lang="es" aria-current="true">Español (Latinoamérica)</a><a href="/es-es/blog/robots-txt-rastreadores-ia.html" hreflang="es-ES" lang="es-ES" data-lang="es-es">Español (España)</a><a href="/pt/blog/robots-txt-rastreadores-de-ia.html" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português (Brasil)</a><a href="/ar/blog/robots-txt-ai-crawlers.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a></div>
+  </div>
+</footer>
+<a href="tel:+15055523317" class="call-float" aria-label="Llámanos" data-phone="(505) 552-3317" data-track="phone_float"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg></a>
+<div class="mobile-bar" id="mobileBar">
+  <a href="/es/#check" class="btn btn-primary" data-focus-check><svg class="i i-spark " aria-hidden="true"><use href="#i-spark"/></svg>Diagnóstico gratuito</a>
+  <a href="tel:+15055523317" class="btn btn-ghost" data-track="phone_mobilebar"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg>Llamar</a>
+</div>
+<div class="modal" id="checkoutModal" hidden>
+  <div class="modal-box sheet" role="dialog" aria-modal="true" aria-labelledby="ckPlan">
+    <span class="sheet-grip" aria-hidden="true"></span>
+    <button class="modal-x" data-close aria-label="Cerrar"><svg class="i i-x " aria-hidden="true"><use href="#i-x"/></svg></button>
+    <p class="eyebrow">Elegiste</p>
+    <h3 id="ckPlan">Plan</h3>
+    <div class="price" id="ckPrice"></div>
+    <p class="ck-for" id="ckFor" hidden></p>
+    <ul class="ck-list"><li class="ck-lang"><svg class="i i-globe " aria-hidden="true"><use href="#i-globe"/></svg><span>Informes, auditoría y soporte por escrito en español. Las llamadas son en inglés.</span></li>
+      <li><svg class="i i-lock " aria-hidden="true"><use href="#i-lock"/></svg><span>Pago seguro con Stripe. Nunca vemos tu tarjeta.</span></li>
+      <li id="ckRecurring"><svg class="i i-check " aria-hidden="true"><use href="#i-check"/></svg><span>Mes a mes. Cancela cuando quieras desde tu portal de Stripe.</span></li>
+      <li id="ckGuarantee"><svg class="i i-shield " aria-hidden="true"><use href="#i-shield"/></svg><span>Respaldado por nuestra garantía de mejora del puntaje.</span></li>
+      <li id="ckCredit" hidden><svg class="i i-check " aria-hidden="true"><use href="#i-check"/></svg><span>Si pasas a un plan mensual en 30 días, abonamos los US$249.</span></li>
+      <li id="ckRefund" hidden><svg class="i i-shield " aria-hidden="true"><use href="#i-shield"/></svg><span>Reembolso total si no podemos entregar la auditoría y las 3 correcciones.</span></li>
+      <li id="ckWhen" hidden><svg class="i i-calendar " aria-hidden="true"><use href="#i-calendar"/></svg><span>Tu informe en 1 día hábil. Las 3 correcciones llegan después.</span></li>
+      <li><svg class="i i-calendar " aria-hidden="true"><use href="#i-calendar"/></svg><span>Siguiente: un formulario de 2 minutos y te contactamos en 24 horas.</span></li>
+    </ul>
+    <button class="btn btn-primary btn-block btn-lg" id="ckGo">Continuar al pago seguro<svg class="i i-arrow " aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    <button class="btn-link" data-close>Todavía no, regresar</button>
+    <button class="btn-link ck-downsell" id="ckDownsell" type="button" hidden>¿No estás listo? Empieza con la auditoría de US$249</button>
+    <p class="ck-questions"><a href="tel:+15055523317" data-track="phone_checkout">¿Dudas antes? Llama al (505) 552-3317.</a></p>
+  </div>
+</div>
+<div class="modal" id="exitModal" hidden>
+  <div class="modal-box sheet" role="dialog" aria-modal="true" aria-labelledby="exTitle">
+    <span class="sheet-grip" aria-hidden="true"></span>
+    <button class="modal-x" data-close aria-label="Cerrar"><svg class="i i-x " aria-hidden="true"><use href="#i-x"/></svg></button>
+    <h3 id="exTitle">Antes de irte: ¿puede la IA leer tu sitio web?</h3>
+    <p>Gratis, unos 20 segundos, sin registro. Verás tu corrección principal al instante.</p>
+    <form class="exit-form" id="exitForm"><input id="exitUrl" autocomplete="url" inputmode="url" placeholder="p. ej. clinicadental.com"><button class="btn btn-primary" type="submit">Revisar mi sitio</button></form>
+  </div>
+</div>
+</body>
+</html>

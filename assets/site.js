@@ -55,6 +55,7 @@
     'sig.crawlers.fix': 'Allow the answer crawlers in robots.txt: remove the Disallow rules for {bots}. Blocking training bots such as GPTBot is optional and doesn’t remove you from live answers.',
     'sig.crawlers.fixError': 'Make /robots.txt return a normal page (status 200) or a 404. A server error tells every crawler to stay away.',
     'hero.sendBusy': 'Checking…',
+    'plan.audit': 'Deep audit + 3 critical fixes',
     'sig.location': 'Your city on the website',
     'sig.location.pass': '{city} appears in your title or main heading and in your business address markup.',
     'sig.location.warn': '{city} is only partly visible to AI: {missing}.',
@@ -216,6 +217,21 @@
 
   var lang = document.documentElement.lang || 'en';
   var dict = window.RG_I18N || {};
+  var LANG_PREFIX = { 'es-419': 'es', 'es-ES': 'es-es', 'pt-BR': 'pt', 'ar': 'ar' };
+  (function () {
+    try {
+      var page = document.body && document.body.dataset.page;
+      var mine = LANG_PREFIX[lang] || 'en';
+      if (page === 'onboarding' || page === 'thankyou') {
+        var saved = localStorage.getItem('rg_lang');
+        if (mine === 'en' && saved && saved !== 'en' && location.pathname.indexOf('/' + saved + '/') !== 0) {
+          location.replace('/' + saved + location.pathname + location.search + location.hash);
+        }
+      } else {
+        localStorage.setItem('rg_lang', mine);
+      }
+    } catch (e) { /* storage blocked */ }
+  })();
 
   function t(key, params) {
     var s = (dict && dict[key]) || EN[key] || key;
@@ -242,7 +258,7 @@
   }
   function icon(id) {
     var s = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-    s.setAttribute('class', 'i');
+    s.setAttribute('class', 'i i-' + id);
     s.setAttribute('aria-hidden', 'true');
     var u = document.createElementNS('http://www.w3.org/2000/svg', 'use');
     u.setAttribute('href', '#i-' + id);
@@ -454,7 +470,7 @@
   }
 
   function fmt(n) {
-    try { return Number(n || 0).toLocaleString(lang === 'ar' ? 'ar' : lang); } catch (e) { return String(n); }
+    try { return Number(n || 0).toLocaleString(lang === 'ar' ? 'en-US' : lang); } catch (e) { return String(n); }
   }
 
   function signalDetail(s) {
@@ -556,7 +572,7 @@
       (f.city ? t('result.factsCity', { city: f.city }) : ''),
       (f.businessType ? t('result.factsType', { type: f.businessType }) : '')
     ]);
-    var today = new Date().toLocaleDateString(lang === 'ar' ? 'ar' : lang, { day: 'numeric', month: 'short', year: 'numeric' });
+    var today = new Date().toLocaleDateString(lang === 'ar' ? 'ar-u-nu-latn' : lang, { day: 'numeric', month: 'short', year: 'numeric' });
     var top = el('div', { class: 'report-top mono' }, [el('span', { text: t('report.label') }), el('span', { text: r.host + ' · ' + today })]);
     var note = el('p', { class: 'score-note', text: t('result.scoreNote') });
     var card = el('div', { class: 'card' }, [top, head, signals, facts, note]);
@@ -679,7 +695,7 @@
     return [el('p', {}, [el('strong', { text: t('v.title') })]), el('p', { text: t('v.p') }), list];
   }
 
-  var AUDIT = { plan: 'Deep audit + 3 critical fixes', price: '$249', link: 'https://buy.stripe.com/cNi6oGdyf5vhcgx39Ibo402' };
+  var AUDIT = { plan: t('plan.audit'), price: money(249), link: 'https://buy.stripe.com/cNi6oGdyf5vhcgx39Ibo402' };
 
   function auditButton(cls, label) {
     return el('button', { type: 'button', class: cls, 'data-plan': AUDIT.plan, 'data-price': AUDIT.price, 'data-once': '1', 'data-link': AUDIT.link }, [label, icon('arrow')]);
@@ -702,7 +718,7 @@
         el('p', { class: 'offer-p', text: t(unr ? 'offer.pUnr' : ready ? 'offer.pReady' : 'offer.p') }),
         ready ? null : list,
         el('div', { class: 'offer-row' }, [
-          el('div', { class: 'offer-price' }, [el('b', { text: '$249' }), el('span', { text: t('offer.priceNote') })]),
+          el('div', { class: 'offer-price' }, [el('b', { text: money(249) }), el('span', { text: t('offer.priceNote') })]),
           auditButton('btn btn-primary btn-lg', t(ready ? 'offer.btnAudit' : 'offer.btn'))
         ]),
         el('p', { class: 'offer-refund' }, [icon('calendar'), t('offer.when')]),
@@ -1148,7 +1164,12 @@
     });
   }
 
-  function money(n) { return '$' + Math.round(n).toLocaleString('en-US'); }
+  // US dollars written the way each market reads them ("$" alone means pesos in Mexico and Argentina).
+  function money(n) {
+    var v = Math.round(n);
+    var fmt = { 'es-419': ['US$', '', 'en-US'], 'es-ES': ['', ' US$', 'de-DE'], 'pt-BR': ['US$ ', '', 'pt-BR'] }[lang] || ['$', '', 'en-US'];
+    return fmt[0] + v.toLocaleString(fmt[2]) + fmt[1];
+  }
 
   function initRiskCalc() {
     var box = document.getElementById('riskCalc');
@@ -1185,7 +1206,18 @@
     sync();
   }
 
+  // A language picked in the footer switcher is remembered, so automatic language detection stops overriding it.
+  function initLangChoice() {
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest('.langs a[data-lang]');
+      if (!a) return;
+      try { localStorage.setItem('rg_lang_choice', a.dataset.lang); } catch (err) { /* ignore */ }
+      track('lang_switch', { lang: a.dataset.lang });
+    });
+  }
+
   initHeader();
+  initLangChoice();
   initChat();
   initCallback();
   initOnboarding();
