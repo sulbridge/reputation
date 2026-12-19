@@ -937,6 +937,9 @@
       btn.disabled = true;
       var data = { source: 'Paid: onboarding form' };
       new FormData(form).forEach(function (v, k) { data[k] = String(v).trim(); });
+      // Tie the form to the Stripe payment, so a dispute can be answered with the payment, the form and the emails together.
+      var sid = (p.get('session_id') || '').replace(/[^A-Za-z0-9_]/g, '').slice(0, 120);
+      if (/^cs_/.test(sid)) data.stripe_session = sid;
       sendLead(data).then(function () {
         track('generate_lead', { source: 'onboarding' });
         form.hidden = true;
