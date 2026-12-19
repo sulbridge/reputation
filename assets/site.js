@@ -149,6 +149,7 @@
     'fix.start': 'Start here',
     'fix.all': 'Your fix plan',
     'fix.none': 'Nothing to fix on your website: AI can read it well. What decides recommendations now is reputation: reviews, listings and mentions. That’s what our deep audit checks.',
+    'gate.kicker': 'Unlock the rest · Free',
     'gate.title': 'Get your full fix plan',
     'gate.p': 'Step-by-step fixes for all {n} issues, ready to forward to your web developer. Free.',
     'gate.email': 'Your email',
@@ -773,6 +774,7 @@
     // Fix plan: the top fix is free, the rest after an email.
     var fixesBody = r.fixes.length ? renderFixes(r) : el('p', { text: t('fix.none') });
     botMsg([fixesBody]);
+    watchGate(fixesBody.querySelector('.gate-hot'));
     botMsg(ctaBlock(r));
     botMsg(verifyBlock(r, industry));
     armMobileOffer(r);
@@ -803,7 +805,8 @@
     var phone = el('input', { type: 'tel', name: 'phone', autocomplete: 'tel', placeholder: t('gate.phone') });
     var hp = el('input', { class: 'hp', name: 'hp_website', tabindex: '-1', autocomplete: 'off', 'aria-hidden': 'true' });
     var btn = el('button', { class: 'btn btn-primary', type: 'submit', text: t('gate.btn') });
-    var form = el('form', { class: 'gate', novalidate: 'novalidate' }, [
+    var form = el('form', { class: 'gate gate-hot', novalidate: 'novalidate' }, [
+      el('p', { class: 'gate-kicker mono', text: t('gate.kicker') }),
       el('h4', {}, [icon('lock'), t('gate.title')]),
       el('p', { text: t('gate.p', { n: list.length }) }),
       el('div', { class: 'form-row' }, [email, phone, hp, btn]),
@@ -817,6 +820,7 @@
       sendLead({ email: email.value.trim(), phone: phone.value.trim(), website: r.url, check_id: r.checkId, source: 'Free check: fix plan', score: r.score, hp_website: hp.value })
         .then(function () {
           track('generate_lead', { source: 'fix_plan' });
+          releaseGate();
           knownEmail = email.value.trim();
           var all = el('div', { class: 'fixes' });
           list.forEach(function (s, i) { all.appendChild(fixCard(s, r, i + 1)); });
@@ -830,6 +834,23 @@
     wrap.appendChild(locked);
     wrap.appendChild(form);
     return wrap;
+  }
+
+  // While the contact form is on screen the sticky offer bar steps aside, so the form is the only bright thing to act on.
+  var gateObs = null;
+  function releaseGate() {
+    if (gateObs) { gateObs.disconnect(); gateObs = null; }
+    var bar = document.getElementById('mobileBar');
+    if (bar) bar.classList.remove('gate-view');
+  }
+  function watchGate(form) {
+    releaseGate();
+    var bar = document.getElementById('mobileBar');
+    if (!form || !bar || !('IntersectionObserver' in window)) return;
+    gateObs = new IntersectionObserver(function (entries) {
+      bar.classList.toggle('gate-view', entries[0].isIntersecting && form.isConnected);
+    }, { threshold: 0.25 });
+    gateObs.observe(form);
   }
 
   function planText(r, list) {
