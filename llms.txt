@@ -7,6 +7,7 @@
 - [Free AI visibility check and pricing](https://reputationguard.pro/): Paste a website to see what AI crawlers can read; plans, guarantee and FAQ.
 - [Full company and service details](https://reputationguard.pro/llms-full.txt): Services, pricing, terms, boost types and disambiguation rules.
 - [Sample $249 deep audit report](https://reputationguard.pro/sample-audit.html): What the paid audit delivers, shown on a fictional business.
+- [Sample client cabinet](https://reputationguard.pro/cabinet-demo.html): What clients see after payment: AI mentions over time, website score, fixes, reports and messages (fictional data).
 - [What is a boost](https://reputationguard.pro/what-is-a-boost.html): The 28 concrete actions behind every plan.
 - [Multi-location brands](https://reputationguard.pro/enterprise.html): Per-location pricing for chains and franchises.
 - [About the company](https://reputationguard.pro/about.html)

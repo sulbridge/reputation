@@ -206,6 +206,11 @@
 
     'unr.title': 'We couldn’t read {host}',
     'unr.challenged': 'Your site’s bot protection stopped our automated visit. AI crawlers often get the same treatment unless your firewall lets verified bots through. Usually it’s a firewall setting, and it can be fixed.',
+    'pay.cab.title': 'Save the link to your client cabinet',
+    'pay.cab.p': 'This private link is your login. We show it only once, and anyone who has it can open your cabinet.',
+    'pay.cab.copy': 'Copy the link',
+    'pay.cab.copied': 'Copied',
+    'pay.cab.open': 'Open the cabinet',
     'unr.other': 'Your site didn’t return a page we could read. If we can’t read it, AI crawlers probably can’t either.',
     'unr.manual': 'We can check it by hand. Leave your email and we’ll send you what we find.',
     'unr.btn': 'Check it for me',
@@ -965,7 +970,7 @@
     var phone = el('input', { name: 'phone', type: 'tel', autocomplete: 'tel', placeholder: t('cb.phone'), required: 'required' });
     var hp = el('input', { class: 'hp', name: 'hp_website', tabindex: '-1', autocomplete: 'off', 'aria-hidden': 'true' });
     var btn = el('button', { class: 'btn btn-primary', type: 'submit', text: t('cb.send') });
-    var form = el('form', { class: 'gate', novalidate: 'novalidate' }, [el('div', { class: 'form-row', style: 'margin-top:0' }, [name, phone, hp, btn]), status]);
+    var form = el('form', { class: 'gate gate-hot', novalidate: 'novalidate' }, [el('div', { class: 'form-row', style: 'margin-top:0' }, [name, phone, hp, btn]), status]);
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       if (phone.value.replace(/\D/g, '').length < 6) { status.className = 'form-status err'; status.textContent = t('cb.err'); phone.focus(); return; }
@@ -985,7 +990,7 @@
     var email = el('input', { type: 'email', name: 'email', autocomplete: 'email', placeholder: t('gate.email') });
     var hp = el('input', { class: 'hp', name: 'hp_website', tabindex: '-1', autocomplete: 'off', 'aria-hidden': 'true' });
     var btn = el('button', { class: 'btn btn-primary', type: 'submit', text: t('unr.btn') });
-    var form = el('form', { class: 'gate', novalidate: 'novalidate' }, [
+    var form = el('form', { class: 'gate gate-hot', novalidate: 'novalidate' }, [
       el('p', { text: t('unr.manual') }),
       el('div', { class: 'form-row' }, [email, hp, btn]),
       status
@@ -1125,6 +1130,19 @@
     track('purchase', { transaction_id: p.get('session_id') || undefined, value: value, currency: 'USD', items: [{ item_name: plan || saved.plan || 'plan', price: value }] });
   }
 
+  // The private link to the client's cabinet. It is shown once; the server keeps only a hash of the key.
+  function cabinetKey(path, key) {
+    var link = new URL(path, location.href).href.split('#')[0] + '#k=' + key;
+    var code = el('code', { dir: 'ltr', text: link });
+    var copy = el('button', { class: 'btn btn-primary', type: 'button', text: t('pay.cab.copy'), onclick: function () {
+      navigator.clipboard.writeText(link).then(function () { copy.textContent = t('pay.cab.copied'); }).catch(function () { getSelection().selectAllChildren(code); });
+    } });
+    return el('div', { class: 'cab-key' }, [
+      el('h3', { text: t('pay.cab.title') }), el('p', { text: t('pay.cab.p') }), code,
+      el('div', { class: 'cab-key-acts' }, [copy, el('a', { class: 'btn btn-ghost', href: link, target: '_blank', rel: 'noopener', text: t('pay.cab.open') })])
+    ]);
+  }
+
   function initOnboarding() {
     var form = document.getElementById('onboardForm');
     if (!form) return;
@@ -1151,10 +1169,11 @@
       // Tie the form to the Stripe payment, so a dispute can be answered with the payment, the form and the emails together.
       var sid = (p.get('session_id') || '').replace(/[^A-Za-z0-9_]/g, '').slice(0, 120);
       if (/^cs_/.test(sid)) data.stripe_session = sid;
-      sendLead(data).then(function () {
+      sendLead(data).then(function (r) {
         track('generate_lead', { source: 'onboarding' });
         form.hidden = true;
         var ok = document.getElementById('onboardOk');
+        if (r.cabinet_key) ok.appendChild(cabinetKey(form.dataset.cabinet, r.cabinet_key));
         ok.hidden = false;
         ok.scrollIntoView({ behavior: 'smooth', block: 'center' });
       }).catch(function () {
@@ -1436,6 +1455,8 @@
       track('lang_switch', { lang: a.dataset.lang });
     });
   }
+
+  window.RGP = { t: t, el: el, icon: icon, api: API, phone: PHONE }; // used by cabinet.js
 
   initHeader();
   initLangChoice();

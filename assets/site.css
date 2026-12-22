@@ -602,7 +602,7 @@ main > section.final {
 .page-hero h1 { font-size: clamp(3rem, 5.6vw, 5rem); }
 .page-hero .lead { margin: 0; }
 .center-hero { min-height: calc(100vh - var(--header-h)); padding-top: 72px; }
-.center-hero .wrap.center h1, .center-hero .wrap.center .lead { margin-inline: auto; }
+.center-hero .center h1, .center-hero .center .lead, .center-hero .wrap.center h1, .center-hero .wrap.center .lead, .onboard-ok h2 { margin-inline: auto; }
 .story { list-style: none; padding: 0; margin: 0; display: grid; border-top: 1px solid var(--line-2); }
 .story li { position: relative; display: grid; grid-template-columns: 160px 1fr; gap: 6px 32px; padding: 26px 0; border-bottom: 1px solid var(--line-2); }
 .story li > *:not(.tl-year) { grid-column: 2; }
@@ -1163,8 +1163,18 @@ html, body { overflow-x: clip; }
 [dir="rtl"] .msg-user .bubble { border-radius: 16px 16px 16px 2px; }
 [dir="rtl"] .ask-bubble { border-radius: 16px 16px 2px 16px; }
 
+/* the header needs one line in every language: wider row, then a phone icon, then the menu button */
+.header-row { max-width: 1480px; }
+.header-row .nav > a, .nav-drop-btn, .header-cta { white-space: nowrap; }
+@media (max-width: 1519px) {
+  .header-row { gap: 16px; }
+  .header-phone span { display: none; }
+  .header-phone { width: 38px; height: 38px; border-radius: var(--r); justify-content: center; border: 1px solid var(--line-2); }
+  .header-login { margin-inline-start: 0; }
+  .nav > a, .nav-drop-btn { padding-inline: 9px; }
+}
 /* ---------- tablet ---------- */
-@media (max-width: 1080px) {
+@media (max-width: 1250px) {
   .nav { display: none; }
   .menu-btn { display: grid; }
   .header-phone span { display: none; }
@@ -1181,11 +1191,15 @@ html, body { overflow-x: clip; }
   .nav.open .nav-mobile-cta { display: grid; gap: 10px; margin-top: 28px; }
   /* short phones: tighter menu so the free check and the call button stay on the first screen */
   @media (max-height: 760px) {
-    .nav.open > a, .nav.open .nav-drop-btn { font-size: 1.6rem; padding: 9px 0; }
+    .nav.open > a, .nav.open .nav-drop-btn { font-size: 1.5rem; padding: 7px 0; }
     .nav.open .nav-drop-menu a { padding: 7px 0; }
     .nav.open .nav-mobile-cta { margin-top: 16px; }
   }
   .nav.open .nav-mobile-cta .btn { width: 100%; font-family: var(--font); font-size: 1rem; letter-spacing: 0; }
+  body.menu-open { overflow: hidden; }
+  body.menu-open .site-header { backdrop-filter: none; -webkit-backdrop-filter: none; background: var(--ink); }
+}
+@media (max-width: 1080px) {
   .hero-grid { grid-template-columns: 1fr; gap: 56px; }
   .hero-aside { max-width: 600px; }
   .hero-main { max-width: 720px; }
@@ -1196,8 +1210,6 @@ html, body { overflow-x: clip; }
   .after li:nth-child(3) { border-inline-start: 0; padding-inline-start: 0; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .gspread, .qa { gap: 48px; }
-  body.menu-open { overflow: hidden; }
-  body.menu-open .site-header { backdrop-filter: none; -webkit-backdrop-filter: none; background: var(--ink); }
 }
 @media (max-width: 960px) {
   .section { padding: 96px 0; }
@@ -1387,3 +1399,21 @@ html, body { overflow-x: clip; }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* the client cabinet strip under "how it works", the login link, and the private link after payment */
+.cab-strip { margin-top: 56px; padding: 32px 34px; border: 1px solid var(--line-2); border-radius: var(--r-lg); display: flex; justify-content: space-between; align-items: center; gap: 22px 48px; flex-wrap: wrap; }
+.cab-strip > div { flex: 1 1 420px; min-width: 0; max-width: 66ch; }
+.cab-strip h3 { font-family: var(--serif); font-weight: 400; font-size: 2rem; line-height: 1.05; color: var(--fg); }
+.cab-strip p { margin-top: 10px; color: var(--fg-2); }
+.header-login { flex: 0 0 38px; height: 38px; display: inline-flex; align-items: center; justify-content: center; color: var(--fg); border: 1px solid var(--line-2); border-radius: var(--r); margin-inline-start: -8px; }
+.header-login:hover { border-color: var(--fg); }
+.header-login .i { width: 19px; height: 19px; }
+.nav .nav-login { display: none; }
+.cab-key { margin-top: 26px; padding: 24px; text-align: start; background: var(--lime); border-radius: var(--r-lg); color: var(--ink); }
+.cab-key h3 { color: var(--ink); font-size: 1.2rem; } .onboard-ok .cab-key p { color: #2a2f12; }
+.cab-key code { display: block; margin: 14px 0; padding: 12px; background: #fff; border-radius: var(--r); font: 0.82rem var(--mono); overflow-wrap: anywhere; color: var(--ink); }
+.cab-key-acts { display: flex; gap: 10px; flex-wrap: wrap; }
+.cab-key .btn { --btn-bg: var(--ink); --btn-fg: var(--lime); --btn-hover: #24262b; --fg: var(--ink); --line-3: rgba(14, 15, 17, 0.5); }
+@media (max-width: 1250px) { .header-login { display: none; } .nav .nav-login { display: block; } }
+@media (max-width: 640px) { .cab-strip { padding: 24px 20px; } .cab-strip .btn { width: 100%; } }
+.offer .gate.gate-hot { margin-top: 18px; }

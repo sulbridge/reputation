@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Панель специалиста</title>
+  <meta name="description" content="Служебная страница">
+  <link rel="canonical" href="https://reputationguard.pro/cabinet-admin.html">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#0e0f11">
+  <meta name="format-detection" content="telephone=no">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ReputationGuardPro">
+  <meta property="og:url" content="https://reputationguard.pro/cabinet-admin.html">
+  <meta property="og:title" content="Панель специалиста">
+  <meta property="og:description" content="Служебная страница">
+  <meta property="og:image" content="https://reputationguard.pro/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Панель специалиста">
+  <meta name="twitter:description" content="Служебная страница">
+  <meta name="twitter:image" content="https://reputationguard.pro/og-image.jpg">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/instrumentserif-6c8e8a291b.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-54e77318d2.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts.css?v=d955c51ec2">
+  <link rel="stylesheet" href="/assets/site.css?v=d955c51ec2">
+  <link rel="alternate" type="text/plain" href="/llms-full.txt" title="AI-readable company facts">
+  
+  <meta name="referrer" content="same-origin">
+  <script defer src="/assets/site.js?v=d955c51ec2"></script>
+  <link rel="stylesheet" href="/assets/cabinet.css?v=c624538e86">
+  <script defer src="/assets/cabinet-admin.js?v=a726f82648"></script>
+</head>
+<body data-page="admin">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-shield" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3Zm-1.2 13.6-3.5-3.5 1.4-1.4 2.1 2.1 4.9-4.9 1.4 1.4-6.3 6.3Z"/></symbol>
+<symbol id="i-arrow-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M5 12l7-7 7 7"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM4.5 20.5c.8-3.6 3.8-5.5 7.5-5.5s6.7 1.9 7.5 5.5"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M12 7v6M12 17v.5"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M9 9h10v11H9zM5 15V4h11"/></symbol>
+<symbol id="i-external" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Zm-9-9h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><path fill="currentColor" d="M7 10V7a5 5 0 0 1 10 0v3h1c.6 0 1 .4 1 1v9c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-9c0-.6.4-1 1-1h1Zm2 0h6V7a3 3 0 0 0-6 0v3Z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 8h16M4 16h16"/></symbol>
+<symbol id="i-chevron" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2c.4 3.9 2.1 6.6 5 8.1L22 12l-5 1.9c-2.9 1.5-4.6 4.2-5 8.1-.4-3.9-2.1-6.6-5-8.1L2 12l5-1.9C9.9 8.6 11.6 5.9 12 2Z"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/></symbol>
+<symbol id="i-card" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6h18v12H3zM3 10h18M7 15h4"/></symbol>
+<symbol id="i-form" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6 3h9l4 4v14H6zM9 12h7M9 16h7M9 8h3"/></symbol>
+<symbol id="i-report" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" id="top">
+  <div class="wrap header-row">
+    <a href="/" class="brand" aria-label="ReputationGuardPro home"><span>ReputationGuard</span><b>PRO</b></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="/#how">How it works</a>
+      <div class="nav-drop"><button type="button" class="nav-drop-btn" aria-expanded="false">Industries<svg class="i i-chevron chev" aria-hidden="true"><use href="#i-chevron"/></svg></button><div class="nav-drop-menu"><a href="/hotel-reputation-management.html">Hotels</a><a href="/dental-reputation-management.html">Dental clinics</a><a href="/restaurant-reputation-management.html">Restaurants</a><a href="/legal-reputation-management.html">Law firms</a><a href="/real-estate-reputation-management.html">Real estate</a><a href="/car-rental-reputation-management.html">Car rentals</a><a href="/fitness-reputation-management.html">Fitness and physio</a><a href="/resort-reputation-management.html">Resorts</a><a href="/tour-reputation-management.html">Tours and travel</a></div></div>
+      <a href="/#pricing">Pricing</a>
+      <a href="/sample-audit.html">Sample report</a>
+      <a href="/blog/">Articles</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/about.html">About</a>
+      <a href="/cabinet.html" class="nav-login">Client cabinet</a>
+      <div class="nav-mobile-cta"><a href="/#check" class="btn btn-primary btn-lg" data-focus-check><svg class="i i-spark " aria-hidden="true"><use href="#i-spark"/></svg>Free check</a><a href="tel:+15055523317" class="btn btn-ghost btn-lg" data-track="phone_menu"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg>(505) 552-3317</a></div>
+    </nav>
+    <a href="tel:+15055523317" class="header-phone" data-track="phone_header"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg><span>(505) 552-3317</span></a>
+    <a href="/cabinet.html" class="header-login" title="Client cabinet" aria-label="Client cabinet"><svg class="i i-user " aria-hidden="true"><use href="#i-user"/></svg></a>
+    <a href="/#check" class="btn btn-primary btn-sm header-cta" data-focus-check>Free check</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="i i-menu ic-open" aria-hidden="true"><use href="#i-menu"/></svg><svg class="i i-x ic-close" aria-hidden="true"><use href="#i-x"/></svg></button>
+  </div>
+</header>
+<main id="main">
+<section class="cab-page" lang="ru"><div class="wrap" id="cab"></div></section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a href="/" class="brand"><span>ReputationGuard</span><b>PRO</b></a>
+      <p>AI visibility for hotels, restaurants, dental clinics, law firms, real estate, car rentals, gyms and physios, resorts and tour operators.</p>
+      <a class="footer-phone" href="tel:+15055523317" data-track="phone_footer"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg>(505) 552-3317</a>
+      <a class="footer-mail" href="mailto:onboard@reputationguard.pro">onboard@reputationguard.pro</a>
+    </div>
+    <div><h4>Services</h4><ul><li><a href="/review-removal.html">AI Reputation Cleanup</a></li><li><a href="/appeal-filing.html">AI Visibility Optimization</a></li><li><a href="/reputation-monitoring.html">AI Sentiment Monitoring</a></li><li><a href="/serm-consulting.html">GEO Strategy Consulting</a></li>
+      <li><a href="/enterprise.html">Enterprise</a></li>
+</ul></div>
+    <div><h4>Industries</h4><ul><li><a href="/hotel-reputation-management.html">Hotels</a></li><li><a href="/dental-reputation-management.html">Dental clinics</a></li><li><a href="/restaurant-reputation-management.html">Restaurants</a></li><li><a href="/legal-reputation-management.html">Law firms</a></li><li><a href="/real-estate-reputation-management.html">Real estate</a></li><li><a href="/car-rental-reputation-management.html">Car rentals</a></li><li><a href="/fitness-reputation-management.html">Fitness and physio</a></li><li><a href="/resort-reputation-management.html">Resorts</a></li><li><a href="/tour-reputation-management.html">Tours and travel</a></li></ul></div>
+    <div><h4>Company</h4><ul>
+      <li><a href="/about.html">About</a></li>
+      <li><a href="/blog/">Articles</a></li>
+      <li><a href="/sample-audit.html">Sample audit</a></li>
+      <li><a href="/what-is-a-boost.html">What is a boost?</a></li>
+      <li><a href="/ai-reputation-2026-study.html">2026 AI Reputation Study</a></li>
+      <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+      <li><a href="/terms-of-service.html">Terms of Service</a></li>
+      <li><a href="/refund-policy.html">Refund Policy</a></li>
+      <li><a href="/cabinet.html">Client cabinet</a></li>
+      <li><a href="https://billing.stripe.com/p/login/dRmeVcdyf1f14O58u2bo400" target="_blank" rel="noopener">Manage subscription</a></li></ul></div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 ReputationGuard.PRO · Brightline Ventures LLC · EIN 61-2315993 · 1209 Mountain Road PL NE, STE N, Albuquerque, NM 87110, USA</span>
+    <span>Results vary by business.</span><div class="langs"><span>Language</span><a href="/" hreflang="en" lang="en" data-lang="en" aria-current="true">English</a><a href="/es/" hreflang="es-419" lang="es-419" data-lang="es">Español (Latinoamérica)</a><a href="/es-es/" hreflang="es-ES" lang="es-ES" data-lang="es-es">Español (España)</a><a href="/pt/" hreflang="pt-BR" lang="pt-BR" data-lang="pt">Português (Brasil)</a><a href="/ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></div>
+  </div>
+</footer>
+<a href="tel:+15055523317" class="call-float" aria-label="Call us" data-phone="(505) 552-3317" data-track="phone_float"><svg class="i i-phone " aria-hidden="true"><use href="#i-phone"/></svg></a>
+</body>
+</html>
