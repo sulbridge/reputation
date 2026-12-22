@@ -1407,13 +1407,22 @@ html, body { overflow-x: clip; }
 .cab-strip p { margin-top: 10px; color: var(--fg-2); }
 .header-login { flex: 0 0 38px; height: 38px; display: inline-flex; align-items: center; justify-content: center; color: var(--fg); border: 1px solid var(--line-2); border-radius: var(--r); margin-inline-start: -8px; }
 .header-login:hover { border-color: var(--fg); }
-.header-login .i { width: 19px; height: 19px; }
+.header-login .i { width: 19px; height: 19px; flex: 0 0 auto; }
+.header-login span { font: 500 0.88rem var(--font); white-space: nowrap; }
+.header-login { flex: 0 0 auto; min-width: 38px; padding: 0 12px; gap: 8px; text-decoration: none; }
+.cab-strip > .cab-strip-acts { flex: 0 1 auto; display: flex; gap: 12px; flex-wrap: wrap; }
 .nav .nav-login { display: none; }
 .cab-key { margin-top: 26px; padding: 24px; text-align: start; background: var(--lime); border-radius: var(--r-lg); color: var(--ink); }
 .cab-key h3 { color: var(--ink); font-size: 1.2rem; } .onboard-ok .cab-key p { color: #2a2f12; }
 .cab-key code { display: block; margin: 14px 0; padding: 12px; background: #fff; border-radius: var(--r); font: 0.82rem var(--mono); overflow-wrap: anywhere; color: var(--ink); }
 .cab-key-acts { display: flex; gap: 10px; flex-wrap: wrap; }
 .cab-key .btn { --btn-bg: var(--ink); --btn-fg: var(--lime); --btn-hover: #24262b; --fg: var(--ink); --line-3: rgba(14, 15, 17, 0.5); }
-@media (max-width: 1250px) { .header-login { display: none; } .nav .nav-login { display: block; } }
-@media (max-width: 640px) { .cab-strip { padding: 24px 20px; } .cab-strip .btn { width: 100%; } }
+html[lang^=es] .header-phone span, html[lang^=pt] .header-phone span { display: none; }
+html[lang^=es] .header-phone, html[lang^=pt] .header-phone { width: 38px; height: 38px; border-radius: var(--r); justify-content: center; border: 1px solid var(--line-2); }
+@media (max-width: 1250px) { html[lang^=es] .header-phone, html[lang^=pt] .header-phone { width: 44px; height: 44px; } }
+@media (max-width: 1365px) { :is(html[lang^=es], html[lang^=pt], html[lang^=de]) .header-login span { display: none; } :is(html[lang^=es], html[lang^=pt], html[lang^=de]) .header-login { padding: 0; } }
+@media (max-width: 1250px) { .header-login span { display: none; } .header-login { padding: 0; } }
+@media (max-width: 1250px) { .header-login { flex: 0 0 44px; height: 44px; margin-inline-start: 0; } .nav .nav-login { display: block; } }
+@media (max-width: 359px) { .header-login { display: none; } }
+@media (max-width: 640px) { .cab-strip { padding: 24px 20px; } .cab-strip .btn, .cab-strip-acts { width: 100%; } }
 .offer .gate.gate-hot { margin-top: 18px; }
